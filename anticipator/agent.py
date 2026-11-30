@@ -13,6 +13,8 @@ from anticipator.scorer import CommitScorer, extract_features  # noqa: E402
 from anticipator.slots import SlotExtractor  # noqa: E402
 from anticipator.state import State  # noqa: E402
 
+NON_SIZED_CATEGORIES = frozenset({"backpacks", "caps", "headphones", "wallets", "watches"})
+
 
 class Agent:
     """Streaming anticipatory commerce agent (calibrated scorer + safety gate)."""
@@ -21,21 +23,29 @@ class Agent:
         self,
         tools: Any,
         max_searches: int = 6,
-        min_slots_to_search: int = 2,
+        min_slots_to_search: int = 3,
+        sized_min_slots_to_search: int = 4,
         min_slots_to_commit: int = 2,
         tau: float = 0.83,
+        enable_local_refinement: bool = True,
+        gate_scorer_inference: bool = True,
         trace_dir: Optional[Path] = None,
     ):
         self.tools = tools
         self.max_searches = max_searches
         self.min_slots_to_search = min_slots_to_search
+        self.sized_min_slots_to_search = sized_min_slots_to_search
         self.min_slots_to_commit = min_slots_to_commit
         self.tau = tau
+        self.gate_scorer_inference = gate_scorer_inference
         self.trace_dir = Path(trace_dir) if trace_dir else None
 
         self.extractor = SlotExtractor()
         self.state = State(self.extractor)
-        self.gate = SearchGate(max_searches=max_searches)
+        self.gate = SearchGate(
+            max_searches=max_searches,
+            enable_local_refinement=enable_local_refinement,
+        )
         self.scorer = CommitScorer()
 
         self.request_id: str = ""
@@ -53,6 +63,12 @@ class Agent:
         self.last_cands = None
         self.trace_events = []
 
+    def _required_slots_for_search(self, filters: Dict[str, Any]) -> int:
+        cat = filters.get("category")
+        if cat in NON_SIZED_CATEGORIES:
+            return self.min_slots_to_search
+        return self.sized_min_slots_to_search
+
     def observe(self, word: str) -> Optional[Dict[str, Any]]:
         changed = self.state.update(word)
         if changed and self.state.correction_armed:
@@ -61,20 +77,15 @@ class Agent:
             self.last_cands = None
 
         filters = self.state.filters()
+        req_slots = self._required_slots_for_search(filters)
 
-        # Only trigger early search once enough slots are filled and no cue is half-typed
+        # Trigger search only when category is known, enough slots are filled,
+        # no constraint is half-typed, and no correction just happened.
         if (
-            changed
+            self.committed_id is None
+            and (changed or self.last_cands is None)
             and "category" in filters
-            and self.state.filled_count() >= self.min_slots_to_search
-            and not self.state.pending_cue
-            and self.state.corrected_recently == 0
-        ):
-            self.last_cands = self.gate.search_if_needed(self.tools, filters, query="", k=10)
-        elif (
-            self.last_cands is None
-            and "category" in filters
-            and self.state.filled_count() >= self.min_slots_to_search
+            and self.state.filled_count() >= req_slots
             and not self.state.pending_cue
             and self.state.corrected_recently == 0
         ):
@@ -82,23 +93,21 @@ class Agent:
 
         cands = self.last_cands
         out: Dict[str, Any] = {"filters": filters}
-        conf = 0.0
-        if cands:
-            conf = self.scorer.predict_proba(extract_features(self.state, cands))
-            out["confidence"] = round(conf, 4)
-
-        should_commit = (
+        can_check_commit = (
             self.committed_id is None
-            and cands is not None
-            and len(cands) >= 1
-            and conf >= self.tau
+            and bool(cands)
             and not self.state.pending_cue
             and self.state.corrected_recently == 0
             and self.state.steps_since_change >= 1
             and self.state.filled_count() >= self.min_slots_to_commit
         )
 
-        if should_commit:
+        conf = 0.0
+        if (can_check_commit or not self.gate_scorer_inference) and cands:
+            conf = self.scorer.predict_proba(extract_features(self.state, cands))
+            out["confidence"] = round(conf, 4)
+
+        if can_check_commit and conf >= self.tau:
             self.committed_id = cands[0]["product_id"]
             self.commit_index = len(self.state.tokens)
             out["commit"] = self.committed_id
@@ -121,10 +130,9 @@ class Agent:
         filters = self.state.filters()
         query = " ".join(self.state.tokens)
 
-        # Final verification against full request
+        # Final verification against full request (hits cache or local refinement if already exact)
         cands = self.gate.search_if_needed(self.tools, filters, query=query, k=1, force=True)
         if not cands:
-            # Progressive backoff if exact filters over-constrained
             for drop in ("max_price", "min_price", "size", "brand", "colour", "category"):
                 if drop in filters:
                     relaxed = dict(filters)
