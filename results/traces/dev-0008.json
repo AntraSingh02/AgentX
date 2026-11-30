@@ -22,7 +22,7 @@
     "colour": "red",
     "size": "XS"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 11,
   "committed_id": "P0266",
   "final_id": "P0266",
@@ -79,7 +79,7 @@
         "brand": "Pacevo"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -90,7 +90,7 @@
         "brand": "Pacevo"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -102,7 +102,7 @@
         "colour": "red"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -114,7 +114,7 @@
         "colour": "red"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {

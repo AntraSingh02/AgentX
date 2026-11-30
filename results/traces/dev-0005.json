@@ -25,7 +25,7 @@
     "max_price": 2500,
     "size": "XS"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0511",
@@ -100,7 +100,7 @@
         "category": "dresses"
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -112,7 +112,7 @@
         "category": "dresses"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -124,7 +124,7 @@
         "category": "dresses"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -136,7 +136,7 @@
         "category": "dresses"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -148,7 +148,7 @@
         "category": "dresses"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -160,7 +160,7 @@
         "category": "dresses"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -21,7 +21,7 @@
     "brand": "Pacevo",
     "size": "9"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0055",
@@ -70,7 +70,7 @@
         "category": "running shoes"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -82,7 +82,7 @@
         "brand": "Strydo"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -94,7 +94,7 @@
         "brand": "Strydo"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -106,7 +106,7 @@
         "brand": "Strydo"
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -118,7 +118,7 @@
         "brand": "Strydo"
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -130,7 +130,7 @@
         "brand": "Strydo"
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {

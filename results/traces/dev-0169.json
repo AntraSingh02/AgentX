@@ -17,7 +17,7 @@
     "category": "sneakers",
     "size": "10"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 8,
   "committed_id": "P0139",
   "final_id": "P0139",
@@ -71,7 +71,7 @@
         "category": "sneakers"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -83,7 +83,7 @@
         "category": "sneakers"
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -21,7 +21,7 @@
     "category": "backpacks",
     "max_price": 1000
   },
-  "searches": 3,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0919",
@@ -86,7 +86,7 @@
         "category": "backpacks"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -97,7 +97,7 @@
         "category": "backpacks"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

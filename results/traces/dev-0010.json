@@ -21,7 +21,7 @@
     "size": "XL",
     "colour": "blue"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0348",
@@ -86,7 +86,7 @@
         "max_price": 2000
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -97,7 +97,7 @@
         "max_price": 2000
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -109,7 +109,7 @@
         "size": "XL"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -121,7 +121,7 @@
         "size": "XL"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -133,7 +133,7 @@
         "size": "XL"
       },
       "pending_cue": true,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -145,7 +145,7 @@
         "size": "XL"
       },
       "pending_cue": true,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {

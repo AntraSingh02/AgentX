@@ -22,7 +22,7 @@
     "brand": "Pacevo",
     "colour": "grey"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0874",
@@ -81,7 +81,7 @@
         "max_price": 1000
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -92,7 +92,7 @@
         "max_price": 1000
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

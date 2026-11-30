@@ -26,7 +26,7 @@
     "colour": "black",
     "size": "S"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 15,
   "committed_id": "P0543",
   "final_id": "P0543",
@@ -75,7 +75,7 @@
         "max_price": 1500
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -86,7 +86,7 @@
         "max_price": 1500
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -98,7 +98,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -110,7 +110,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

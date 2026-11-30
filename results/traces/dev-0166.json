@@ -15,7 +15,7 @@
     "category": "dresses",
     "size": "S"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0476",
@@ -74,7 +74,7 @@
         "category": "dresses"
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {

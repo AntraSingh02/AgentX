@@ -24,7 +24,7 @@
     "size": "XL",
     "max_price": 2500
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 9,
   "committed_id": "P0721",
   "final_id": "P0721",
@@ -86,7 +86,7 @@
         "category": "jackets"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -98,7 +98,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -151,7 +151,7 @@
         "max_price": 2500
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -165,7 +165,7 @@
         "max_price": 2500
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -179,7 +179,7 @@
         "max_price": 2500
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -193,7 +193,7 @@
         "max_price": 2500
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -207,7 +207,7 @@
         "max_price": 2500
       },
       "pending_cue": true,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     }
   ]

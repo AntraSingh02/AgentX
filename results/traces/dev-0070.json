@@ -23,7 +23,7 @@
     "size": "L",
     "colour": "maroon"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 13,
   "committed_id": "P0514",
   "final_id": "P0514",
@@ -70,7 +70,7 @@
         "category": "dresses"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -81,7 +81,7 @@
         "category": "dresses"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -92,7 +92,7 @@
         "category": "dresses"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -104,7 +104,7 @@
         "max_price": 2500
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -26,7 +26,7 @@
     "brand": "Kudova",
     "colour": "navy"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0196",
@@ -83,7 +83,7 @@
         "size": "10"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -94,7 +94,7 @@
         "size": "10"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -105,7 +105,7 @@
         "size": "10"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -116,7 +116,7 @@
         "size": "10"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -128,7 +128,7 @@
         "max_price": 3500
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -140,7 +140,7 @@
         "max_price": 3500
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

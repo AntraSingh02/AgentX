@@ -13,7 +13,7 @@
     "category": "headphones",
     "brand": "Sonquil"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 6,
   "committed_id": "P0982",
   "final_id": "P0982",
@@ -52,7 +52,7 @@
         "category": "headphones"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

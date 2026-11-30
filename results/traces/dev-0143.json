@@ -25,7 +25,7 @@
     "size": "S",
     "max_price": 1700
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": 14,
   "committed_id": "P0840",
   "final_id": "P0840",
@@ -72,7 +72,7 @@
         "category": "track pants"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -84,7 +84,7 @@
         "brand": "Zentrail"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -96,7 +96,7 @@
         "brand": "Zentrail"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

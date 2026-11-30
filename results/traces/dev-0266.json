@@ -22,7 +22,7 @@
     "max_price": 2500,
     "brand": "Zentrail"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 11,
   "committed_id": "P0902",
   "final_id": "P0902",
@@ -71,7 +71,7 @@
         "category": "backpacks"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -82,7 +82,7 @@
         "category": "backpacks"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

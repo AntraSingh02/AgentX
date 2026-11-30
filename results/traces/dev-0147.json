@@ -21,7 +21,7 @@
     "max_price": 1100,
     "colour": "black"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0324",
@@ -68,7 +68,7 @@
         "category": "shirts"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -80,7 +80,7 @@
         "size": "L"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -92,7 +92,7 @@
         "size": "L"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -104,7 +104,7 @@
         "size": "L"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -116,7 +116,7 @@
         "size": "L"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

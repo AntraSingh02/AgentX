@@ -22,7 +22,7 @@
     "size": "XL",
     "colour": "grey"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 12,
   "committed_id": "P0815",
   "final_id": "P0815",
@@ -79,7 +79,7 @@
         "category": "track pants"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -90,7 +90,7 @@
         "category": "track pants"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -102,7 +102,7 @@
         "max_price": 1000
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

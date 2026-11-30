@@ -18,7 +18,7 @@
     "colour": "olive",
     "size": "XXL"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 8,
   "committed_id": "P0780",
   "final_id": "P0780",
@@ -51,7 +51,7 @@
         "category": "jackets"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -62,7 +62,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -74,7 +74,7 @@
         "colour": "olive"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -86,7 +86,7 @@
         "colour": "olive"
       },
       "pending_cue": true,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {

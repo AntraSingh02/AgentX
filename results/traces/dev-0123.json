@@ -27,7 +27,7 @@
     "max_price": 4500,
     "size": "8"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 16,
   "committed_id": "P0062",
   "final_id": "P0062",
@@ -60,7 +60,7 @@
         "category": "running shoes"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -71,7 +71,7 @@
         "category": "running shoes"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -82,7 +82,7 @@
         "category": "running shoes"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -93,7 +93,7 @@
         "category": "running shoes"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -105,7 +105,7 @@
         "max_price": 4000
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -117,7 +117,7 @@
         "max_price": 4000
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -165,7 +165,7 @@
         "max_price": 4500
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -177,7 +177,7 @@
         "max_price": 4500
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {

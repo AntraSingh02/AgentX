@@ -21,7 +21,7 @@
     "colour": "navy",
     "size": "S"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 12,
   "committed_id": "P0312",
   "final_id": "P0312",
@@ -60,7 +60,7 @@
         "category": "shirts"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -71,7 +71,7 @@
         "category": "shirts"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -82,7 +82,7 @@
         "category": "shirts"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -94,7 +94,7 @@
         "max_price": 900
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -106,7 +106,7 @@
         "max_price": 900
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

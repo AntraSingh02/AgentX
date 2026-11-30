@@ -24,7 +24,7 @@
     "max_price": 1200,
     "brand": "Strydo"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 13,
   "committed_id": "P0821",
   "final_id": "P0821",
@@ -81,7 +81,7 @@
         "category": "track pants"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -92,7 +92,7 @@
         "category": "track pants"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -104,7 +104,7 @@
         "size": "XXL"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -116,7 +116,7 @@
         "size": "XXL"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -128,7 +128,7 @@
         "size": "XXL"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {

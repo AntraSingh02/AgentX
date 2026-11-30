@@ -19,7 +19,7 @@
     "max_price": 1500,
     "size": "M"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0555",
@@ -111,7 +111,7 @@
         "max_price": 1500
       },
       "pending_cue": false,
-      "n_candidates": 6,
+      "n_candidates": null,
       "commit": null
     },
     {

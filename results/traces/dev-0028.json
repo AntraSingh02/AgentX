@@ -23,7 +23,7 @@
     "colour": "green",
     "max_price": 500
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 12,
   "committed_id": "P0309",
   "final_id": "P0309",
@@ -96,7 +96,7 @@
         "category": "t-shirts"
       },
       "pending_cue": false,
-      "n_candidates": 6,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -108,7 +108,7 @@
         "category": "t-shirts"
       },
       "pending_cue": true,
-      "n_candidates": 6,
+      "n_candidates": null,
       "commit": null
     },
     {

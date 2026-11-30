@@ -22,7 +22,7 @@
     "size": "XXL",
     "max_price": 2500
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": 13,
   "committed_id": "P0657",
   "final_id": "P0657",
@@ -73,7 +73,7 @@
         "category": "hoodies"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -25,7 +25,7 @@
     "category": "kurtas",
     "max_price": 1500
   },
-  "searches": 3,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0549",
@@ -76,7 +76,7 @@
         "category": "kurtas"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -88,7 +88,7 @@
         "category": "kurtas"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -100,7 +100,7 @@
         "category": "kurtas"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {

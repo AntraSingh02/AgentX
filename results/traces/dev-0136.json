@@ -21,7 +21,7 @@
     "size": "XXL",
     "max_price": 900
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 11,
   "committed_id": "P0316",
   "final_id": "P0316",
@@ -78,7 +78,7 @@
         "category": "shirts"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {

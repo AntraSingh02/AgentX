@@ -20,7 +20,7 @@
     "colour": "navy",
     "max_price": 1000
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0954",
@@ -77,7 +77,7 @@
         "brand": "Loomsy"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -88,7 +88,7 @@
         "brand": "Loomsy"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {

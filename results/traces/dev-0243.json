@@ -28,7 +28,7 @@
     "size": "S",
     "max_price": 3500
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0731",
@@ -95,7 +95,7 @@
         "category": "jackets"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -107,7 +107,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

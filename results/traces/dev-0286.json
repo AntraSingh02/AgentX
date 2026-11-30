@@ -27,7 +27,7 @@
     "max_price": 3500,
     "colour": "brown"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 17,
   "committed_id": "P1013",
   "final_id": "P1013",
@@ -82,7 +82,7 @@
         "brand": "Horavo"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -93,7 +93,7 @@
         "brand": "Horavo"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -104,7 +104,7 @@
         "brand": "Horavo"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -115,7 +115,7 @@
         "brand": "Horavo"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -126,7 +126,7 @@
         "brand": "Horavo"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -137,7 +137,7 @@
         "brand": "Horavo"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -148,7 +148,7 @@
         "brand": "Horavo"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

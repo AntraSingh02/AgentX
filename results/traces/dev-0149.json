@@ -28,7 +28,7 @@
     "brand": "Tikkra",
     "colour": "blue"
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P1017",
@@ -109,7 +109,7 @@
         "max_price": 4500
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -120,7 +120,7 @@
         "max_price": 4500
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

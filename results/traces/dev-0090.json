@@ -25,7 +25,7 @@
     "max_price": 800,
     "brand": "Kudova"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0209",
@@ -74,7 +74,7 @@
         "size": "9"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -85,7 +85,7 @@
         "size": "9"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -97,7 +97,7 @@
         "colour": "grey"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -109,7 +109,7 @@
         "colour": "grey"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -121,7 +121,7 @@
         "colour": "grey"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -133,7 +133,7 @@
         "colour": "grey"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {

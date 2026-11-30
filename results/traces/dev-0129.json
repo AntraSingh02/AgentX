@@ -19,7 +19,7 @@
     "category": "hoodies",
     "size": "XXL"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 8,
   "committed_id": "P0657",
   "final_id": "P0657",
@@ -81,7 +81,7 @@
         "category": "hoodies"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

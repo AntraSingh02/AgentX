@@ -26,7 +26,7 @@
     "brand": "Tikkra",
     "max_price": 6000
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P1042",
@@ -99,7 +99,7 @@
         "category": "watches"
       },
       "pending_cue": false,
-      "n_candidates": 6,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -110,7 +110,7 @@
         "category": "watches"
       },
       "pending_cue": true,
-      "n_candidates": 6,
+      "n_candidates": null,
       "commit": null
     },
     {

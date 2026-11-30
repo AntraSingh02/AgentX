@@ -22,7 +22,7 @@
     "category": "jackets",
     "max_price": 2500
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 12,
   "committed_id": "P0780",
   "final_id": "P0780",
@@ -89,7 +89,7 @@
         "category": "jackets"
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -101,7 +101,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -113,7 +113,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -125,7 +125,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {

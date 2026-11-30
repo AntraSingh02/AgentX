@@ -23,7 +23,7 @@
     "max_price": 800,
     "size": "7"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0204",
@@ -72,7 +72,7 @@
         "colour": "black"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -83,7 +83,7 @@
         "colour": "black"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -95,7 +95,7 @@
         "brand": "Strydo"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -107,7 +107,7 @@
         "brand": "Strydo"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -119,7 +119,7 @@
         "brand": "Strydo"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -131,7 +131,7 @@
         "brand": "Strydo"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -15,9 +15,9 @@
     "size": "11",
     "colour": "grey"
   },
-  "searches": 2,
-  "commit_index": 8,
-  "committed_id": "P0182",
+  "searches": 1,
+  "commit_index": null,
+  "committed_id": null,
   "final_id": "P0182",
   "events": [
     {
@@ -64,7 +64,7 @@
         "size": "11"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -75,7 +75,7 @@
         "size": "11"
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -87,7 +87,7 @@
         "colour": "grey"
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -99,8 +99,8 @@
         "colour": "grey"
       },
       "pending_cue": false,
-      "n_candidates": 1,
-      "commit": "P0182"
+      "n_candidates": null,
+      "commit": null
     }
   ]
 }

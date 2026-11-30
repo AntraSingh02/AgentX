@@ -20,7 +20,7 @@
     "size": "10",
     "colour": "blue"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0039",
@@ -53,7 +53,7 @@
         "max_price": 5500
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -64,7 +64,7 @@
         "max_price": 5500
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -76,7 +76,7 @@
         "brand": "Strydo"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -88,7 +88,7 @@
         "brand": "Strydo"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

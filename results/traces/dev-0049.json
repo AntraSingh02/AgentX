@@ -21,7 +21,7 @@
     "colour": "beige",
     "max_price": 3000
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0357",
@@ -70,7 +70,7 @@
         "category": "shirts"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -81,7 +81,7 @@
         "category": "shirts"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -93,7 +93,7 @@
         "size": "S"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -105,7 +105,7 @@
         "size": "S"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

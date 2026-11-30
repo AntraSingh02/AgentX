@@ -24,7 +24,7 @@
     "brand": "Urbanyx",
     "max_price": 4500
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 10,
   "committed_id": "P0734",
   "final_id": "P0734",
@@ -96,7 +96,7 @@
         "category": "jackets"
       },
       "pending_cue": false,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -108,7 +108,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -187,7 +187,7 @@
         "max_price": 4500
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -201,7 +201,7 @@
         "max_price": 4500
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     }
   ]

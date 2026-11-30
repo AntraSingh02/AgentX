@@ -21,7 +21,7 @@
     "size": "XL",
     "brand": "Northweft"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 11,
   "committed_id": "P0325",
   "final_id": "P0325",
@@ -70,7 +70,7 @@
         "max_price": 900
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -81,7 +81,7 @@
         "max_price": 900
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -93,7 +93,7 @@
         "colour": "black"
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -105,7 +105,7 @@
         "colour": "black"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {

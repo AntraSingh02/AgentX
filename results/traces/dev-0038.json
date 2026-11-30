@@ -22,7 +22,7 @@
     "colour": "navy",
     "size": "S"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0875",
@@ -79,7 +79,7 @@
         "brand": "Pacevo"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -90,7 +90,7 @@
         "brand": "Pacevo"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -101,7 +101,7 @@
         "brand": "Pacevo"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -113,7 +113,7 @@
         "max_price": 2500
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -125,7 +125,7 @@
         "max_price": 2500
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

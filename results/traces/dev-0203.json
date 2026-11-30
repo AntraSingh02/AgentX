@@ -22,7 +22,7 @@
     "size": "8",
     "max_price": 2000
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 11,
   "committed_id": "P0043",
   "final_id": "P0043",
@@ -84,7 +84,7 @@
         "category": "running shoes"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -96,7 +96,7 @@
         "category": "running shoes"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

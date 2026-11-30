@@ -21,7 +21,7 @@
     "max_price": 8000,
     "brand": "Loomsy"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 12,
   "committed_id": "P0155",
   "final_id": "P0155",
@@ -62,7 +62,7 @@
         "size": "6"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -73,7 +73,7 @@
         "size": "6"
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -97,7 +97,7 @@
         "colour": "navy"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -109,7 +109,7 @@
         "colour": "navy"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -121,7 +121,7 @@
         "colour": "navy"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {

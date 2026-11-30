@@ -27,7 +27,7 @@
     "max_price": 1000,
     "brand": "Pacevo"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 15,
   "committed_id": "P0263",
   "final_id": "P0263",
@@ -76,7 +76,7 @@
         "category": "t-shirts"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -87,7 +87,7 @@
         "category": "t-shirts"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -99,7 +99,7 @@
         "size": "XS"
       },
       "pending_cue": false,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -111,7 +111,7 @@
         "size": "XS"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -123,7 +123,7 @@
         "size": "XS"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -135,7 +135,7 @@
         "size": "XS"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -147,7 +147,7 @@
         "size": "XS"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {

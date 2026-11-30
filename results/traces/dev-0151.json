@@ -29,7 +29,7 @@
     "colour": "navy",
     "size": "9"
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0106",
@@ -68,7 +68,7 @@
         "category": "sneakers"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -79,7 +79,7 @@
         "category": "sneakers"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -91,7 +91,7 @@
         "max_price": 3500
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -103,7 +103,7 @@
         "max_price": 3500
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -115,7 +115,7 @@
         "max_price": 3500
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {

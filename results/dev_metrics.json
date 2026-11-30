@@ -4,12 +4,12 @@
     "accuracy": 0.9966666666666667,
     "wrong_commits": 0,
     "requests_with_wrong_commit": 0,
-    "early_words": 0.9566666666666667,
-    "early_share": 0.07040234280757904,
+    "early_words": 0.93,
+    "early_share": 0.06790739331262956,
     "oracle_share": 0.162917457245496,
-    "searches": 3.1233333333333335,
-    "wasted": 2.1233333333333335,
-    "score": 39.84414056845474
+    "searches": 1.1633333333333333,
+    "wasted": 0.16333333333333333,
+    "score": 43.614443598757774
   },
   "baseline": {
     "requests": 300,
@@ -32,9 +32,9 @@
       "early_words": 0.72,
       "early_share": 0.058243034743034744,
       "oracle_share": 0.1999807414807415,
-      "searches": 3.0,
-      "wasted": 2.0,
-      "score": 39.494582084582085
+      "searches": 1.16,
+      "wasted": 0.16,
+      "score": 43.17458208458209
     },
     "correction": {
       "requests": 55,
@@ -44,9 +44,9 @@
       "early_words": 0.4909090909090909,
       "early_share": 0.029404683254950634,
       "oracle_share": 0.12160209173168215,
-      "searches": 3.3454545454545452,
-      "wasted": 2.3454545454545452,
-      "score": 36.34609917711522
+      "searches": 1.6545454545454545,
+      "wasted": 0.6545454545454545,
+      "score": 39.727917358933404
     },
     "late_constraint": {
       "requests": 50,
@@ -56,21 +56,21 @@
       "early_words": 0.86,
       "early_share": 0.05525797110115322,
       "oracle_share": 0.09287677882010902,
-      "searches": 3.36,
-      "wasted": 2.36,
-      "score": 38.59547826606919
+      "searches": 1.0,
+      "wasted": 0.0,
+      "score": 43.31547826606919
     },
     "plain": {
       "requests": 177,
       "accuracy": 1.0,
       "wrong_commits": 0,
       "requests_with_wrong_commit": 0,
-      "early_words": 1.1638418079096045,
-      "early_share": 0.08924658849883177,
+      "early_words": 1.11864406779661,
+      "early_share": 0.08501786054129025,
       "oracle_share": 0.1897329134991149,
-      "searches": 3.0112994350282487,
-      "wasted": 2.0112994350282487,
-      "score": 41.33219643987341
+      "searches": 1.0621468926553672,
+      "wasted": 0.062146892655367235,
+      "score": 44.97677784716669
     }
   },
   "corrections_subset": {
@@ -81,9 +81,9 @@
     "early_words": 0.4909090909090909,
     "early_share": 0.029404683254950634,
     "oracle_share": 0.12160209173168215,
-    "searches": 3.3454545454545452,
-    "wasted": 2.3454545454545452,
-    "score": 36.34609917711522
+    "searches": 1.6545454545454545,
+    "wasted": 0.6545454545454545,
+    "score": 39.727917358933404
   },
   "late_constraint_subset": {
     "requests": 50,
@@ -93,9 +93,9 @@
     "early_words": 0.86,
     "early_share": 0.05525797110115322,
     "oracle_share": 0.09287677882010902,
-    "searches": 3.36,
-    "wasted": 2.36,
-    "score": 38.59547826606919
+    "searches": 1.0,
+    "wasted": 0.0,
+    "score": 43.31547826606919
   },
   "code_mixed_subset": {
     "requests": 25,
@@ -105,12 +105,12 @@
     "early_words": 0.72,
     "early_share": 0.058243034743034744,
     "oracle_share": 0.1999807414807415,
-    "searches": 3.0,
-    "wasted": 2.0,
-    "score": 39.494582084582085
+    "searches": 1.16,
+    "wasted": 0.16,
+    "score": 43.17458208458209
   },
   "latency_ms": {
-    "mean": 1.5110072986637892,
-    "p95": 3.8077000062912703
+    "mean": 0.17304000512334505,
+    "p95": 1.8150999676436186
   }
 }

@@ -20,7 +20,7 @@
     "category": "jeans",
     "size": "28"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 9,
   "committed_id": "P0463",
   "final_id": "P0463",
@@ -81,7 +81,7 @@
         "category": "jeans"
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -93,7 +93,7 @@
         "category": "jeans"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {

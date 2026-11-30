@@ -24,7 +24,7 @@
     "max_price": 7500,
     "size": "10"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0134",
@@ -162,7 +162,7 @@
         "max_price": 7500
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -174,7 +174,7 @@
         "max_price": 7500
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

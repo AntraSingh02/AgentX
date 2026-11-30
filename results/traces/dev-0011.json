@@ -21,7 +21,7 @@
     "brand": "Northweft",
     "size": "L"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 10,
   "committed_id": "P0347",
   "final_id": "P0347",
@@ -70,7 +70,7 @@
         "colour": "blue"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -81,7 +81,7 @@
         "colour": "blue"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -93,7 +93,7 @@
         "brand": "Northweft"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -105,7 +105,7 @@
         "brand": "Northweft"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {

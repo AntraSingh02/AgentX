@@ -28,7 +28,7 @@
     "colour": "navy",
     "max_price": 1500
   },
-  "searches": 3,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0225",
@@ -87,7 +87,7 @@
         "category": "sandals"
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -99,7 +99,7 @@
         "category": "sandals"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {

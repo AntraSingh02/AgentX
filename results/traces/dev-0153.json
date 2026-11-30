@@ -17,7 +17,7 @@
     "category": "shirts",
     "size": "M"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0327",
@@ -87,7 +87,7 @@
         "category": "shirts"
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -99,7 +99,7 @@
         "category": "shirts"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -24,7 +24,7 @@
     "size": "M",
     "max_price": 2300
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0492",
@@ -83,7 +83,7 @@
         "category": "shirts"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -95,7 +95,7 @@
         "category": "shirts"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

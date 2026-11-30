@@ -20,7 +20,7 @@
     "size": "S",
     "max_price": 1000
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 11,
   "committed_id": "P0264",
   "final_id": "P0264",
@@ -82,7 +82,7 @@
         "category": "t-shirts"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -27,7 +27,7 @@
     "max_price": 4500,
     "size": "7"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 15,
   "committed_id": "P0086",
   "final_id": "P0086",
@@ -108,7 +108,7 @@
         "category": "sneakers"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -120,7 +120,7 @@
         "category": "sneakers"
       },
       "pending_cue": true,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -132,7 +132,7 @@
         "category": "sneakers"
       },
       "pending_cue": true,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -144,7 +144,7 @@
         "category": "sneakers"
       },
       "pending_cue": true,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -28,7 +28,7 @@
     "max_price": 800,
     "size": "7"
   },
-  "searches": 5,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0207",
@@ -75,7 +75,7 @@
         "category": "sandals"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -86,7 +86,7 @@
         "category": "sandals"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -98,7 +98,7 @@
         "colour": "black"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -110,7 +110,7 @@
         "colour": "black"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -122,7 +122,7 @@
         "colour": "black"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

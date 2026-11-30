@@ -24,7 +24,7 @@
     "brand": "Mehrin",
     "size": "M"
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": 15,
   "committed_id": "P0522",
   "final_id": "P0522",
@@ -71,7 +71,7 @@
         "category": "dresses"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -83,7 +83,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -95,7 +95,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -107,7 +107,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {

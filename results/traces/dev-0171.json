@@ -28,7 +28,7 @@
     "size": "S",
     "max_price": 2300
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 16,
   "committed_id": "P0491",
   "final_id": "P0491",
@@ -77,7 +77,7 @@
         "category": "dresses"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -89,7 +89,7 @@
         "brand": "Loomsy"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -101,7 +101,7 @@
         "brand": "Loomsy"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -113,7 +113,7 @@
         "brand": "Loomsy"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {

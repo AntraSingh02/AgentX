@@ -22,7 +22,7 @@
     "brand": "Mehrin",
     "colour": "navy"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 13,
   "committed_id": "P0498",
   "final_id": "P0498",
@@ -61,7 +61,7 @@
         "size": "S"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -73,7 +73,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -85,7 +85,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -97,7 +97,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -109,7 +109,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -121,7 +121,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -133,7 +133,7 @@
         "brand": "Mehrin"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {

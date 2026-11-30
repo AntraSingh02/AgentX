@@ -21,7 +21,7 @@
     "max_price": 1700,
     "size": "M"
   },
-  "searches": 3,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0841",
@@ -72,7 +72,7 @@
         "category": "track pants"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -84,7 +84,7 @@
         "category": "track pants"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -96,7 +96,7 @@
         "category": "track pants"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

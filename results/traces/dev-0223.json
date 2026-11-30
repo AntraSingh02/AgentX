@@ -29,7 +29,7 @@
     "colour": "red",
     "size": "10"
   },
-  "searches": 5,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0060",
@@ -102,7 +102,7 @@
         "category": "running shoes"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -113,7 +113,7 @@
         "category": "running shoes"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -124,7 +124,7 @@
         "category": "running shoes"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -136,7 +136,7 @@
         "max_price": 5000
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -148,7 +148,7 @@
         "max_price": 5000
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

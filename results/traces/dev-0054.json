@@ -22,7 +22,7 @@
     "max_price": 3700,
     "size": "L"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 12,
   "committed_id": "P0744",
   "final_id": "P0744",
@@ -97,7 +97,7 @@
         "category": "jackets"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -109,7 +109,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -21,7 +21,7 @@
     "size": "30",
     "max_price": 2000
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 12,
   "committed_id": "P0393",
   "final_id": "P0393",
@@ -80,7 +80,7 @@
         "category": "jeans"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -92,7 +92,7 @@
         "category": "jeans"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {

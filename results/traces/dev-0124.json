@@ -18,7 +18,7 @@
     "brand": "Tanaro",
     "size": "30"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0416",
@@ -51,7 +51,7 @@
         "category": "jeans"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -62,7 +62,7 @@
         "category": "jeans"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -74,7 +74,7 @@
         "max_price": 1500
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -86,7 +86,7 @@
         "max_price": 1500
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

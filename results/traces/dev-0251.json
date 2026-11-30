@@ -16,7 +16,7 @@
     "size": "L",
     "brand": "Pacevo"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0237",
@@ -55,7 +55,7 @@
         "category": "t-shirts"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -66,7 +66,7 @@
         "category": "t-shirts"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -78,7 +78,7 @@
         "size": "L"
       },
       "pending_cue": false,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -90,7 +90,7 @@
         "size": "L"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {

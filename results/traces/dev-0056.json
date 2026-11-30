@@ -22,7 +22,7 @@
     "category": "backpacks",
     "brand": "Packwise"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 15,
   "committed_id": "P0921",
   "final_id": "P0921",
@@ -105,7 +105,7 @@
         "category": "backpacks"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -116,7 +116,7 @@
         "category": "backpacks"
       },
       "pending_cue": true,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -127,7 +127,7 @@
         "category": "backpacks"
       },
       "pending_cue": true,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -138,7 +138,7 @@
         "category": "backpacks"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -149,7 +149,7 @@
         "category": "backpacks"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {

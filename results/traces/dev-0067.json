@@ -23,7 +23,7 @@
     "brand": "Northweft",
     "size": "S"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 13,
   "committed_id": "P0718",
   "final_id": "P0718",
@@ -56,7 +56,7 @@
         "category": "jackets"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -67,7 +67,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -78,7 +78,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -90,7 +90,7 @@
         "max_price": 1700
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -102,7 +102,7 @@
         "max_price": 1700
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

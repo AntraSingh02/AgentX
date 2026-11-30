@@ -19,7 +19,7 @@
     "size": "XS",
     "max_price": 3500
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 10,
   "committed_id": "P0515",
   "final_id": "P0515",
@@ -62,7 +62,7 @@
         "category": "dresses"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {

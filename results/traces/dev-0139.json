@@ -23,7 +23,7 @@
     "size": "S",
     "max_price": 5000
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 12,
   "committed_id": "P0738",
   "final_id": "P0738",
@@ -86,7 +86,7 @@
         "category": "jackets"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -97,7 +97,7 @@
         "category": "jackets"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -109,7 +109,7 @@
         "brand": "Zentrail"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -175,7 +175,7 @@
         "max_price": 5000
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     }
   ]

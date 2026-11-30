@@ -24,7 +24,7 @@
     "colour": "black",
     "max_price": 700
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 13,
   "committed_id": "P0168",
   "final_id": "P0168",
@@ -93,7 +93,7 @@
         "category": "sandals"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -105,7 +105,7 @@
         "category": "sandals"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

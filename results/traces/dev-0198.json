@@ -19,7 +19,7 @@
     "category": "dresses",
     "brand": "Mehrin"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 11,
   "committed_id": "P0524",
   "final_id": "P0524",
@@ -78,7 +78,7 @@
         "category": "dresses"
       },
       "pending_cue": false,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -90,7 +90,7 @@
         "category": "dresses"
       },
       "pending_cue": false,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -102,7 +102,7 @@
         "category": "dresses"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -114,7 +114,7 @@
         "category": "dresses"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {

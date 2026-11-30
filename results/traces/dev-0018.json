@@ -16,9 +16,9 @@
     "size": "XXL",
     "colour": "navy"
   },
-  "searches": 2,
-  "commit_index": 9,
-  "committed_id": "P0280",
+  "searches": 1,
+  "commit_index": null,
+  "committed_id": null,
   "final_id": "P0280",
   "events": [
     {
@@ -39,7 +39,7 @@
         "size": "XXL"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -50,7 +50,7 @@
         "size": "XXL"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -61,7 +61,7 @@
         "size": "XXL"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -72,7 +72,7 @@
         "size": "XXL"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -83,7 +83,7 @@
         "size": "XXL"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -94,7 +94,7 @@
         "size": "XXL"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -118,8 +118,8 @@
         "colour": "navy"
       },
       "pending_cue": false,
-      "n_candidates": 1,
-      "commit": "P0280"
+      "n_candidates": null,
+      "commit": null
     }
   ]
 }

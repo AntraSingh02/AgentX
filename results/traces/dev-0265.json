@@ -18,7 +18,7 @@
     "colour": "navy",
     "max_price": 5000
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0090",
@@ -59,7 +59,7 @@
         "size": "11"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -70,7 +70,7 @@
         "size": "11"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

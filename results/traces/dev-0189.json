@@ -27,7 +27,7 @@
     "brand": "Pacevo",
     "max_price": 6000
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 16,
   "committed_id": "P0120",
   "final_id": "P0120",
@@ -84,7 +84,7 @@
         "category": "sneakers"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -95,7 +95,7 @@
         "category": "sneakers"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -107,7 +107,7 @@
         "size": "10"
       },
       "pending_cue": false,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -119,7 +119,7 @@
         "size": "10"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -131,7 +131,7 @@
         "size": "10"
       },
       "pending_cue": true,
-      "n_candidates": 2,
+      "n_candidates": null,
       "commit": null
     },
     {

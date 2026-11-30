@@ -27,7 +27,7 @@
     "brand": "Pacevo",
     "size": "L"
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": 17,
   "committed_id": "P0872",
   "final_id": "P0872",
@@ -74,7 +74,7 @@
         "category": "track pants"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -85,7 +85,7 @@
         "category": "track pants"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -97,7 +97,7 @@
         "max_price": 1500
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -109,7 +109,7 @@
         "max_price": 1500
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

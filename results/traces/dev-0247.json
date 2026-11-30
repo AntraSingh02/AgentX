@@ -22,7 +22,7 @@
     "brand": "Kudova",
     "size": "11"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 11,
   "committed_id": "P0094",
   "final_id": "P0094",
@@ -77,7 +77,7 @@
         "category": "sneakers"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -88,7 +88,7 @@
         "category": "sneakers"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -100,7 +100,7 @@
         "brand": "Kudova"
       },
       "pending_cue": false,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -112,7 +112,7 @@
         "brand": "Kudova"
       },
       "pending_cue": true,
-      "n_candidates": 9,
+      "n_candidates": null,
       "commit": null
     },
     {

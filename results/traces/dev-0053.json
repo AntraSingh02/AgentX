@@ -17,7 +17,7 @@
     "colour": "green",
     "size": "10"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 7,
   "committed_id": "P0120",
   "final_id": "P0120",
@@ -40,7 +40,7 @@
         "category": "sneakers"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -51,7 +51,7 @@
         "category": "sneakers"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -63,7 +63,7 @@
         "colour": "green"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -75,7 +75,7 @@
         "colour": "green"
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {

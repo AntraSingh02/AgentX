@@ -25,7 +25,7 @@
     "max_price": 2500,
     "size": "XL"
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0251",
@@ -76,7 +76,7 @@
         "category": "t-shirts"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -88,7 +88,7 @@
         "category": "t-shirts"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -100,7 +100,7 @@
         "category": "t-shirts"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {

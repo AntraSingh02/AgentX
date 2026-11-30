@@ -29,7 +29,7 @@
     "brand": "Urbanyx",
     "max_price": 1100
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 18,
   "committed_id": "P0650",
   "final_id": "P0650",
@@ -145,7 +145,7 @@
         "category": "hoodies"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -157,7 +157,7 @@
         "category": "hoodies"
       },
       "pending_cue": true,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {

@@ -16,7 +16,7 @@
     "category": "kurtas",
     "size": "S"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0605",
@@ -75,7 +75,7 @@
         "category": "kurtas"
       },
       "pending_cue": false,
-      "n_candidates": 5,
+      "n_candidates": null,
       "commit": null
     },
     {

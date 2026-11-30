@@ -18,7 +18,7 @@
     "colour": "maroon",
     "size": "S"
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 9,
   "committed_id": "P0596",
   "final_id": "P0596",
@@ -49,7 +49,7 @@
         "category": "kurtas"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -60,7 +60,7 @@
         "category": "kurtas"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -72,7 +72,7 @@
         "max_price": 2600
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -84,7 +84,7 @@
         "max_price": 2600
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

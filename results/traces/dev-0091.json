@@ -13,9 +13,9 @@
     "category": "sandals",
     "size": "6"
   },
-  "searches": 2,
-  "commit_index": 5,
-  "committed_id": "P0171",
+  "searches": 1,
+  "commit_index": null,
+  "committed_id": null,
   "final_id": "P0171",
   "events": [
     {
@@ -36,7 +36,7 @@
         "category": "sandals"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -47,7 +47,7 @@
         "category": "sandals"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -59,7 +59,7 @@
         "size": "6"
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -71,8 +71,8 @@
         "size": "6"
       },
       "pending_cue": false,
-      "n_candidates": 1,
-      "commit": "P0171"
+      "n_candidates": null,
+      "commit": null
     },
     {
       "step": 6,
@@ -83,7 +83,7 @@
         "size": "6"
       },
       "pending_cue": false,
-      "n_candidates": 1,
+      "n_candidates": null,
       "commit": null
     }
   ]

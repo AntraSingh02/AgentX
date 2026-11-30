@@ -25,7 +25,7 @@
     "size": "10",
     "max_price": 3500
   },
-  "searches": 5,
+  "searches": 2,
   "commit_index": 16,
   "committed_id": "P0081",
   "final_id": "P0081",
@@ -74,7 +74,7 @@
         "category": "sneakers"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -85,7 +85,7 @@
         "category": "sneakers"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -97,7 +97,7 @@
         "brand": "Loomsy"
       },
       "pending_cue": false,
-      "n_candidates": 6,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -109,7 +109,7 @@
         "brand": "Loomsy"
       },
       "pending_cue": true,
-      "n_candidates": 6,
+      "n_candidates": null,
       "commit": null
     },
     {

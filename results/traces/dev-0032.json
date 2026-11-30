@@ -19,7 +19,7 @@
     "category": "sandals",
     "size": "8"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 9,
   "committed_id": "P0226",
   "final_id": "P0226",
@@ -78,7 +78,7 @@
         "category": "sandals"
       },
       "pending_cue": false,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -90,7 +90,7 @@
         "category": "sandals"
       },
       "pending_cue": true,
-      "n_candidates": 3,
+      "n_candidates": null,
       "commit": null
     },
     {

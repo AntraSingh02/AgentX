@@ -17,7 +17,7 @@
     "max_price": 1500,
     "colour": "gold"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 8,
   "committed_id": "P1024",
   "final_id": "P1024",
@@ -40,7 +40,7 @@
         "category": "watches"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -51,7 +51,7 @@
         "category": "watches"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {

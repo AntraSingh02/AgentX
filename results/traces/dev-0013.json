@@ -20,7 +20,7 @@
     "size": "7",
     "brand": "Zentrail"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 10,
   "committed_id": "P0075",
   "final_id": "P0075",
@@ -63,7 +63,7 @@
         "category": "running shoes"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -74,7 +74,7 @@
         "category": "running shoes"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -86,7 +86,7 @@
         "size": "7"
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -98,7 +98,7 @@
         "size": "7"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -110,7 +110,7 @@
         "size": "7"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {

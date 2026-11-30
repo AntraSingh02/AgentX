@@ -29,7 +29,7 @@
     "max_price": 2000,
     "size": "L"
   },
-  "searches": 4,
+  "searches": 2,
   "commit_index": 18,
   "committed_id": "P0634",
   "final_id": "P0634",
@@ -91,7 +91,7 @@
         "category": "hoodies"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -103,7 +103,7 @@
         "category": "hoodies"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -115,7 +115,7 @@
         "category": "hoodies"
       },
       "pending_cue": true,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

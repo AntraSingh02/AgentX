@@ -18,7 +18,7 @@
     "size": "XL",
     "max_price": 1500
   },
-  "searches": 4,
+  "searches": 1,
   "commit_index": 8,
   "committed_id": "P0656",
   "final_id": "P0656",
@@ -41,7 +41,7 @@
         "category": "hoodies"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -53,7 +53,7 @@
         "brand": "Urbanyx"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -65,7 +65,7 @@
         "brand": "Urbanyx"
       },
       "pending_cue": false,
-      "n_candidates": 8,
+      "n_candidates": null,
       "commit": null
     },
     {

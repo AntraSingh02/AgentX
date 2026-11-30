@@ -24,7 +24,7 @@
     "max_price": 900,
     "size": "XL"
   },
-  "searches": 5,
+  "searches": 2,
   "commit_index": null,
   "committed_id": null,
   "final_id": "P0329",
@@ -47,7 +47,7 @@
         "category": "shirts"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -58,7 +58,7 @@
         "category": "shirts"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -70,7 +70,7 @@
         "brand": "Northweft"
       },
       "pending_cue": false,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -82,7 +82,7 @@
         "brand": "Northweft"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -94,7 +94,7 @@
         "brand": "Northweft"
       },
       "pending_cue": true,
-      "n_candidates": 4,
+      "n_candidates": null,
       "commit": null
     },
     {

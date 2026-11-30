@@ -15,7 +15,7 @@
     "category": "caps",
     "colour": "beige"
   },
-  "searches": 2,
+  "searches": 1,
   "commit_index": 8,
   "committed_id": "P0953",
   "final_id": "P0953",
@@ -62,7 +62,7 @@
         "category": "caps"
       },
       "pending_cue": false,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -73,7 +73,7 @@
         "category": "caps"
       },
       "pending_cue": true,
-      "n_candidates": 7,
+      "n_candidates": null,
       "commit": null
     },
     {

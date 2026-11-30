@@ -20,7 +20,7 @@
     "max_price": 7500,
     "colour": "blue"
   },
-  "searches": 3,
+  "searches": 1,
   "commit_index": 10,
   "committed_id": "P0982",
   "final_id": "P0982",
@@ -59,7 +59,7 @@
         "category": "headphones"
       },
       "pending_cue": false,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
@@ -70,7 +70,7 @@
         "category": "headphones"
       },
       "pending_cue": true,
-      "n_candidates": 10,
+      "n_candidates": null,
       "commit": null
     },
     {
