@@ -1,0 +1,143 @@
+{
+  "request_id": "dev-0194",
+  "words": [
+    "do",
+    "you",
+    "have",
+    "size",
+    "8",
+    "blue",
+    "running",
+    "sneakers",
+    "Pacevo",
+    "brand",
+    "please"
+  ],
+  "final_filters": {
+    "size": "8",
+    "colour": "blue",
+    "category": "running shoes",
+    "brand": "Pacevo"
+  },
+  "searches": 2,
+  "commit_index": 10,
+  "committed_id": "P0054",
+  "final_id": "P0054",
+  "events": [
+    {
+      "step": 1,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "size",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "8",
+      "filters": {
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "blue",
+      "filters": {
+        "size": "8",
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "running",
+      "filters": {
+        "size": "8",
+        "colour": "blue"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "sneakers",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "Pacevo",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "brand",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0054"
+    },
+    {
+      "step": 11,
+      "word": "please",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

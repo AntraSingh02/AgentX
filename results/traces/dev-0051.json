@@ -1,0 +1,238 @@
+{
+  "request_id": "dev-0051",
+  "words": [
+    "I",
+    "need",
+    "dress",
+    "under",
+    "1,500,",
+    "by",
+    "Mehrin,",
+    "in",
+    "black",
+    "and",
+    "make",
+    "sure",
+    "it's",
+    "small",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "category": "dresses",
+    "max_price": 1500,
+    "brand": "Mehrin",
+    "colour": "black",
+    "size": "S"
+  },
+  "searches": 4,
+  "commit_index": 15,
+  "committed_id": "P0543",
+  "final_id": "P0543",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "dress",
+      "filters": {
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "under",
+      "filters": {
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "1,500,",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "by",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Mehrin,",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "in",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "black",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "and",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "make",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "sure",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "it's",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "small",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "black",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "for",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "black",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0543"
+    },
+    {
+      "step": 16,
+      "word": "a",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "black",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "wedding",
+      "filters": {
+        "category": "dresses",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "black",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

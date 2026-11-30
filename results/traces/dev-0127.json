@@ -1,0 +1,155 @@
+{
+  "request_id": "dev-0127",
+  "words": [
+    "mujhe",
+    "laal",
+    "t",
+    "shirt",
+    "large",
+    "aur",
+    "haan,",
+    "Loomsy",
+    "ka",
+    "dikhao",
+    "na"
+  ],
+  "final_filters": {
+    "colour": "red",
+    "category": "t-shirts",
+    "size": "L",
+    "brand": "Loomsy"
+  },
+  "searches": 3,
+  "commit_index": 9,
+  "committed_id": "P0304",
+  "final_id": "P0304",
+  "events": [
+    {
+      "step": 1,
+      "word": "mujhe",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "laal",
+      "filters": {
+        "colour": "red"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "t",
+      "filters": {
+        "colour": "red"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "shirt",
+      "filters": {
+        "colour": "red",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "large",
+      "filters": {
+        "colour": "red",
+        "category": "t-shirts",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "aur",
+      "filters": {
+        "colour": "red",
+        "category": "t-shirts",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "haan,",
+      "filters": {
+        "colour": "red",
+        "category": "t-shirts",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "Loomsy",
+      "filters": {
+        "colour": "red",
+        "category": "t-shirts",
+        "size": "L",
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "ka",
+      "filters": {
+        "colour": "red",
+        "category": "t-shirts",
+        "size": "L",
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0304"
+    },
+    {
+      "step": 10,
+      "word": "dikhao",
+      "filters": {
+        "colour": "red",
+        "category": "t-shirts",
+        "size": "L",
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "na",
+      "filters": {
+        "colour": "red",
+        "category": "t-shirts",
+        "size": "L",
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

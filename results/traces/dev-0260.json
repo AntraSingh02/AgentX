@@ -1,0 +1,134 @@
+{
+  "request_id": "dev-0260",
+  "words": [
+    "Wavlo",
+    "wristwatch",
+    "below",
+    "1500",
+    "in",
+    "golden",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "brand": "Wavlo",
+    "category": "watches",
+    "max_price": 1500,
+    "colour": "gold"
+  },
+  "searches": 3,
+  "commit_index": 8,
+  "committed_id": "P1024",
+  "final_id": "P1024",
+  "events": [
+    {
+      "step": 1,
+      "word": "Wavlo",
+      "filters": {
+        "brand": "Wavlo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "wristwatch",
+      "filters": {
+        "brand": "Wavlo",
+        "category": "watches"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "below",
+      "filters": {
+        "brand": "Wavlo",
+        "category": "watches"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "1500",
+      "filters": {
+        "brand": "Wavlo",
+        "category": "watches",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "in",
+      "filters": {
+        "brand": "Wavlo",
+        "category": "watches",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "golden",
+      "filters": {
+        "brand": "Wavlo",
+        "category": "watches",
+        "max_price": 1500,
+        "colour": "gold"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "for",
+      "filters": {
+        "brand": "Wavlo",
+        "category": "watches",
+        "max_price": 1500,
+        "colour": "gold"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "a",
+      "filters": {
+        "brand": "Wavlo",
+        "category": "watches",
+        "max_price": 1500,
+        "colour": "gold"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P1024"
+    },
+    {
+      "step": 9,
+      "word": "wedding",
+      "filters": {
+        "brand": "Wavlo",
+        "category": "watches",
+        "max_price": 1500,
+        "colour": "gold"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "request_id": "dev-0111",
+  "words": [
+    "show",
+    "me",
+    "red",
+    "rucksack",
+    "from",
+    "Zentrail,",
+    "under",
+    "1.5k"
+  ],
+  "final_filters": {
+    "colour": "red",
+    "category": "backpacks",
+    "brand": "Zentrail",
+    "max_price": 1500
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0902",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "red",
+      "filters": {
+        "colour": "red"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "rucksack",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "from",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Zentrail,",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks",
+        "brand": "Zentrail"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "under",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks",
+        "brand": "Zentrail"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "1.5k",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks",
+        "brand": "Zentrail",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

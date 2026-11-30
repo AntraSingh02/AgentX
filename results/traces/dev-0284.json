@@ -1,0 +1,224 @@
+{
+  "request_id": "dev-0284",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "size",
+    "seven",
+    "navy",
+    "blue",
+    "casual",
+    "shoes",
+    "up",
+    "to",
+    "four",
+    "thousand",
+    "five",
+    "hundred,",
+    "only",
+    "Loomsy"
+  ],
+  "final_filters": {
+    "size": "7",
+    "colour": "navy",
+    "category": "sneakers",
+    "max_price": 4500,
+    "brand": "Loomsy"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0086",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "size",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "seven",
+      "filters": {
+        "size": "7"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "navy",
+      "filters": {
+        "size": "7",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "blue",
+      "filters": {
+        "size": "7",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "casual",
+      "filters": {
+        "size": "7",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "shoes",
+      "filters": {
+        "size": "7",
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "up",
+      "filters": {
+        "size": "7",
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "to",
+      "filters": {
+        "size": "7",
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "four",
+      "filters": {
+        "size": "7",
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "thousand",
+      "filters": {
+        "size": "7",
+        "colour": "navy",
+        "category": "sneakers",
+        "max_price": 4000
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "five",
+      "filters": {
+        "size": "7",
+        "colour": "navy",
+        "category": "sneakers",
+        "max_price": 4000
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "hundred,",
+      "filters": {
+        "size": "7",
+        "colour": "navy",
+        "category": "sneakers",
+        "max_price": 4500
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "only",
+      "filters": {
+        "size": "7",
+        "colour": "navy",
+        "category": "sneakers",
+        "max_price": 4500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "Loomsy",
+      "filters": {
+        "size": "7",
+        "colour": "navy",
+        "category": "sneakers",
+        "max_price": 4500,
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

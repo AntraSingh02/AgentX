@@ -1,0 +1,174 @@
+{
+  "request_id": "dev-0110",
+  "words": [
+    "show",
+    "me",
+    "blue",
+    "running",
+    "sneakers",
+    "Strydo",
+    "brand",
+    "make",
+    "that",
+    "by",
+    "Pacevo,",
+    "size",
+    "nine"
+  ],
+  "final_filters": {
+    "colour": "blue",
+    "category": "running shoes",
+    "brand": "Pacevo",
+    "size": "9"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0055",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "blue",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "running",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sneakers",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Strydo",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "brand",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "make",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Strydo"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "that",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Strydo"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "by",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Strydo"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "Pacevo,",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "size",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "nine",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "brand": "Pacevo",
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

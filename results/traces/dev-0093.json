@@ -1,0 +1,202 @@
+{
+  "request_id": "dev-0093",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "navy",
+    "Strydo",
+    "slides",
+    "within",
+    "two",
+    "thousand",
+    "five",
+    "hundred,",
+    "size",
+    "9",
+    "UK"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "brand": "Strydo",
+    "category": "sandals",
+    "max_price": 2500,
+    "size": "9"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0190",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Strydo",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "slides",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "within",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "two",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "thousand",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo",
+        "category": "sandals",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "five",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo",
+        "category": "sandals",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "hundred,",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo",
+        "category": "sandals",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo",
+        "category": "sandals",
+        "max_price": 2500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "9",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo",
+        "category": "sandals",
+        "max_price": 2500,
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "UK",
+      "filters": {
+        "colour": "navy",
+        "brand": "Strydo",
+        "category": "sandals",
+        "max_price": 2500,
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

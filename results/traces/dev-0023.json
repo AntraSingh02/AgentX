@@ -1,0 +1,129 @@
+{
+  "request_id": "dev-0023",
+  "words": [
+    "I",
+    "need",
+    "gray",
+    "Zentrail",
+    "trackpants",
+    "L",
+    "size,",
+    "max",
+    "2k"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "brand": "Zentrail",
+    "category": "track pants",
+    "size": "L",
+    "max_price": 2000
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0792",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "gray",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Zentrail",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "trackpants",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "L",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "size,",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "max",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "2k",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants",
+        "size": "L",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

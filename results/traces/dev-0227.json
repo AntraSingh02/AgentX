@@ -1,0 +1,153 @@
+{
+  "request_id": "dev-0227",
+  "words": [
+    "mere",
+    "liye",
+    "grey",
+    "rucksack",
+    "Urbanyx",
+    "brand",
+    "pandrah",
+    "sau",
+    "se",
+    "kam",
+    "chahiye"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "category": "backpacks",
+    "brand": "Urbanyx",
+    "max_price": 1500
+  },
+  "searches": 3,
+  "commit_index": 10,
+  "committed_id": "P0884",
+  "final_id": "P0884",
+  "events": [
+    {
+      "step": 1,
+      "word": "mere",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "liye",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "grey",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "rucksack",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "brand",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "pandrah",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "sau",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "brand": "Urbanyx",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "se",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "brand": "Urbanyx",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "kam",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "brand": "Urbanyx",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0884"
+    },
+    {
+      "step": 11,
+      "word": "chahiye",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "brand": "Urbanyx",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

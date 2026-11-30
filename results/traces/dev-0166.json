@@ -1,0 +1,94 @@
+{
+  "request_id": "dev-0166",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "Tanaro",
+    "red",
+    "dress",
+    "small"
+  ],
+  "final_filters": {
+    "brand": "Tanaro",
+    "colour": "red",
+    "category": "dresses",
+    "size": "S"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0476",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Tanaro",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "red",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "red"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "dress",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "red",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "small",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "red",
+        "category": "dresses",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

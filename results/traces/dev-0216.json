@@ -1,0 +1,183 @@
+{
+  "request_id": "dev-0216",
+  "words": [
+    "Loomsy",
+    "maroon",
+    "dress",
+    "size",
+    "M,",
+    "for",
+    "under",
+    "two",
+    "thousand",
+    "as",
+    "a",
+    "gift"
+  ],
+  "final_filters": {
+    "brand": "Loomsy",
+    "colour": "maroon",
+    "category": "dresses",
+    "size": "M",
+    "max_price": 2000
+  },
+  "searches": 3,
+  "commit_index": 6,
+  "committed_id": "P0513",
+  "final_id": "P0513",
+  "events": [
+    {
+      "step": 1,
+      "word": "Loomsy",
+      "filters": {
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "maroon",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "dress",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "size",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "M,",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "for",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0513"
+    },
+    {
+      "step": 7,
+      "word": "under",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "two",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "thousand",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "as",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "a",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "gift",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "maroon",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

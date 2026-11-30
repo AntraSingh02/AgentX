@@ -1,0 +1,232 @@
+{
+  "request_id": "dev-0263",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "Northweft",
+    "jacket",
+    "S",
+    "size,",
+    "in",
+    "olive",
+    "green.",
+    "and",
+    "budget",
+    "\u20b91,700",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "brand": "Northweft",
+    "category": "jackets",
+    "size": "S",
+    "colour": "olive",
+    "max_price": 1700
+  },
+  "searches": 4,
+  "commit_index": 15,
+  "committed_id": "P0718",
+  "final_id": "P0718",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Northweft",
+      "filters": {
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "jacket",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "S",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size,",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "in",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "olive",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "green.",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "and",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S",
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "budget",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S",
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "\u20b91,700",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S",
+        "colour": "olive",
+        "max_price": 1700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "for",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S",
+        "colour": "olive",
+        "max_price": 1700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0718"
+    },
+    {
+      "step": 16,
+      "word": "a",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S",
+        "colour": "olive",
+        "max_price": 1700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "wedding",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "size": "S",
+        "colour": "olive",
+        "max_price": 1700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

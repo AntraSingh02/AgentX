@@ -1,0 +1,129 @@
+{
+  "request_id": "dev-0169",
+  "words": [
+    "mujhe",
+    "Pacevo",
+    "navy",
+    "casual",
+    "sneakers",
+    "das",
+    "number",
+    "hai",
+    "kya?"
+  ],
+  "final_filters": {
+    "brand": "Pacevo",
+    "colour": "navy",
+    "category": "sneakers",
+    "size": "10"
+  },
+  "searches": 2,
+  "commit_index": 8,
+  "committed_id": "P0139",
+  "final_id": "P0139",
+  "events": [
+    {
+      "step": 1,
+      "word": "mujhe",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "Pacevo",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "casual",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sneakers",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "das",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "number",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "sneakers",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "hai",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "sneakers",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0139"
+    },
+    {
+      "step": 9,
+      "word": "kya?",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "sneakers",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

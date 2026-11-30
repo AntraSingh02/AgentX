@@ -1,0 +1,140 @@
+{
+  "request_id": "dev-0211",
+  "words": [
+    "black",
+    "hoodie",
+    "Urbanyx",
+    "brand,",
+    "XL",
+    "within",
+    "1,500",
+    "for",
+    "office"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "category": "hoodies",
+    "brand": "Urbanyx",
+    "size": "XL",
+    "max_price": 1500
+  },
+  "searches": 4,
+  "commit_index": 8,
+  "committed_id": "P0656",
+  "final_id": "P0656",
+  "events": [
+    {
+      "step": 1,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "hoodie",
+      "filters": {
+        "colour": "black",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "black",
+        "category": "hoodies",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "brand,",
+      "filters": {
+        "colour": "black",
+        "category": "hoodies",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "XL",
+      "filters": {
+        "colour": "black",
+        "category": "hoodies",
+        "brand": "Urbanyx",
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "within",
+      "filters": {
+        "colour": "black",
+        "category": "hoodies",
+        "brand": "Urbanyx",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "1,500",
+      "filters": {
+        "colour": "black",
+        "category": "hoodies",
+        "brand": "Urbanyx",
+        "size": "XL",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "for",
+      "filters": {
+        "colour": "black",
+        "category": "hoodies",
+        "brand": "Urbanyx",
+        "size": "XL",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0656"
+    },
+    {
+      "step": 9,
+      "word": "office",
+      "filters": {
+        "colour": "black",
+        "category": "hoodies",
+        "brand": "Urbanyx",
+        "size": "XL",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "request_id": "dev-0200",
+  "words": [
+    "mere",
+    "liye",
+    "beige",
+    "casual",
+    "shoes",
+    "from",
+    "Loomsy,",
+    "size",
+    "10",
+    "under",
+    "three",
+    "thousand",
+    "five",
+    "hundred",
+    "hai",
+    "kya?"
+  ],
+  "final_filters": {
+    "colour": "beige",
+    "category": "sneakers",
+    "brand": "Loomsy",
+    "size": "10",
+    "max_price": 3500
+  },
+  "searches": 5,
+  "commit_index": 16,
+  "committed_id": "P0081",
+  "final_id": "P0081",
+  "events": [
+    {
+      "step": 1,
+      "word": "mere",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "liye",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "beige",
+      "filters": {
+        "colour": "beige"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "casual",
+      "filters": {
+        "colour": "beige"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "shoes",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "from",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Loomsy,",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "10",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "under",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "three",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "thousand",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy",
+        "size": "10",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "five",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy",
+        "size": "10",
+        "max_price": 3000
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "hundred",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy",
+        "size": "10",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "hai",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy",
+        "size": "10",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "kya?",
+      "filters": {
+        "colour": "beige",
+        "category": "sneakers",
+        "brand": "Loomsy",
+        "size": "10",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0081"
+    }
+  ]
+}

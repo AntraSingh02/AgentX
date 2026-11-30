@@ -1,0 +1,139 @@
+{
+  "request_id": "dev-0179",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "navy",
+    "blue",
+    "dress",
+    "only",
+    "Mehrin,",
+    "size",
+    "XS"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "dresses",
+    "brand": "Mehrin",
+    "size": "XS"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0497",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "blue",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "dress",
+      "filters": {
+        "colour": "navy",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "only",
+      "filters": {
+        "colour": "navy",
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "Mehrin,",
+      "filters": {
+        "colour": "navy",
+        "category": "dresses",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "category": "dresses",
+        "brand": "Mehrin"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "XS",
+      "filters": {
+        "colour": "navy",
+        "category": "dresses",
+        "brand": "Mehrin",
+        "size": "XS"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

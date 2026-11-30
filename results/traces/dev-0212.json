@@ -1,0 +1,160 @@
+{
+  "request_id": "dev-0212",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "um",
+    "Tanaro",
+    "M",
+    "size",
+    "pink",
+    "shirt",
+    "below",
+    "900",
+    "rupees"
+  ],
+  "final_filters": {
+    "brand": "Tanaro",
+    "size": "M",
+    "colour": "pink",
+    "category": "shirts",
+    "max_price": 900
+  },
+  "searches": 2,
+  "commit_index": 12,
+  "committed_id": "P0318",
+  "final_id": "P0318",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "um",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Tanaro",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "M",
+      "filters": {
+        "brand": "Tanaro",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "size",
+      "filters": {
+        "brand": "Tanaro",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "pink",
+      "filters": {
+        "brand": "Tanaro",
+        "size": "M",
+        "colour": "pink"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "shirt",
+      "filters": {
+        "brand": "Tanaro",
+        "size": "M",
+        "colour": "pink",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "below",
+      "filters": {
+        "brand": "Tanaro",
+        "size": "M",
+        "colour": "pink",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "900",
+      "filters": {
+        "brand": "Tanaro",
+        "size": "M",
+        "colour": "pink",
+        "category": "shirts",
+        "max_price": 900
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "rupees",
+      "filters": {
+        "brand": "Tanaro",
+        "size": "M",
+        "colour": "pink",
+        "category": "shirts",
+        "max_price": 900
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0318"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "request_id": "dev-0186",
+  "words": [
+    "Urbanyx",
+    "um",
+    "jacket",
+    "in",
+    "olive",
+    "double",
+    "XL",
+    "as",
+    "a",
+    "gift"
+  ],
+  "final_filters": {
+    "brand": "Urbanyx",
+    "category": "jackets",
+    "colour": "olive",
+    "size": "XXL"
+  },
+  "searches": 3,
+  "commit_index": 8,
+  "committed_id": "P0780",
+  "final_id": "P0780",
+  "events": [
+    {
+      "step": 1,
+      "word": "Urbanyx",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "um",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "jacket",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "in",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "olive",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "double",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "XL",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "colour": "olive",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "as",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "colour": "olive",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0780"
+    },
+    {
+      "step": 9,
+      "word": "a",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "colour": "olive",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "gift",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "colour": "olive",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

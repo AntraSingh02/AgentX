@@ -1,0 +1,288 @@
+{
+  "request_id": "dev-0151",
+  "words": [
+    "I'd",
+    "like",
+    "Kudova",
+    "sneakers",
+    "below",
+    "3500",
+    "rupees,",
+    "in",
+    "navy,",
+    "size",
+    "8",
+    "UK.",
+    "sorry,",
+    "I",
+    "meant",
+    "UK",
+    "9",
+    "for",
+    "my",
+    "dad"
+  ],
+  "final_filters": {
+    "brand": "Kudova",
+    "category": "sneakers",
+    "max_price": 3500,
+    "colour": "navy",
+    "size": "9"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0106",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'd",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "like",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Kudova",
+      "filters": {
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "sneakers",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "below",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "3500",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "rupees,",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "in",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "navy,",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "size",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "8",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "UK.",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "sorry,",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "I",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "meant",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "UK",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "9",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "for",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 19,
+      "word": "my",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 20,
+      "word": "dad",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

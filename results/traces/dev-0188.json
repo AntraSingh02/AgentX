@@ -1,0 +1,207 @@
+{
+  "request_id": "dev-0188",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "Urbanyx",
+    "size",
+    "seven",
+    "floaters",
+    "in",
+    "black,",
+    "up",
+    "to",
+    "0.7k",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "brand": "Urbanyx",
+    "size": "7",
+    "category": "sandals",
+    "colour": "black",
+    "max_price": 700
+  },
+  "searches": 3,
+  "commit_index": 13,
+  "committed_id": "P0168",
+  "final_id": "P0168",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Urbanyx",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "size",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "seven",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "floaters",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "in",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "black,",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7",
+        "category": "sandals",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "up",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7",
+        "category": "sandals",
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "to",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7",
+        "category": "sandals",
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "0.7k",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7",
+        "category": "sandals",
+        "colour": "black",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "for",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7",
+        "category": "sandals",
+        "colour": "black",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0168"
+    },
+    {
+      "step": 14,
+      "word": "a",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7",
+        "category": "sandals",
+        "colour": "black",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "wedding",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "7",
+        "category": "sandals",
+        "colour": "black",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

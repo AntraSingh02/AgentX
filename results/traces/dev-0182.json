@@ -1,0 +1,210 @@
+{
+  "request_id": "dev-0182",
+  "words": [
+    "navy",
+    "blue",
+    "hoodie",
+    "hmm,",
+    "size",
+    "L,",
+    "actually",
+    "size",
+    "S",
+    "by",
+    "Urbanyx",
+    "need",
+    "it",
+    "this",
+    "week"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "hoodies",
+    "size": "S",
+    "brand": "Urbanyx"
+  },
+  "searches": 3,
+  "commit_index": 14,
+  "committed_id": "P0632",
+  "final_id": "P0632",
+  "events": [
+    {
+      "step": 1,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "blue",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "hoodie",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "hmm,",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "L,",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "actually",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "S",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "by",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "S",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "need",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "S",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "it",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "S",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "this",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "S",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0632"
+    },
+    {
+      "step": 15,
+      "word": "week",
+      "filters": {
+        "colour": "navy",
+        "category": "hoodies",
+        "size": "S",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "request_id": "dev-0274",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "jogging",
+    "shoes",
+    "in",
+    "black",
+    "size",
+    "10",
+    "only",
+    "Pacevo.",
+    "sorry,",
+    "I",
+    "meant",
+    "size",
+    "nine"
+  ],
+  "final_filters": {
+    "category": "running shoes",
+    "colour": "black",
+    "size": "9",
+    "brand": "Pacevo"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0063",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "jogging",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "shoes",
+      "filters": {
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "in",
+      "filters": {
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "black",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "10",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "only",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "Pacevo.",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black",
+        "size": "10",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "sorry,",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black",
+        "size": "10",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "I",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black",
+        "size": "10",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "meant",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black",
+        "size": "10",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "size",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black",
+        "size": "10",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "nine",
+      "filters": {
+        "category": "running shoes",
+        "colour": "black",
+        "size": "9",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

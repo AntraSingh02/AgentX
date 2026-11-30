@@ -1,0 +1,93 @@
+{
+  "request_id": "dev-0281",
+  "words": [
+    "looking",
+    "for",
+    "black",
+    "running",
+    "sneakers",
+    "size",
+    "6"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "category": "running shoes",
+    "size": "6"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0077",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "running",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sneakers",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "6",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "size": "6"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

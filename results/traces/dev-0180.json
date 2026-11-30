@@ -1,0 +1,170 @@
+{
+  "request_id": "dev-0180",
+  "words": [
+    "show",
+    "me",
+    "Urbanyx",
+    "black",
+    "floaters",
+    "size",
+    "8",
+    "UK",
+    "less",
+    "than",
+    "seven",
+    "hundred"
+  ],
+  "final_filters": {
+    "brand": "Urbanyx",
+    "colour": "black",
+    "category": "sandals",
+    "size": "8",
+    "max_price": 700
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0169",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Urbanyx",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "black",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "floaters",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "black",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "black",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "8",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "black",
+        "category": "sandals",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "UK",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "black",
+        "category": "sandals",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "less",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "black",
+        "category": "sandals",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "than",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "black",
+        "category": "sandals",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "seven",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "black",
+        "category": "sandals",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "hundred",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "black",
+        "category": "sandals",
+        "size": "8",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

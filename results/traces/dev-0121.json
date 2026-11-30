@@ -1,0 +1,204 @@
+{
+  "request_id": "dev-0121",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "Pacevo",
+    "running",
+    "sneakers",
+    "in",
+    "red",
+    "UK",
+    "8",
+    "if",
+    "you",
+    "have",
+    "it"
+  ],
+  "final_filters": {
+    "brand": "Pacevo",
+    "category": "running shoes",
+    "colour": "red",
+    "size": "8"
+  },
+  "searches": 3,
+  "commit_index": 13,
+  "committed_id": "P0058",
+  "final_id": "P0058",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Pacevo",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "running",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "sneakers",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "in",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "red",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "colour": "red"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "UK",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "colour": "red"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "8",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "colour": "red",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "if",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "colour": "red",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0058"
+    },
+    {
+      "step": 14,
+      "word": "you",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "colour": "red",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "have",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "colour": "red",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "it",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "colour": "red",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

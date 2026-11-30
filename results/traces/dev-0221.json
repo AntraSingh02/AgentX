@@ -1,0 +1,104 @@
+{
+  "request_id": "dev-0221",
+  "words": [
+    "Pacevo",
+    "navy",
+    "blue",
+    "casual",
+    "sneakers",
+    "UK",
+    "6"
+  ],
+  "final_filters": {
+    "brand": "Pacevo",
+    "colour": "navy",
+    "category": "sneakers",
+    "size": "6"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0135",
+  "events": [
+    {
+      "step": 1,
+      "word": "Pacevo",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "navy",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "blue",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "casual",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sneakers",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "UK",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "6",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "sneakers",
+        "size": "6"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

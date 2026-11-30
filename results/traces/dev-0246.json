@@ -1,0 +1,191 @@
+{
+  "request_id": "dev-0246",
+  "words": [
+    "ek",
+    "black",
+    "Urbanyx",
+    "hoodie",
+    "max",
+    "one",
+    "thousand",
+    "one",
+    "hundred",
+    "L",
+    "size",
+    "dikhao",
+    "na"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "brand": "Urbanyx",
+    "category": "hoodies",
+    "max_price": 1100,
+    "size": "L"
+  },
+  "searches": 3,
+  "commit_index": 12,
+  "committed_id": "P0655",
+  "final_id": "P0655",
+  "events": [
+    {
+      "step": 1,
+      "word": "ek",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "hoodie",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "max",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "one",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "thousand",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 0,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "one",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 0,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "hundred",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "max_price": 1100
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "L",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "max_price": 1100,
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "size",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "max_price": 1100,
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "dikhao",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "max_price": 1100,
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0655"
+    },
+    {
+      "step": 13,
+      "word": "na",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "max_price": 1100,
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

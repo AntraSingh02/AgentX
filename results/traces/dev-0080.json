@@ -1,0 +1,179 @@
+{
+  "request_id": "dev-0080",
+  "words": [
+    "looking",
+    "for",
+    "Loomsy",
+    "dress",
+    "not",
+    "more",
+    "than",
+    "1.5k",
+    "in",
+    "white.",
+    "also,",
+    "M",
+    "size"
+  ],
+  "final_filters": {
+    "brand": "Loomsy",
+    "category": "dresses",
+    "max_price": 1500,
+    "colour": "white",
+    "size": "M"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0505",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Loomsy",
+      "filters": {
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "dress",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "not",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "more",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "than",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "1.5k",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "in",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "white.",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "max_price": 1500,
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "also,",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "max_price": 1500,
+        "colour": "white"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "M",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "max_price": 1500,
+        "colour": "white",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "size",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "max_price": 1500,
+        "colour": "white",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "request_id": "dev-0012",
+  "words": [
+    "Strydo",
+    "runners",
+    "size",
+    "11",
+    "UK,",
+    "and",
+    "in",
+    "blue"
+  ],
+  "final_filters": {
+    "brand": "Strydo",
+    "category": "running shoes",
+    "size": "11",
+    "colour": "blue"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0040",
+  "events": [
+    {
+      "step": 1,
+      "word": "Strydo",
+      "filters": {
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "runners",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "size",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "11",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "UK,",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "and",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "in",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "blue",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11",
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

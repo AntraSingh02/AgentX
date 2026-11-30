@@ -1,0 +1,212 @@
+{
+  "request_id": "dev-0214",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "navy",
+    "Loomsy",
+    "shirt",
+    "size",
+    "M,",
+    "max",
+    "2,300,",
+    "no,",
+    "change",
+    "that",
+    "to",
+    "dress"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "brand": "Loomsy",
+    "category": "dresses",
+    "size": "M",
+    "max_price": 2300
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0492",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Loomsy",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "shirt",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "M,",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "max",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "2,300,",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "M",
+        "max_price": 2300
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "no,",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "M",
+        "max_price": 2300
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "change",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "M",
+        "max_price": 2300
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "that",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "M",
+        "max_price": 2300
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "to",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "M",
+        "max_price": 2300
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "dress",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 2300
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "request_id": "dev-0079",
+  "words": [
+    "black",
+    "rucksack",
+    "up",
+    "to",
+    "1,500,",
+    "from",
+    "Zentrail,",
+    "sorry,",
+    "from",
+    "Urbanyx"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "category": "backpacks",
+    "max_price": 1500,
+    "brand": "Urbanyx"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0882",
+  "events": [
+    {
+      "step": 1,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "rucksack",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "up",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "to",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "1,500,",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "from",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Zentrail,",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks",
+        "max_price": 1500,
+        "brand": "Zentrail"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "sorry,",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks",
+        "max_price": 1500,
+        "brand": "Zentrail"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "from",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks",
+        "max_price": 1500,
+        "brand": "Zentrail"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks",
+        "max_price": 1500,
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

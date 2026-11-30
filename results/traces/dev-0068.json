@@ -1,0 +1,170 @@
+{
+  "request_id": "dev-0068",
+  "words": [
+    "mujhe",
+    "like",
+    "kaala",
+    "Urbanyx",
+    "jacket",
+    "budget",
+    "saadhe",
+    "teen",
+    "hazaar,",
+    "M",
+    "size",
+    "milega?"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "brand": "Urbanyx",
+    "category": "jackets",
+    "max_price": 3500,
+    "size": "M"
+  },
+  "searches": 3,
+  "commit_index": 12,
+  "committed_id": "P0732",
+  "final_id": "P0732",
+  "events": [
+    {
+      "step": 1,
+      "word": "mujhe",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "like",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "kaala",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "jacket",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "budget",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "saadhe",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "teen",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "hazaar,",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "M",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "max_price": 3500,
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "size",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "max_price": 3500,
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "milega?",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "jackets",
+        "max_price": 3500,
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0732"
+    }
+  ]
+}

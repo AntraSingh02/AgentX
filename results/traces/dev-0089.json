@@ -1,0 +1,190 @@
+{
+  "request_id": "dev-0089",
+  "words": [
+    "casual",
+    "sneakers",
+    "size",
+    "9,",
+    "by",
+    "Kudova.",
+    "oh",
+    "and",
+    "it",
+    "has",
+    "to",
+    "be",
+    "in",
+    "white"
+  ],
+  "final_filters": {
+    "category": "sneakers",
+    "size": "9",
+    "brand": "Kudova",
+    "colour": "white"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0148",
+  "events": [
+    {
+      "step": 1,
+      "word": "casual",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "sneakers",
+      "filters": {
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "size",
+      "filters": {
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "9,",
+      "filters": {
+        "category": "sneakers",
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "by",
+      "filters": {
+        "category": "sneakers",
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Kudova.",
+      "filters": {
+        "category": "sneakers",
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "oh",
+      "filters": {
+        "category": "sneakers",
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "and",
+      "filters": {
+        "category": "sneakers",
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "it",
+      "filters": {
+        "category": "sneakers",
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "has",
+      "filters": {
+        "category": "sneakers",
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "to",
+      "filters": {
+        "category": "sneakers",
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "be",
+      "filters": {
+        "category": "sneakers",
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "in",
+      "filters": {
+        "category": "sneakers",
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "white",
+      "filters": {
+        "category": "sneakers",
+        "size": "9",
+        "brand": "Kudova",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

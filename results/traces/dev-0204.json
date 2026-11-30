@@ -1,0 +1,212 @@
+{
+  "request_id": "dev-0204",
+  "words": [
+    "blue",
+    "pair",
+    "of",
+    "jeans",
+    "within",
+    "rs",
+    "2000",
+    "only",
+    "Northweft",
+    "or",
+    "rather",
+    "from",
+    "Urbanyx,",
+    "36",
+    "waist"
+  ],
+  "final_filters": {
+    "colour": "blue",
+    "category": "jeans",
+    "max_price": 2000,
+    "brand": "Urbanyx",
+    "size": "36"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0437",
+  "events": [
+    {
+      "step": 1,
+      "word": "blue",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "pair",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "of",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "jeans",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "within",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "rs",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "2000",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "only",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "Northweft",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans",
+        "max_price": 2000,
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "or",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans",
+        "max_price": 2000,
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "rather",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans",
+        "max_price": 2000,
+        "brand": "Northweft"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "from",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans",
+        "max_price": 2000,
+        "brand": "Northweft"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "Urbanyx,",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans",
+        "max_price": 2000,
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "36",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans",
+        "max_price": 2000,
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "waist",
+      "filters": {
+        "colour": "blue",
+        "category": "jeans",
+        "max_price": 2000,
+        "brand": "Urbanyx",
+        "size": "36"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

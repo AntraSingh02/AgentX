@@ -1,0 +1,144 @@
+{
+  "request_id": "dev-0250",
+  "words": [
+    "looking",
+    "for",
+    "green,",
+    "no",
+    "no,",
+    "maroon",
+    "kurta",
+    "max",
+    "1500,",
+    "M",
+    "size"
+  ],
+  "final_filters": {
+    "colour": "maroon",
+    "category": "kurtas",
+    "max_price": 1500,
+    "size": "M"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0555",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "green,",
+      "filters": {
+        "colour": "green"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "no",
+      "filters": {
+        "colour": "green"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "no,",
+      "filters": {
+        "colour": "green"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "maroon",
+      "filters": {
+        "colour": "maroon"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "kurta",
+      "filters": {
+        "colour": "maroon",
+        "category": "kurtas"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "max",
+      "filters": {
+        "colour": "maroon",
+        "category": "kurtas"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "1500,",
+      "filters": {
+        "colour": "maroon",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "M",
+      "filters": {
+        "colour": "maroon",
+        "category": "kurtas",
+        "max_price": 1500,
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "size",
+      "filters": {
+        "colour": "maroon",
+        "category": "kurtas",
+        "max_price": 1500,
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

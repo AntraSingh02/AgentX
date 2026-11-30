@@ -1,0 +1,120 @@
+{
+  "request_id": "dev-0009",
+  "words": [
+    "show",
+    "me",
+    "olive",
+    "hooded",
+    "sweatshirt",
+    "up",
+    "to",
+    "\u20b91500,",
+    "XS"
+  ],
+  "final_filters": {
+    "colour": "olive",
+    "category": "hoodies",
+    "max_price": 1500,
+    "size": "XS"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0677",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "olive",
+      "filters": {
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "hooded",
+      "filters": {
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sweatshirt",
+      "filters": {
+        "colour": "olive",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "up",
+      "filters": {
+        "colour": "olive",
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "to",
+      "filters": {
+        "colour": "olive",
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "\u20b91500,",
+      "filters": {
+        "colour": "olive",
+        "category": "hoodies",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "XS",
+      "filters": {
+        "colour": "olive",
+        "category": "hoodies",
+        "max_price": 1500,
+        "size": "XS"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "request_id": "dev-0109",
+  "words": [
+    "I'd",
+    "like",
+    "navy",
+    "blue",
+    "Loomsy",
+    "sneakers",
+    "size",
+    "six,",
+    "under",
+    "7500"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "size": "6",
+    "max_price": 7500
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0155",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'd",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "like",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "blue",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Loomsy",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "sneakers",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "six,",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "sneakers",
+        "size": "6"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "under",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "sneakers",
+        "size": "6"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "7500",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "sneakers",
+        "size": "6",
+        "max_price": 7500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

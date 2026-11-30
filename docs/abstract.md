@@ -1,0 +1,16 @@
+# Anticipator: A Calibrated Streaming Agent for Anticipatory Commerce
+
+**Impact.** Standard shopping assistants wait until a shopper finishes typing before searching, adding unnecessary latency. Anticipator reads a request one word at a time, infers structured filters (`category`, `colour`, `size`, `brand`, `max_price`) from partial prefixes, triggers searches early, and commits to a product as soon as it is safe—without ever showing the wrong item. On the 300-request public dev set, Anticipator nearly doubles the baseline score from **20.0 to 39.8** while raising accuracy from **0.527 to 0.997** and maintaining **zero wrong commits**.
+
+**Innovation.**
+1. *Catalogue-grounded incremental extraction:* Vocabularies for categories, colours, brands, and sizes are constructed directly from `catalogue.csv` at startup rather than memorised from dev strings, ensuring generalisation to unseen phrasings.
+2. *Calibrated commit scorer & safety gate:* An isotonic-calibrated logistic regression scorer trained with 5-fold GroupKFold CV (grouped by request, threshold `τ = 0.83` with a `+0.03` safety margin) estimates commit probability, paired with a settle-window and `pending_cue` guard to eliminate premature commits right before user pivots.
+3. *Explicit correction & late-constraint handling:* A slot revision log detects pivots (`oops`, `sorry`, `no, change that to`, `actually, make it`, `I mean`), overwrites the corresponding slot, invalidates cached searches, and enforces a 2-token cooldown. Late constraints (`also`, `and`, `from <brand>`) tighten filters without breaking prior state.
+4. *Code-mixed & Indian number support:* Normalisation handles `0.8k`, `forty five hundred`, `one thousand five hundred`, Hindi–English colour/category terms (`kaala`, `tak`), and `saadhe teen hazaar`, plus post-position sizes (`30 waist`, `das number`).
+5. *Budgeted search gating:* Retrieval runs only when the filter state changes and `category` plus at least two slots are present, with results cached by `frozenset(filters)` and capped via `max_searches`.
+
+**Build Summary.** Anticipator is a pure-Python streaming pipeline: `normalise.py` → `slots.py` → `state.py` → `gate.py` → `agent.py`. At `observe(word)`, it updates incremental slot state, queries `tools.search()` only on meaningful state transitions, and emits `{"commit": product_id}` when the safety gate clears. At `finish()`, it performs final verification against the full request with progressive filter backoff.
+
+**Results.** On `dev.jsonl` (300 requests): **0.997** accuracy (baseline 0.527), **0** wrong commits across all 300 requests, **0.96** mean words saved (**7.0%** earliness; oracle 16.3%), and **3.12** searches per request (**2.12** wasted). By subset: `plain` (177) scores **41.3** (1.000 acc, 0 wrong), `late_constraint` (50) scores **38.6** (1.000 acc, 0 wrong), `code_mixed` (25) scores **39.5** (1.000 acc, 0 wrong), and `correction` (55) scores **36.3** (0.982 acc, 0 wrong). Filter extraction achieves **1.00** accuracy across all five slots.
+
+**Cost Estimate and Scale.** Because the core pipeline uses zero LLM calls at inference, runtime cost is **₹0 per request** with **1.48 ms/word** mean latency (3.77 ms p95) on a standard laptop. Filter-based retrieval over an inverted index scales cleanly to millions of SKUs.

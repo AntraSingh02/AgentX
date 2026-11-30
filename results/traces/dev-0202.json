@@ -1,0 +1,136 @@
+{
+  "request_id": "dev-0202",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "yellow",
+    "dress",
+    "Mehrin",
+    "brand",
+    "within",
+    "3500",
+    "XL"
+  ],
+  "final_filters": {
+    "colour": "yellow",
+    "category": "dresses",
+    "brand": "Mehrin",
+    "max_price": 3500,
+    "size": "XL"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0524",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "yellow",
+      "filters": {
+        "colour": "yellow"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "dress",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Mehrin",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "brand",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "within",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "brand": "Mehrin"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "3500",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "brand": "Mehrin",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "XL",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "brand": "Mehrin",
+        "max_price": 3500,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

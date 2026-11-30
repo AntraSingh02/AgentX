@@ -1,0 +1,133 @@
+{
+  "request_id": "dev-0124",
+  "words": [
+    "navy",
+    "like",
+    "denims",
+    "max",
+    "1.5k,",
+    "only",
+    "Tanaro",
+    "30",
+    "waist"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "jeans",
+    "max_price": 1500,
+    "brand": "Tanaro",
+    "size": "30"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0416",
+  "events": [
+    {
+      "step": 1,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "like",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "denims",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "max",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "1.5k,",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "only",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Tanaro",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "max_price": 1500,
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "30",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "max_price": 1500,
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "waist",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "max_price": 1500,
+        "brand": "Tanaro",
+        "size": "30"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

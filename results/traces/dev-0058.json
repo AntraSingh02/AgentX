@@ -1,0 +1,149 @@
+{
+  "request_id": "dev-0058",
+  "words": [
+    "do",
+    "you",
+    "have",
+    "Urbanyx",
+    "hoodie",
+    "in",
+    "navy,",
+    "size",
+    "S",
+    "max",
+    "\u20b91,500"
+  ],
+  "final_filters": {
+    "brand": "Urbanyx",
+    "category": "hoodies",
+    "colour": "navy",
+    "size": "S",
+    "max_price": 1500
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0632",
+  "events": [
+    {
+      "step": 1,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Urbanyx",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "hoodie",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "in",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "navy,",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "S",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "colour": "navy",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "max",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "colour": "navy",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "\u20b91,500",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "colour": "navy",
+        "size": "S",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

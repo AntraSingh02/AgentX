@@ -1,0 +1,208 @@
+{
+  "request_id": "dev-0060",
+  "words": [
+    "get",
+    "me",
+    "Pacevo",
+    "yellow",
+    "make",
+    "that",
+    "navy",
+    "blue",
+    "tshirt",
+    "XL",
+    "budget",
+    "0.7k",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "brand": "Pacevo",
+    "colour": "navy",
+    "category": "t-shirts",
+    "size": "XL",
+    "max_price": 700
+  },
+  "searches": 3,
+  "commit_index": 13,
+  "committed_id": "P0279",
+  "final_id": "P0279",
+  "events": [
+    {
+      "step": 1,
+      "word": "get",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Pacevo",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "yellow",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "yellow"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "make",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "yellow"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "that",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "yellow"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "navy",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "blue",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "tshirt",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "XL",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "budget",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "0.7k",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XL",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "for",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XL",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0279"
+    },
+    {
+      "step": 14,
+      "word": "a",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XL",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "wedding",
+      "filters": {
+        "brand": "Pacevo",
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XL",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

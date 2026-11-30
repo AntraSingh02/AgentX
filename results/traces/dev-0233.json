@@ -1,0 +1,130 @@
+{
+  "request_id": "dev-0233",
+  "words": [
+    "do",
+    "you",
+    "have",
+    "pink",
+    "dress",
+    "size",
+    "XL",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "colour": "pink",
+    "category": "dresses",
+    "size": "XL"
+  },
+  "searches": 2,
+  "commit_index": 8,
+  "committed_id": "P0519",
+  "final_id": "P0519",
+  "events": [
+    {
+      "step": 1,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "pink",
+      "filters": {
+        "colour": "pink"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "dress",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "XL",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "for",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0519"
+    },
+    {
+      "step": 9,
+      "word": "a",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "wedding",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

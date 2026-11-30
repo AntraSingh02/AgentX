@@ -1,0 +1,240 @@
+{
+  "request_id": "dev-0215",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "Tanaro",
+    "gray",
+    "denims",
+    "up",
+    "to",
+    "2500,",
+    "32",
+    "waist,",
+    "make",
+    "that",
+    "waist",
+    "28",
+    "thank",
+    "you"
+  ],
+  "final_filters": {
+    "brand": "Tanaro",
+    "colour": "grey",
+    "category": "jeans",
+    "max_price": 2500,
+    "size": "28"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0425",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Tanaro",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "gray",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "denims",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "up",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "to",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "2500,",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "32",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "waist,",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans",
+        "max_price": 2500,
+        "size": "32"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "make",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans",
+        "max_price": 2500,
+        "size": "32"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "that",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans",
+        "max_price": 2500,
+        "size": "32"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "waist",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans",
+        "max_price": 2500,
+        "size": "32"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "28",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans",
+        "max_price": 2500,
+        "size": "28"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "thank",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans",
+        "max_price": 2500,
+        "size": "28"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "you",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "grey",
+        "category": "jeans",
+        "max_price": 2500,
+        "size": "28"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "request_id": "dev-0158",
+  "words": [
+    "do",
+    "you",
+    "have",
+    "Mehrin",
+    "white",
+    "kurta",
+    "S",
+    "size"
+  ],
+  "final_filters": {
+    "brand": "Mehrin",
+    "colour": "white",
+    "category": "kurtas",
+    "size": "S"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0605",
+  "events": [
+    {
+      "step": 1,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Mehrin",
+      "filters": {
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "white",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "kurta",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "kurtas"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "S",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "kurtas",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "kurtas",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

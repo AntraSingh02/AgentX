@@ -1,0 +1,261 @@
+{
+  "request_id": "dev-0094",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "casual",
+    "sneakers",
+    "by",
+    "Pacevo,",
+    "within",
+    "3.5k",
+    "in",
+    "navy",
+    "blue,",
+    "UK",
+    "10.",
+    "actually,",
+    "make",
+    "it",
+    "Kudova"
+  ],
+  "final_filters": {
+    "category": "sneakers",
+    "brand": "Kudova",
+    "max_price": 3500,
+    "colour": "navy",
+    "size": "10"
+  },
+  "searches": 5,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0107",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "casual",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "sneakers",
+      "filters": {
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "by",
+      "filters": {
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "Pacevo,",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "within",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "3.5k",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "in",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo",
+        "max_price": 3500
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "navy",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo",
+        "max_price": 3500,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "blue,",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo",
+        "max_price": 3500,
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "UK",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo",
+        "max_price": 3500,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "10.",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "actually,",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "make",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 19,
+      "word": "it",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Pacevo",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 20,
+      "word": "Kudova",
+      "filters": {
+        "category": "sneakers",
+        "brand": "Kudova",
+        "max_price": 3500,
+        "colour": "navy",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

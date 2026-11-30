@@ -1,0 +1,210 @@
+{
+  "request_id": "dev-0029",
+  "words": [
+    "get",
+    "me",
+    "Tanaro",
+    "kurta",
+    "in",
+    "beige,",
+    "not",
+    "more",
+    "than",
+    "1k",
+    "and",
+    "like",
+    "XL",
+    "for",
+    "office"
+  ],
+  "final_filters": {
+    "brand": "Tanaro",
+    "category": "kurtas",
+    "colour": "beige",
+    "max_price": 1000,
+    "size": "XL"
+  },
+  "searches": 4,
+  "commit_index": 14,
+  "committed_id": "P0623",
+  "final_id": "P0623",
+  "events": [
+    {
+      "step": 1,
+      "word": "get",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Tanaro",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "kurta",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "in",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "beige,",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige"
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "not",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "more",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "than",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "1k",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "and",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "like",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "XL",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige",
+        "max_price": 1000,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "for",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige",
+        "max_price": 1000,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0623"
+    },
+    {
+      "step": 15,
+      "word": "office",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "colour": "beige",
+        "max_price": 1000,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

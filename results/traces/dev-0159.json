@@ -1,0 +1,210 @@
+{
+  "request_id": "dev-0159",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "gray",
+    "floaters",
+    "UK",
+    "7",
+    "no",
+    "no,",
+    "UK",
+    "6,",
+    "not",
+    "more",
+    "than",
+    "seven",
+    "hundred"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "category": "sandals",
+    "size": "7",
+    "max_price": 700
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0176",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "gray",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "floaters",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "UK",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "7",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "7"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "no",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "7"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "no,",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "7"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "UK",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "7"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "6,",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "6"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "not",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "6"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "more",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "6"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "than",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "6"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "seven",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "7"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "hundred",
+      "filters": {
+        "colour": "grey",
+        "category": "sandals",
+        "size": "7",
+        "max_price": 700
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

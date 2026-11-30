@@ -1,0 +1,197 @@
+{
+  "request_id": "dev-0028",
+  "words": [
+    "looking",
+    "for",
+    "Loomsy",
+    "M",
+    "size",
+    "t",
+    "shirt",
+    "in",
+    "green,",
+    "under",
+    "500",
+    "nothing",
+    "too",
+    "flashy"
+  ],
+  "final_filters": {
+    "brand": "Loomsy",
+    "size": "M",
+    "category": "t-shirts",
+    "colour": "green",
+    "max_price": 500
+  },
+  "searches": 3,
+  "commit_index": 12,
+  "committed_id": "P0309",
+  "final_id": "P0309",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Loomsy",
+      "filters": {
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "M",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "size",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "t",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "shirt",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "in",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M",
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "green,",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M",
+        "category": "t-shirts",
+        "colour": "green"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "under",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M",
+        "category": "t-shirts",
+        "colour": "green"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "500",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M",
+        "category": "t-shirts",
+        "colour": "green",
+        "max_price": 500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "nothing",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M",
+        "category": "t-shirts",
+        "colour": "green",
+        "max_price": 500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0309"
+    },
+    {
+      "step": 13,
+      "word": "too",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M",
+        "category": "t-shirts",
+        "colour": "green",
+        "max_price": 500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "flashy",
+      "filters": {
+        "brand": "Loomsy",
+        "size": "M",
+        "category": "t-shirts",
+        "colour": "green",
+        "max_price": 500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

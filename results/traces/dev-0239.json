@@ -1,0 +1,206 @@
+{
+  "request_id": "dev-0239",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "black",
+    "Urbanyx",
+    "slides",
+    "up",
+    "to",
+    "900.",
+    "and",
+    "make",
+    "sure",
+    "it's",
+    "size",
+    "6"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "brand": "Urbanyx",
+    "category": "sandals",
+    "max_price": 900,
+    "size": "6"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0167",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "slides",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "up",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "to",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "900.",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "max_price": 900
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "and",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "max_price": 900
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "make",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "max_price": 900
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "sure",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "max_price": 900
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "it's",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "max_price": 900
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "size",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "max_price": 900
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "6",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "max_price": 900,
+        "size": "6"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

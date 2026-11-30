@@ -1,0 +1,110 @@
+{
+  "request_id": "dev-0251",
+  "words": [
+    "looking",
+    "for",
+    "grey",
+    "tshirt",
+    "size",
+    "L",
+    "from",
+    "Pacevo"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "category": "t-shirts",
+    "size": "L",
+    "brand": "Pacevo"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0237",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "grey",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "tshirt",
+      "filters": {
+        "colour": "grey",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "size",
+      "filters": {
+        "colour": "grey",
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "L",
+      "filters": {
+        "colour": "grey",
+        "category": "t-shirts",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "from",
+      "filters": {
+        "colour": "grey",
+        "category": "t-shirts",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "Pacevo",
+      "filters": {
+        "colour": "grey",
+        "category": "t-shirts",
+        "size": "L",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

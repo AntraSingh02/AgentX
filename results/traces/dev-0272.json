@@ -1,0 +1,203 @@
+{
+  "request_id": "dev-0272",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "denims",
+    "not",
+    "more",
+    "than",
+    "1.5k",
+    "in",
+    "grey,",
+    "waist",
+    "34",
+    "for",
+    "the",
+    "gym"
+  ],
+  "final_filters": {
+    "category": "jeans",
+    "max_price": 1500,
+    "colour": "grey",
+    "size": "34"
+  },
+  "searches": 3,
+  "commit_index": 14,
+  "committed_id": "P0410",
+  "final_id": "P0410",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "denims",
+      "filters": {
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "not",
+      "filters": {
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "more",
+      "filters": {
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "than",
+      "filters": {
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "1.5k",
+      "filters": {
+        "category": "jeans",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "in",
+      "filters": {
+        "category": "jeans",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "grey,",
+      "filters": {
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "waist",
+      "filters": {
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "grey"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "34",
+      "filters": {
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "grey",
+        "size": "34"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "for",
+      "filters": {
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "grey",
+        "size": "34"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0410"
+    },
+    {
+      "step": 15,
+      "word": "the",
+      "filters": {
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "grey",
+        "size": "34"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "gym",
+      "filters": {
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "grey",
+        "size": "34"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

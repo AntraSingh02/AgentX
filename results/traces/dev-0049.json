@@ -1,0 +1,165 @@
+{
+  "request_id": "dev-0049",
+  "words": [
+    "looking",
+    "for",
+    "Loomsy",
+    "casual",
+    "shirt",
+    "size",
+    "S,",
+    "in",
+    "beige,",
+    "less",
+    "than",
+    "\u20b93,000"
+  ],
+  "final_filters": {
+    "brand": "Loomsy",
+    "category": "shirts",
+    "size": "S",
+    "colour": "beige",
+    "max_price": 3000
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0357",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Loomsy",
+      "filters": {
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "casual",
+      "filters": {
+        "brand": "Loomsy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "shirt",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "S,",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "in",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "beige,",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "S",
+        "colour": "beige"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "less",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "S",
+        "colour": "beige"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "than",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "S",
+        "colour": "beige"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "\u20b93,000",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "S",
+        "colour": "beige",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

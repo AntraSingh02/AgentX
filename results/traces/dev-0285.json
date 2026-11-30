@@ -1,0 +1,236 @@
+{
+  "request_id": "dev-0285",
+  "words": [
+    "do",
+    "you",
+    "have",
+    "Urbanyx",
+    "slides",
+    "in",
+    "olive",
+    "green,",
+    "size",
+    "10,",
+    "up",
+    "to",
+    "800",
+    "if",
+    "you",
+    "have",
+    "it"
+  ],
+  "final_filters": {
+    "brand": "Urbanyx",
+    "category": "sandals",
+    "colour": "olive",
+    "size": "10",
+    "max_price": 800
+  },
+  "searches": 4,
+  "commit_index": 14,
+  "committed_id": "P0162",
+  "final_id": "P0162",
+  "events": [
+    {
+      "step": 1,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Urbanyx",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "slides",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "in",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "olive",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "green,",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "size",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "10,",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "up",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "to",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "800",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive",
+        "size": "10",
+        "max_price": 800
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "if",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive",
+        "size": "10",
+        "max_price": 800
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0162"
+    },
+    {
+      "step": 15,
+      "word": "you",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive",
+        "size": "10",
+        "max_price": 800
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "have",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive",
+        "size": "10",
+        "max_price": 800
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "it",
+      "filters": {
+        "brand": "Urbanyx",
+        "category": "sandals",
+        "colour": "olive",
+        "size": "10",
+        "max_price": 800
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

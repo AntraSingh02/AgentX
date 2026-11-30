@@ -1,0 +1,165 @@
+{
+  "request_id": "dev-0007",
+  "words": [
+    "Urbanyx",
+    "olive",
+    "green",
+    "hooded",
+    "sweatshirt",
+    "small",
+    "below",
+    "one",
+    "thousand",
+    "five",
+    "hundred"
+  ],
+  "final_filters": {
+    "brand": "Urbanyx",
+    "colour": "olive",
+    "category": "hoodies",
+    "size": "S",
+    "max_price": 1500
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0678",
+  "events": [
+    {
+      "step": 1,
+      "word": "Urbanyx",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "olive",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "green",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "hooded",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sweatshirt",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "small",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive",
+        "category": "hoodies",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "below",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive",
+        "category": "hoodies",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "one",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive",
+        "category": "hoodies",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "thousand",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive",
+        "category": "hoodies",
+        "size": "S",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 0,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "five",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive",
+        "category": "hoodies",
+        "size": "S",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 0,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "hundred",
+      "filters": {
+        "brand": "Urbanyx",
+        "colour": "olive",
+        "category": "hoodies",
+        "size": "S",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

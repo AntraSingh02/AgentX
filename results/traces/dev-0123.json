@@ -1,0 +1,262 @@
+{
+  "request_id": "dev-0123",
+  "words": [
+    "black",
+    "running",
+    "sneakers",
+    "up",
+    "to",
+    "four",
+    "thousand",
+    "five",
+    "hundred.",
+    "one",
+    "more",
+    "thing,",
+    "size",
+    "8",
+    "UK",
+    "need",
+    "it",
+    "this",
+    "week"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "category": "running shoes",
+    "max_price": 4500,
+    "size": "8"
+  },
+  "searches": 4,
+  "commit_index": 16,
+  "committed_id": "P0062",
+  "final_id": "P0062",
+  "events": [
+    {
+      "step": 1,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "running",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "sneakers",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "up",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "to",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "four",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "thousand",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4000
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "five",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4000
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "hundred.",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "one",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "more",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "thing,",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "size",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "8",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500,
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "UK",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500,
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "need",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500,
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0062"
+    },
+    {
+      "step": 17,
+      "word": "it",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500,
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "this",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500,
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 19,
+      "word": "week",
+      "filters": {
+        "colour": "black",
+        "category": "running shoes",
+        "max_price": 4500,
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

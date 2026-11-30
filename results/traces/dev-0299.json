@@ -1,0 +1,169 @@
+{
+  "request_id": "dev-0299",
+  "words": [
+    "get",
+    "me",
+    "red",
+    "Strydo",
+    "running",
+    "sneakers",
+    "size",
+    "11",
+    "UK,",
+    "within",
+    "6000",
+    "rupees"
+  ],
+  "final_filters": {
+    "colour": "red",
+    "brand": "Strydo",
+    "category": "running shoes",
+    "size": "11",
+    "max_price": 6000
+  },
+  "searches": 3,
+  "commit_index": 12,
+  "committed_id": "P0030",
+  "final_id": "P0030",
+  "events": [
+    {
+      "step": 1,
+      "word": "get",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "red",
+      "filters": {
+        "colour": "red"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Strydo",
+      "filters": {
+        "colour": "red",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "running",
+      "filters": {
+        "colour": "red",
+        "brand": "Strydo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "sneakers",
+      "filters": {
+        "colour": "red",
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "size",
+      "filters": {
+        "colour": "red",
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "11",
+      "filters": {
+        "colour": "red",
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "UK,",
+      "filters": {
+        "colour": "red",
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "within",
+      "filters": {
+        "colour": "red",
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "6000",
+      "filters": {
+        "colour": "red",
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11",
+        "max_price": 6000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "rupees",
+      "filters": {
+        "colour": "red",
+        "brand": "Strydo",
+        "category": "running shoes",
+        "size": "11",
+        "max_price": 6000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0030"
+    }
+  ]
+}

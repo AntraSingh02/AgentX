@@ -1,0 +1,218 @@
+{
+  "request_id": "dev-0258",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "Kudova",
+    "navy",
+    "running",
+    "shoes",
+    "below",
+    "2000,",
+    "size",
+    "9",
+    "need",
+    "it",
+    "this",
+    "week"
+  ],
+  "final_filters": {
+    "brand": "Kudova",
+    "colour": "navy",
+    "category": "running shoes",
+    "max_price": 2000,
+    "size": "9"
+  },
+  "searches": 3,
+  "commit_index": 13,
+  "committed_id": "P0052",
+  "final_id": "P0052",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Kudova",
+      "filters": {
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "navy",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "running",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "shoes",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "below",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "2000,",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "size",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "9",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes",
+        "max_price": 2000,
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "need",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes",
+        "max_price": 2000,
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0052"
+    },
+    {
+      "step": 14,
+      "word": "it",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes",
+        "max_price": 2000,
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "this",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes",
+        "max_price": 2000,
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "week",
+      "filters": {
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes",
+        "max_price": 2000,
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

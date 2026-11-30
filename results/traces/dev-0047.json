@@ -1,0 +1,165 @@
+{
+  "request_id": "dev-0047",
+  "words": [
+    "get",
+    "me",
+    "navy",
+    "blue",
+    "Northweft",
+    "denims",
+    "size",
+    "28",
+    "if",
+    "you",
+    "have",
+    "it"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "brand": "Northweft",
+    "category": "jeans",
+    "size": "28"
+  },
+  "searches": 2,
+  "commit_index": 9,
+  "committed_id": "P0463",
+  "final_id": "P0463",
+  "events": [
+    {
+      "step": 1,
+      "word": "get",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "blue",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Northweft",
+      "filters": {
+        "colour": "navy",
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "denims",
+      "filters": {
+        "colour": "navy",
+        "brand": "Northweft",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "brand": "Northweft",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "28",
+      "filters": {
+        "colour": "navy",
+        "brand": "Northweft",
+        "category": "jeans",
+        "size": "28"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "if",
+      "filters": {
+        "colour": "navy",
+        "brand": "Northweft",
+        "category": "jeans",
+        "size": "28"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0463"
+    },
+    {
+      "step": 10,
+      "word": "you",
+      "filters": {
+        "colour": "navy",
+        "brand": "Northweft",
+        "category": "jeans",
+        "size": "28"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "have",
+      "filters": {
+        "colour": "navy",
+        "brand": "Northweft",
+        "category": "jeans",
+        "size": "28"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "it",
+      "filters": {
+        "colour": "navy",
+        "brand": "Northweft",
+        "category": "jeans",
+        "size": "28"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

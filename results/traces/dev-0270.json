@@ -1,0 +1,204 @@
+{
+  "request_id": "dev-0270",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "white",
+    "running",
+    "shoes",
+    "size",
+    "8",
+    "only",
+    "Kudova",
+    "need",
+    "it",
+    "this",
+    "week"
+  ],
+  "final_filters": {
+    "colour": "white",
+    "category": "running shoes",
+    "size": "8",
+    "brand": "Kudova"
+  },
+  "searches": 3,
+  "commit_index": 13,
+  "committed_id": "P0020",
+  "final_id": "P0020",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "white",
+      "filters": {
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "running",
+      "filters": {
+        "colour": "white"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "shoes",
+      "filters": {
+        "colour": "white",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "size",
+      "filters": {
+        "colour": "white",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "8",
+      "filters": {
+        "colour": "white",
+        "category": "running shoes",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "only",
+      "filters": {
+        "colour": "white",
+        "category": "running shoes",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "Kudova",
+      "filters": {
+        "colour": "white",
+        "category": "running shoes",
+        "size": "8",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "need",
+      "filters": {
+        "colour": "white",
+        "category": "running shoes",
+        "size": "8",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0020"
+    },
+    {
+      "step": 14,
+      "word": "it",
+      "filters": {
+        "colour": "white",
+        "category": "running shoes",
+        "size": "8",
+        "brand": "Kudova"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "this",
+      "filters": {
+        "colour": "white",
+        "category": "running shoes",
+        "size": "8",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "week",
+      "filters": {
+        "colour": "white",
+        "category": "running shoes",
+        "size": "8",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

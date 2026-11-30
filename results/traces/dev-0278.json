@@ -1,0 +1,192 @@
+{
+  "request_id": "dev-0278",
+  "words": [
+    "mere",
+    "liye",
+    "dress",
+    "small,",
+    "Mehrin",
+    "wala,",
+    "ek",
+    "aur",
+    "baat,",
+    "in",
+    "navy",
+    "blue",
+    "chahiye",
+    "please"
+  ],
+  "final_filters": {
+    "category": "dresses",
+    "size": "S",
+    "brand": "Mehrin",
+    "colour": "navy"
+  },
+  "searches": 3,
+  "commit_index": 13,
+  "committed_id": "P0498",
+  "final_id": "P0498",
+  "events": [
+    {
+      "step": 1,
+      "word": "mere",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "liye",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "dress",
+      "filters": {
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "small,",
+      "filters": {
+        "category": "dresses",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Mehrin",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "wala,",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "ek",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "aur",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "baat,",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "in",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "navy",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "blue",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "chahiye",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0498"
+    },
+    {
+      "step": 14,
+      "word": "please",
+      "filters": {
+        "category": "dresses",
+        "size": "S",
+        "brand": "Mehrin",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

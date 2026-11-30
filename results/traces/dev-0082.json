@@ -1,0 +1,195 @@
+{
+  "request_id": "dev-0082",
+  "words": [
+    "casual",
+    "shirt",
+    "L",
+    "size",
+    "in",
+    "white",
+    "not",
+    "more",
+    "than",
+    "3000",
+    "rupees",
+    "for",
+    "the",
+    "gym"
+  ],
+  "final_filters": {
+    "category": "shirts",
+    "size": "L",
+    "colour": "white",
+    "max_price": 3000
+  },
+  "searches": 3,
+  "commit_index": 11,
+  "committed_id": "P0354",
+  "final_id": "P0354",
+  "events": [
+    {
+      "step": 1,
+      "word": "casual",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "shirt",
+      "filters": {
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "L",
+      "filters": {
+        "category": "shirts",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "size",
+      "filters": {
+        "category": "shirts",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "in",
+      "filters": {
+        "category": "shirts",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "white",
+      "filters": {
+        "category": "shirts",
+        "size": "L",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "not",
+      "filters": {
+        "category": "shirts",
+        "size": "L",
+        "colour": "white"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "more",
+      "filters": {
+        "category": "shirts",
+        "size": "L",
+        "colour": "white"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "than",
+      "filters": {
+        "category": "shirts",
+        "size": "L",
+        "colour": "white"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "3000",
+      "filters": {
+        "category": "shirts",
+        "size": "L",
+        "colour": "white",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "rupees",
+      "filters": {
+        "category": "shirts",
+        "size": "L",
+        "colour": "white",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0354"
+    },
+    {
+      "step": 12,
+      "word": "for",
+      "filters": {
+        "category": "shirts",
+        "size": "L",
+        "colour": "white",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "the",
+      "filters": {
+        "category": "shirts",
+        "size": "L",
+        "colour": "white",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "gym",
+      "filters": {
+        "category": "shirts",
+        "size": "L",
+        "colour": "white",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

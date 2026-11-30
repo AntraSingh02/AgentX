@@ -1,0 +1,194 @@
+{
+  "request_id": "dev-0085",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "white",
+    "make",
+    "that",
+    "gray",
+    "sneakers",
+    "up",
+    "to",
+    "rs",
+    "7500,",
+    "size",
+    "10"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "category": "sneakers",
+    "max_price": 7500,
+    "size": "10"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0134",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "white",
+      "filters": {
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "make",
+      "filters": {
+        "colour": "white"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "that",
+      "filters": {
+        "colour": "white"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "gray",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "sneakers",
+      "filters": {
+        "colour": "grey",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "up",
+      "filters": {
+        "colour": "grey",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "to",
+      "filters": {
+        "colour": "grey",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "rs",
+      "filters": {
+        "colour": "grey",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "7500,",
+      "filters": {
+        "colour": "grey",
+        "category": "sneakers",
+        "max_price": 7500
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "size",
+      "filters": {
+        "colour": "grey",
+        "category": "sneakers",
+        "max_price": 7500
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "10",
+      "filters": {
+        "colour": "grey",
+        "category": "sneakers",
+        "max_price": 7500,
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

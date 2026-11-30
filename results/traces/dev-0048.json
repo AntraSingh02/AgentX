@@ -1,0 +1,165 @@
+{
+  "request_id": "dev-0048",
+  "words": [
+    "kya",
+    "aapke",
+    "paas",
+    "Loomsy",
+    "shirt",
+    "2000",
+    "tak,",
+    "in",
+    "navy,",
+    "size",
+    "XS",
+    "milega?"
+  ],
+  "final_filters": {
+    "brand": "Loomsy",
+    "category": "shirts",
+    "max_price": 2000,
+    "colour": "navy",
+    "size": "XS"
+  },
+  "searches": 3,
+  "commit_index": 12,
+  "committed_id": "P0389",
+  "final_id": "P0389",
+  "events": [
+    {
+      "step": 1,
+      "word": "kya",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "aapke",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "paas",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Loomsy",
+      "filters": {
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "shirt",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "2000",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "tak,",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "in",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "navy,",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 2000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "size",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 2000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "XS",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 2000,
+        "colour": "navy",
+        "size": "XS"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "milega?",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 2000,
+        "colour": "navy",
+        "size": "XS"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0389"
+    }
+  ]
+}

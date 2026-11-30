@@ -1,0 +1,166 @@
+{
+  "request_id": "dev-0102",
+  "words": [
+    "get",
+    "me",
+    "white",
+    "Pacevo",
+    "cap,",
+    "and",
+    "up",
+    "to",
+    "400",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "colour": "white",
+    "brand": "Pacevo",
+    "category": "caps",
+    "max_price": 400
+  },
+  "searches": 2,
+  "commit_index": 10,
+  "committed_id": "P0969",
+  "final_id": "P0969",
+  "events": [
+    {
+      "step": 1,
+      "word": "get",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "white",
+      "filters": {
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Pacevo",
+      "filters": {
+        "colour": "white",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "cap,",
+      "filters": {
+        "colour": "white",
+        "brand": "Pacevo",
+        "category": "caps"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "and",
+      "filters": {
+        "colour": "white",
+        "brand": "Pacevo",
+        "category": "caps"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "up",
+      "filters": {
+        "colour": "white",
+        "brand": "Pacevo",
+        "category": "caps"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "to",
+      "filters": {
+        "colour": "white",
+        "brand": "Pacevo",
+        "category": "caps"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "400",
+      "filters": {
+        "colour": "white",
+        "brand": "Pacevo",
+        "category": "caps",
+        "max_price": 400
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "for",
+      "filters": {
+        "colour": "white",
+        "brand": "Pacevo",
+        "category": "caps",
+        "max_price": 400
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0969"
+    },
+    {
+      "step": 11,
+      "word": "a",
+      "filters": {
+        "colour": "white",
+        "brand": "Pacevo",
+        "category": "caps",
+        "max_price": 400
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "wedding",
+      "filters": {
+        "colour": "white",
+        "brand": "Pacevo",
+        "category": "caps",
+        "max_price": 400
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

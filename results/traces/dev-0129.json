@@ -1,0 +1,153 @@
+{
+  "request_id": "dev-0129",
+  "words": [
+    "show",
+    "me",
+    "black",
+    "Urbanyx",
+    "hooded",
+    "sweatshirt",
+    "XXL",
+    "if",
+    "you",
+    "have",
+    "it"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "brand": "Urbanyx",
+    "category": "hoodies",
+    "size": "XXL"
+  },
+  "searches": 2,
+  "commit_index": 8,
+  "committed_id": "P0657",
+  "final_id": "P0657",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "hooded",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "sweatshirt",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "XXL",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "if",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0657"
+    },
+    {
+      "step": 9,
+      "word": "you",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "have",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "it",
+      "filters": {
+        "colour": "black",
+        "brand": "Urbanyx",
+        "category": "hoodies",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

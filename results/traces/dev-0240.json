@@ -1,0 +1,202 @@
+{
+  "request_id": "dev-0240",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "navy",
+    "blue",
+    "medium",
+    "Northweft",
+    "casual",
+    "shirt",
+    "max",
+    "1,500",
+    "as",
+    "a",
+    "gift"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "size": "M",
+    "brand": "Northweft",
+    "category": "shirts",
+    "max_price": 1500
+  },
+  "searches": 2,
+  "commit_index": 13,
+  "committed_id": "P0340",
+  "final_id": "P0340",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "blue",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "medium",
+      "filters": {
+        "colour": "navy",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "Northweft",
+      "filters": {
+        "colour": "navy",
+        "size": "M",
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "casual",
+      "filters": {
+        "colour": "navy",
+        "size": "M",
+        "brand": "Northweft"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "shirt",
+      "filters": {
+        "colour": "navy",
+        "size": "M",
+        "brand": "Northweft",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "max",
+      "filters": {
+        "colour": "navy",
+        "size": "M",
+        "brand": "Northweft",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "1,500",
+      "filters": {
+        "colour": "navy",
+        "size": "M",
+        "brand": "Northweft",
+        "category": "shirts",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "as",
+      "filters": {
+        "colour": "navy",
+        "size": "M",
+        "brand": "Northweft",
+        "category": "shirts",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0340"
+    },
+    {
+      "step": 14,
+      "word": "a",
+      "filters": {
+        "colour": "navy",
+        "size": "M",
+        "brand": "Northweft",
+        "category": "shirts",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "gift",
+      "filters": {
+        "colour": "navy",
+        "size": "M",
+        "brand": "Northweft",
+        "category": "shirts",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

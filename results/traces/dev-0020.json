@@ -1,0 +1,227 @@
+{
+  "request_id": "dev-0020",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "slides",
+    "UK",
+    "10",
+    "not",
+    "more",
+    "than",
+    "3,500",
+    "from",
+    "Kudova",
+    "oh,",
+    "and",
+    "in",
+    "navy",
+    "blue"
+  ],
+  "final_filters": {
+    "category": "sandals",
+    "size": "10",
+    "max_price": 3500,
+    "brand": "Kudova",
+    "colour": "navy"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0196",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "slides",
+      "filters": {
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "UK",
+      "filters": {
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "10",
+      "filters": {
+        "category": "sandals",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "not",
+      "filters": {
+        "category": "sandals",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "more",
+      "filters": {
+        "category": "sandals",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "than",
+      "filters": {
+        "category": "sandals",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "3,500",
+      "filters": {
+        "category": "sandals",
+        "size": "10",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "from",
+      "filters": {
+        "category": "sandals",
+        "size": "10",
+        "max_price": 3500
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "Kudova",
+      "filters": {
+        "category": "sandals",
+        "size": "10",
+        "max_price": 3500,
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "oh,",
+      "filters": {
+        "category": "sandals",
+        "size": "10",
+        "max_price": 3500,
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "and",
+      "filters": {
+        "category": "sandals",
+        "size": "10",
+        "max_price": 3500,
+        "brand": "Kudova"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "in",
+      "filters": {
+        "category": "sandals",
+        "size": "10",
+        "max_price": 3500,
+        "brand": "Kudova"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "navy",
+      "filters": {
+        "category": "sandals",
+        "size": "10",
+        "max_price": 3500,
+        "brand": "Kudova",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "blue",
+      "filters": {
+        "category": "sandals",
+        "size": "10",
+        "max_price": 3500,
+        "brand": "Kudova",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "request_id": "dev-0242",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "Strydo",
+    "track",
+    "pants",
+    "max",
+    "1k",
+    "XL,",
+    "in",
+    "gray",
+    "for",
+    "office"
+  ],
+  "final_filters": {
+    "brand": "Strydo",
+    "category": "track pants",
+    "max_price": 1000,
+    "size": "XL",
+    "colour": "grey"
+  },
+  "searches": 4,
+  "commit_index": 12,
+  "committed_id": "P0815",
+  "final_id": "P0815",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Strydo",
+      "filters": {
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "track",
+      "filters": {
+        "brand": "Strydo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "pants",
+      "filters": {
+        "brand": "Strydo",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "max",
+      "filters": {
+        "brand": "Strydo",
+        "category": "track pants"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "1k",
+      "filters": {
+        "brand": "Strydo",
+        "category": "track pants",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "XL,",
+      "filters": {
+        "brand": "Strydo",
+        "category": "track pants",
+        "max_price": 1000,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "in",
+      "filters": {
+        "brand": "Strydo",
+        "category": "track pants",
+        "max_price": 1000,
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "gray",
+      "filters": {
+        "brand": "Strydo",
+        "category": "track pants",
+        "max_price": 1000,
+        "size": "XL",
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "for",
+      "filters": {
+        "brand": "Strydo",
+        "category": "track pants",
+        "max_price": 1000,
+        "size": "XL",
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0815"
+    },
+    {
+      "step": 13,
+      "word": "office",
+      "filters": {
+        "brand": "Strydo",
+        "category": "track pants",
+        "max_price": 1000,
+        "size": "XL",
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

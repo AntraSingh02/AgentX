@@ -1,0 +1,180 @@
+{
+  "request_id": "dev-0056",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "gray",
+    "hmm,",
+    "bag",
+    "pack.",
+    "and",
+    "make",
+    "sure",
+    "it's",
+    "Packwise",
+    "brand"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "category": "backpacks",
+    "brand": "Packwise"
+  },
+  "searches": 2,
+  "commit_index": 15,
+  "committed_id": "P0921",
+  "final_id": "P0921",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "gray",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "hmm,",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "bag",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "pack.",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "and",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "make",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "sure",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "it's",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "Packwise",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "brand": "Packwise"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "brand",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "brand": "Packwise"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0921"
+    }
+  ]
+}

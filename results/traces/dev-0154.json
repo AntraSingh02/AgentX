@@ -1,0 +1,133 @@
+{
+  "request_id": "dev-0154",
+  "words": [
+    "I'd",
+    "like",
+    "navy",
+    "bag",
+    "pack",
+    "for",
+    "under",
+    "1100,",
+    "from",
+    "Urbanyx"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "backpacks",
+    "max_price": 1100,
+    "brand": "Urbanyx"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0883",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'd",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "like",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "bag",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "pack",
+      "filters": {
+        "colour": "navy",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "for",
+      "filters": {
+        "colour": "navy",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "under",
+      "filters": {
+        "colour": "navy",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "1100,",
+      "filters": {
+        "colour": "navy",
+        "category": "backpacks",
+        "max_price": 1100
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "from",
+      "filters": {
+        "colour": "navy",
+        "category": "backpacks",
+        "max_price": 1100
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "navy",
+        "category": "backpacks",
+        "max_price": 1100,
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

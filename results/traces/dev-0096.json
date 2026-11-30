@@ -1,0 +1,164 @@
+{
+  "request_id": "dev-0096",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "UK",
+    "7",
+    "Kudova",
+    "navy",
+    "blue",
+    "runners",
+    "budget",
+    "2,000"
+  ],
+  "final_filters": {
+    "size": "7",
+    "brand": "Kudova",
+    "colour": "navy",
+    "category": "running shoes",
+    "max_price": 2000
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0050",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "UK",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "7",
+      "filters": {
+        "size": "7"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "Kudova",
+      "filters": {
+        "size": "7",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "navy",
+      "filters": {
+        "size": "7",
+        "brand": "Kudova",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "blue",
+      "filters": {
+        "size": "7",
+        "brand": "Kudova",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "runners",
+      "filters": {
+        "size": "7",
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "budget",
+      "filters": {
+        "size": "7",
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "2,000",
+      "filters": {
+        "size": "7",
+        "brand": "Kudova",
+        "colour": "navy",
+        "category": "running shoes",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

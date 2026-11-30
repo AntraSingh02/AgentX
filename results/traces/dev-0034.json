@@ -1,0 +1,282 @@
+{
+  "request_id": "dev-0034",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "jacket",
+    "double",
+    "XL,",
+    "I",
+    "mean",
+    "size",
+    "XL,",
+    "from",
+    "Urbanyx,",
+    "in",
+    "brown,",
+    "less",
+    "than",
+    "2,000",
+    "if",
+    "you",
+    "have",
+    "it"
+  ],
+  "final_filters": {
+    "category": "jackets",
+    "size": "XL",
+    "brand": "Urbanyx",
+    "colour": "brown",
+    "max_price": 2000
+  },
+  "searches": 3,
+  "commit_index": 18,
+  "committed_id": "P0789",
+  "final_id": "P0789",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "jacket",
+      "filters": {
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "double",
+      "filters": {
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "XL,",
+      "filters": {
+        "category": "jackets",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "I",
+      "filters": {
+        "category": "jackets",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "mean",
+      "filters": {
+        "category": "jackets",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "size",
+      "filters": {
+        "category": "jackets",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "XL,",
+      "filters": {
+        "category": "jackets",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "from",
+      "filters": {
+        "category": "jackets",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "Urbanyx,",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "in",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "brown,",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx",
+        "colour": "brown"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "less",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx",
+        "colour": "brown"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "than",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx",
+        "colour": "brown"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "2,000",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx",
+        "colour": "brown",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "if",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx",
+        "colour": "brown",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0789"
+    },
+    {
+      "step": 19,
+      "word": "you",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx",
+        "colour": "brown",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 20,
+      "word": "have",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx",
+        "colour": "brown",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 21,
+      "word": "it",
+      "filters": {
+        "category": "jackets",
+        "size": "XL",
+        "brand": "Urbanyx",
+        "colour": "brown",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

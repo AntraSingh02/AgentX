@@ -1,0 +1,185 @@
+{
+  "request_id": "dev-0268",
+  "words": [
+    "show",
+    "me",
+    "Strydo",
+    "black",
+    "track",
+    "pants",
+    "budget",
+    "\u20b91000,",
+    "size",
+    "L",
+    "nothing",
+    "too",
+    "flashy"
+  ],
+  "final_filters": {
+    "brand": "Strydo",
+    "colour": "black",
+    "category": "track pants",
+    "max_price": 1000,
+    "size": "L"
+  },
+  "searches": 3,
+  "commit_index": 11,
+  "committed_id": "P0819",
+  "final_id": "P0819",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Strydo",
+      "filters": {
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "black",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "track",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "pants",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "budget",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black",
+        "category": "track pants"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "\u20b91000,",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black",
+        "category": "track pants",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "size",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black",
+        "category": "track pants",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "L",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black",
+        "category": "track pants",
+        "max_price": 1000,
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "nothing",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black",
+        "category": "track pants",
+        "max_price": 1000,
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0819"
+    },
+    {
+      "step": 12,
+      "word": "too",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black",
+        "category": "track pants",
+        "max_price": 1000,
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "flashy",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "black",
+        "category": "track pants",
+        "max_price": 1000,
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "request_id": "dev-0072",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "grey",
+    "Pacevo",
+    "tshirt",
+    "not",
+    "more",
+    "than",
+    "1500",
+    "rupees,",
+    "extra",
+    "large",
+    "thanks"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "brand": "Pacevo",
+    "category": "t-shirts",
+    "max_price": 1500,
+    "size": "XL"
+  },
+  "searches": 3,
+  "commit_index": 14,
+  "committed_id": "P0238",
+  "final_id": "P0238",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "grey",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Pacevo",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "tshirt",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "not",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "more",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "than",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "1500",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "rupees,",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "extra",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "large",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "max_price": 1500,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "thanks",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "max_price": 1500,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0238"
+    }
+  ]
+}

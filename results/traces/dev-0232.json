@@ -1,0 +1,154 @@
+{
+  "request_id": "dev-0232",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "XXL",
+    "Pacevo",
+    "black",
+    "joggers",
+    "nothing",
+    "too",
+    "flashy"
+  ],
+  "final_filters": {
+    "size": "XXL",
+    "brand": "Pacevo",
+    "colour": "black",
+    "category": "track pants"
+  },
+  "searches": 1,
+  "commit_index": 10,
+  "committed_id": "P0869",
+  "final_id": "P0869",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "XXL",
+      "filters": {
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Pacevo",
+      "filters": {
+        "size": "XXL",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "black",
+      "filters": {
+        "size": "XXL",
+        "brand": "Pacevo",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "joggers",
+      "filters": {
+        "size": "XXL",
+        "brand": "Pacevo",
+        "colour": "black",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "nothing",
+      "filters": {
+        "size": "XXL",
+        "brand": "Pacevo",
+        "colour": "black",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0869"
+    },
+    {
+      "step": 11,
+      "word": "too",
+      "filters": {
+        "size": "XXL",
+        "brand": "Pacevo",
+        "colour": "black",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "flashy",
+      "filters": {
+        "size": "XXL",
+        "brand": "Pacevo",
+        "colour": "black",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

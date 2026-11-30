@@ -1,0 +1,250 @@
+{
+  "request_id": "dev-0125",
+  "words": [
+    "I'd",
+    "like",
+    "navy",
+    "blue",
+    "tshirt",
+    "extra",
+    "small",
+    "not",
+    "more",
+    "than",
+    "one",
+    "thousand,",
+    "only",
+    "Pacevo",
+    "if",
+    "you",
+    "have",
+    "it"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "t-shirts",
+    "size": "XS",
+    "max_price": 1000,
+    "brand": "Pacevo"
+  },
+  "searches": 4,
+  "commit_index": 15,
+  "committed_id": "P0263",
+  "final_id": "P0263",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'd",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "like",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "blue",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "tshirt",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "extra",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "small",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "not",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "more",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "than",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "one",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "thousand,",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "only",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "Pacevo",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS",
+        "max_price": 1000,
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "if",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS",
+        "max_price": 1000,
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0263"
+    },
+    {
+      "step": 16,
+      "word": "you",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS",
+        "max_price": 1000,
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "have",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS",
+        "max_price": 1000,
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "it",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "size": "XS",
+        "max_price": 1000,
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

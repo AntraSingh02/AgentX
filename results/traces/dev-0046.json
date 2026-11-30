@@ -1,0 +1,231 @@
+{
+  "request_id": "dev-0046",
+  "words": [
+    "I",
+    "need",
+    "Tanaro",
+    "pair",
+    "of",
+    "jeans",
+    "up",
+    "to",
+    "fifteen",
+    "hundred,",
+    "in",
+    "black,",
+    "size",
+    "34",
+    "for",
+    "my",
+    "brother"
+  ],
+  "final_filters": {
+    "brand": "Tanaro",
+    "category": "jeans",
+    "max_price": 1500,
+    "colour": "black",
+    "size": "34"
+  },
+  "searches": 4,
+  "commit_index": 15,
+  "committed_id": "P0414",
+  "final_id": "P0414",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Tanaro",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "pair",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "of",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "jeans",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "up",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "to",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "fifteen",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "hundred,",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "in",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "black,",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "size",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "34",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "black",
+        "size": "34"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "for",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "black",
+        "size": "34"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0414"
+    },
+    {
+      "step": 16,
+      "word": "my",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "black",
+        "size": "34"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "brother",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "jeans",
+        "max_price": 1500,
+        "colour": "black",
+        "size": "34"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

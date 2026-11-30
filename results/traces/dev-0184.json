@@ -1,0 +1,209 @@
+{
+  "request_id": "dev-0184",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "black",
+    "jacket",
+    "only",
+    "Zentrail",
+    "medium",
+    "budget",
+    "thirty",
+    "seven",
+    "hundred",
+    "nothing",
+    "too",
+    "flashy"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "category": "jackets",
+    "brand": "Zentrail",
+    "size": "M",
+    "max_price": 3700
+  },
+  "searches": 4,
+  "commit_index": 13,
+  "committed_id": "P0743",
+  "final_id": "P0743",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "jacket",
+      "filters": {
+        "colour": "black",
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "only",
+      "filters": {
+        "colour": "black",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Zentrail",
+      "filters": {
+        "colour": "black",
+        "category": "jackets",
+        "brand": "Zentrail"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "medium",
+      "filters": {
+        "colour": "black",
+        "category": "jackets",
+        "brand": "Zentrail",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "budget",
+      "filters": {
+        "colour": "black",
+        "category": "jackets",
+        "brand": "Zentrail",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "thirty",
+      "filters": {
+        "colour": "black",
+        "category": "jackets",
+        "brand": "Zentrail",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "seven",
+      "filters": {
+        "colour": "black",
+        "category": "jackets",
+        "brand": "Zentrail",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "hundred",
+      "filters": {
+        "colour": "black",
+        "category": "jackets",
+        "brand": "Zentrail",
+        "size": "M",
+        "max_price": 3700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "nothing",
+      "filters": {
+        "colour": "black",
+        "category": "jackets",
+        "brand": "Zentrail",
+        "size": "M",
+        "max_price": 3700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0743"
+    },
+    {
+      "step": 14,
+      "word": "too",
+      "filters": {
+        "colour": "black",
+        "category": "jackets",
+        "brand": "Zentrail",
+        "size": "M",
+        "max_price": 3700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "flashy",
+      "filters": {
+        "colour": "black",
+        "category": "jackets",
+        "brand": "Zentrail",
+        "size": "M",
+        "max_price": 3700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

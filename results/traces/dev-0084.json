@@ -1,0 +1,200 @@
+{
+  "request_id": "dev-0084",
+  "words": [
+    "show",
+    "me",
+    "Northweft",
+    "jacket",
+    "in",
+    "black",
+    "S",
+    "size,",
+    "below",
+    "Rs.",
+    "3000",
+    "for",
+    "the",
+    "gym"
+  ],
+  "final_filters": {
+    "brand": "Northweft",
+    "category": "jackets",
+    "colour": "black",
+    "size": "S",
+    "max_price": 3000
+  },
+  "searches": 4,
+  "commit_index": 12,
+  "committed_id": "P0773",
+  "final_id": "P0773",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Northweft",
+      "filters": {
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "jacket",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "in",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "black",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "S",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "colour": "black",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size,",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "colour": "black",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "below",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "colour": "black",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "Rs.",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "colour": "black",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "3000",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "colour": "black",
+        "size": "S",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "for",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "colour": "black",
+        "size": "S",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0773"
+    },
+    {
+      "step": 13,
+      "word": "the",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "colour": "black",
+        "size": "S",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "gym",
+      "filters": {
+        "brand": "Northweft",
+        "category": "jackets",
+        "colour": "black",
+        "size": "S",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

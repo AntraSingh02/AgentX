@@ -1,0 +1,185 @@
+{
+  "request_id": "dev-0144",
+  "words": [
+    "bhaiya,",
+    "dikhao",
+    "navy",
+    "denims",
+    "size",
+    "32,",
+    "from",
+    "Northweft",
+    "pandrah",
+    "sau",
+    "se",
+    "kam",
+    "chahiye"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "jeans",
+    "size": "32",
+    "brand": "Northweft",
+    "max_price": 1500
+  },
+  "searches": 4,
+  "commit_index": 11,
+  "committed_id": "P0465",
+  "final_id": "P0465",
+  "events": [
+    {
+      "step": 1,
+      "word": "bhaiya,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "dikhao",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "denims",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "32,",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "32"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "from",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "32"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "Northweft",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "32",
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "pandrah",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "32",
+        "brand": "Northweft"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "sau",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "32",
+        "brand": "Northweft",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "se",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "32",
+        "brand": "Northweft",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0465"
+    },
+    {
+      "step": 12,
+      "word": "kam",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "32",
+        "brand": "Northweft",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "chahiye",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "32",
+        "brand": "Northweft",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

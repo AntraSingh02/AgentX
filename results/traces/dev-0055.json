@@ -1,0 +1,240 @@
+{
+  "request_id": "dev-0055",
+  "words": [
+    "show",
+    "me",
+    "gray",
+    "rucksack",
+    "not",
+    "more",
+    "than",
+    "two",
+    "thousand",
+    "and",
+    "make",
+    "sure",
+    "it's",
+    "by",
+    "Carrafel",
+    "for",
+    "my",
+    "dad"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "category": "backpacks",
+    "max_price": 2000,
+    "brand": "Carrafel"
+  },
+  "searches": 3,
+  "commit_index": 16,
+  "committed_id": "P0922",
+  "final_id": "P0922",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "gray",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "rucksack",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "not",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "more",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "than",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "two",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "thousand",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "and",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "make",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "sure",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "it's",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "by",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "Carrafel",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000,
+        "brand": "Carrafel"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "for",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000,
+        "brand": "Carrafel"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0922"
+    },
+    {
+      "step": 17,
+      "word": "my",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000,
+        "brand": "Carrafel"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "dad",
+      "filters": {
+        "colour": "grey",
+        "category": "backpacks",
+        "max_price": 2000,
+        "brand": "Carrafel"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

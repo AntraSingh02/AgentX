@@ -1,0 +1,255 @@
+{
+  "request_id": "dev-0149",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "wrist",
+    "watch",
+    "budget",
+    "4.5k",
+    "by",
+    "Tikkra,",
+    "in",
+    "golden",
+    "no",
+    "no,",
+    "in",
+    "blue",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "category": "watches",
+    "max_price": 4500,
+    "brand": "Tikkra",
+    "colour": "blue"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P1017",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "wrist",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "watch",
+      "filters": {
+        "category": "watches"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "budget",
+      "filters": {
+        "category": "watches"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "4.5k",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "by",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "Tikkra,",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "in",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "golden",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra",
+        "colour": "gold"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "no",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra",
+        "colour": "gold"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "no,",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra",
+        "colour": "gold"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "in",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra",
+        "colour": "gold"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "blue",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra",
+        "colour": "blue"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "for",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra",
+        "colour": "blue"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 19,
+      "word": "a",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra",
+        "colour": "blue"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 20,
+      "word": "wedding",
+      "filters": {
+        "category": "watches",
+        "max_price": 4500,
+        "brand": "Tikkra",
+        "colour": "blue"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

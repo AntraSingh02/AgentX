@@ -1,0 +1,106 @@
+{
+  "request_id": "dev-0019",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "grey",
+    "tee",
+    "from",
+    "Pacevo,",
+    "large"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "category": "t-shirts",
+    "brand": "Pacevo",
+    "size": "L"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0237",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "grey",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "tee",
+      "filters": {
+        "colour": "grey",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "from",
+      "filters": {
+        "colour": "grey",
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Pacevo,",
+      "filters": {
+        "colour": "grey",
+        "category": "t-shirts",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "large",
+      "filters": {
+        "colour": "grey",
+        "category": "t-shirts",
+        "brand": "Pacevo",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

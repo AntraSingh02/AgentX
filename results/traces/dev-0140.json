@@ -1,0 +1,309 @@
+{
+  "request_id": "dev-0140",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "t-shirt",
+    "for",
+    "under",
+    "2500,",
+    "only",
+    "Loomsy,",
+    "in",
+    "white,",
+    "size",
+    "M.",
+    "no,",
+    "change",
+    "that",
+    "to",
+    "XL",
+    "nothing",
+    "too",
+    "flashy"
+  ],
+  "final_filters": {
+    "category": "t-shirts",
+    "max_price": 2500,
+    "brand": "Loomsy",
+    "colour": "white",
+    "size": "XL"
+  },
+  "searches": 5,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0296",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "t-shirt",
+      "filters": {
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "for",
+      "filters": {
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "under",
+      "filters": {
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "2500,",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "only",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "Loomsy,",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "in",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "white,",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "size",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "M.",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "no,",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "change",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "that",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 19,
+      "word": "to",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 20,
+      "word": "XL",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 21,
+      "word": "nothing",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 22,
+      "word": "too",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 23,
+      "word": "flashy",
+      "filters": {
+        "category": "t-shirts",
+        "max_price": 2500,
+        "brand": "Loomsy",
+        "colour": "white",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "request_id": "dev-0153",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "Northweft",
+    "pink",
+    "casual",
+    "shirt",
+    "size",
+    "M"
+  ],
+  "final_filters": {
+    "brand": "Northweft",
+    "colour": "pink",
+    "category": "shirts",
+    "size": "M"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0327",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Northweft",
+      "filters": {
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "pink",
+      "filters": {
+        "brand": "Northweft",
+        "colour": "pink"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "casual",
+      "filters": {
+        "brand": "Northweft",
+        "colour": "pink"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "shirt",
+      "filters": {
+        "brand": "Northweft",
+        "colour": "pink",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "brand": "Northweft",
+        "colour": "pink",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "M",
+      "filters": {
+        "brand": "Northweft",
+        "colour": "pink",
+        "category": "shirts",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "request_id": "dev-0276",
+  "words": [
+    "yellow",
+    "dress",
+    "L",
+    "size",
+    "Mehrin",
+    "brand",
+    "please"
+  ],
+  "final_filters": {
+    "colour": "yellow",
+    "category": "dresses",
+    "size": "L",
+    "brand": "Mehrin"
+  },
+  "searches": 3,
+  "commit_index": 6,
+  "committed_id": "P0523",
+  "final_id": "P0523",
+  "events": [
+    {
+      "step": 1,
+      "word": "yellow",
+      "filters": {
+        "colour": "yellow"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "dress",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "L",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "size",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Mehrin",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "size": "L",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "brand",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "size": "L",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0523"
+    },
+    {
+      "step": 7,
+      "word": "please",
+      "filters": {
+        "colour": "yellow",
+        "category": "dresses",
+        "size": "L",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

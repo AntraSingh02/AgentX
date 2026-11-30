@@ -1,0 +1,151 @@
+{
+  "request_id": "dev-0244",
+  "words": [
+    "I'd",
+    "like",
+    "kurta",
+    "in",
+    "blue,",
+    "size",
+    "S",
+    "by",
+    "Mehrin,",
+    "budget",
+    "1000"
+  ],
+  "final_filters": {
+    "category": "kurtas",
+    "colour": "blue",
+    "size": "S",
+    "brand": "Mehrin",
+    "max_price": 1000
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0610",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'd",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "like",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "kurta",
+      "filters": {
+        "category": "kurtas"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "in",
+      "filters": {
+        "category": "kurtas"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "blue,",
+      "filters": {
+        "category": "kurtas",
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "category": "kurtas",
+        "colour": "blue"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "S",
+      "filters": {
+        "category": "kurtas",
+        "colour": "blue",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "by",
+      "filters": {
+        "category": "kurtas",
+        "colour": "blue",
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "Mehrin,",
+      "filters": {
+        "category": "kurtas",
+        "colour": "blue",
+        "size": "S",
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "budget",
+      "filters": {
+        "category": "kurtas",
+        "colour": "blue",
+        "size": "S",
+        "brand": "Mehrin"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "1000",
+      "filters": {
+        "category": "kurtas",
+        "colour": "blue",
+        "size": "S",
+        "brand": "Mehrin",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

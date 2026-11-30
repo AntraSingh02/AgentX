@@ -1,0 +1,148 @@
+{
+  "request_id": "dev-0074",
+  "words": [
+    "I",
+    "need",
+    "hmm,",
+    "beige",
+    "kurta",
+    "2XL",
+    "up",
+    "to",
+    "2,500",
+    "for",
+    "office"
+  ],
+  "final_filters": {
+    "colour": "beige",
+    "category": "kurtas",
+    "size": "XXL",
+    "max_price": 2500
+  },
+  "searches": 3,
+  "commit_index": 10,
+  "committed_id": "P0549",
+  "final_id": "P0549",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "hmm,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "beige",
+      "filters": {
+        "colour": "beige"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "kurta",
+      "filters": {
+        "colour": "beige",
+        "category": "kurtas"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "2XL",
+      "filters": {
+        "colour": "beige",
+        "category": "kurtas",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "up",
+      "filters": {
+        "colour": "beige",
+        "category": "kurtas",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "to",
+      "filters": {
+        "colour": "beige",
+        "category": "kurtas",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "2,500",
+      "filters": {
+        "colour": "beige",
+        "category": "kurtas",
+        "size": "XXL",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "for",
+      "filters": {
+        "colour": "beige",
+        "category": "kurtas",
+        "size": "XXL",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0549"
+    },
+    {
+      "step": 11,
+      "word": "office",
+      "filters": {
+        "colour": "beige",
+        "category": "kurtas",
+        "size": "XXL",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

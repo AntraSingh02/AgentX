@@ -1,0 +1,222 @@
+{
+  "request_id": "dev-0282",
+  "words": [
+    "looking",
+    "for",
+    "joggers",
+    "XXL",
+    "from",
+    "Pacevo,",
+    "up",
+    "to",
+    "fifteen",
+    "hundred",
+    "and",
+    "make",
+    "sure",
+    "it's",
+    "in",
+    "navy"
+  ],
+  "final_filters": {
+    "category": "track pants",
+    "size": "XXL",
+    "brand": "Pacevo",
+    "max_price": 1500,
+    "colour": "navy"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0879",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "joggers",
+      "filters": {
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "XXL",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "from",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Pacevo,",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "up",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "to",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "fifteen",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "hundred",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "and",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "make",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "sure",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "it's",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "in",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "navy",
+      "filters": {
+        "category": "track pants",
+        "size": "XXL",
+        "brand": "Pacevo",
+        "max_price": 1500,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "request_id": "dev-0185",
+  "words": [
+    "do",
+    "you",
+    "have",
+    "casual",
+    "sneakers",
+    "in",
+    "black",
+    "for",
+    "under",
+    "6k,",
+    "UK",
+    "9,",
+    "Kudova",
+    "brand",
+    "for",
+    "my",
+    "brother"
+  ],
+  "final_filters": {
+    "category": "sneakers",
+    "colour": "black",
+    "max_price": 6000,
+    "size": "9",
+    "brand": "Kudova"
+  },
+  "searches": 4,
+  "commit_index": 14,
+  "committed_id": "P0145",
+  "final_id": "P0145",
+  "events": [
+    {
+      "step": 1,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "casual",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sneakers",
+      "filters": {
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "in",
+      "filters": {
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "black",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "for",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "under",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "6k,",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black",
+        "max_price": 6000
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "UK",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black",
+        "max_price": 6000
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "9,",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black",
+        "max_price": 6000,
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "Kudova",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black",
+        "max_price": 6000,
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "brand",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black",
+        "max_price": 6000,
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0145"
+    },
+    {
+      "step": 15,
+      "word": "for",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black",
+        "max_price": 6000,
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "my",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black",
+        "max_price": 6000,
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "brother",
+      "filters": {
+        "category": "sneakers",
+        "colour": "black",
+        "max_price": 6000,
+        "size": "9",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

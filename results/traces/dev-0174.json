@@ -1,0 +1,186 @@
+{
+  "request_id": "dev-0174",
+  "words": [
+    "Mehrin",
+    "white",
+    "dress",
+    "max",
+    "1k,",
+    "small.",
+    "no,",
+    "change",
+    "that",
+    "to",
+    "extra",
+    "small"
+  ],
+  "final_filters": {
+    "brand": "Mehrin",
+    "colour": "white",
+    "category": "dresses",
+    "max_price": 1000,
+    "size": "XS"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0500",
+  "events": [
+    {
+      "step": 1,
+      "word": "Mehrin",
+      "filters": {
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "white",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "dress",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "max",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "1k,",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "small.",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses",
+        "max_price": 1000,
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "no,",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses",
+        "max_price": 1000,
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "change",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses",
+        "max_price": 1000,
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "that",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses",
+        "max_price": 1000,
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "to",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses",
+        "max_price": 1000,
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "extra",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses",
+        "max_price": 1000,
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "small",
+      "filters": {
+        "brand": "Mehrin",
+        "colour": "white",
+        "category": "dresses",
+        "max_price": 1000,
+        "size": "XS"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

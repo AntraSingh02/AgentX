@@ -1,0 +1,167 @@
+{
+  "request_id": "dev-0015",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "tan",
+    "Carrafel",
+    "wallet",
+    "max",
+    "1k",
+    "as",
+    "a",
+    "gift"
+  ],
+  "final_filters": {
+    "colour": "tan",
+    "brand": "Carrafel",
+    "category": "wallets",
+    "max_price": 1000
+  },
+  "searches": 2,
+  "commit_index": 11,
+  "committed_id": "P1062",
+  "final_id": "P1062",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "tan",
+      "filters": {
+        "colour": "tan"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Carrafel",
+      "filters": {
+        "colour": "tan",
+        "brand": "Carrafel"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "wallet",
+      "filters": {
+        "colour": "tan",
+        "brand": "Carrafel",
+        "category": "wallets"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "max",
+      "filters": {
+        "colour": "tan",
+        "brand": "Carrafel",
+        "category": "wallets"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "1k",
+      "filters": {
+        "colour": "tan",
+        "brand": "Carrafel",
+        "category": "wallets",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "as",
+      "filters": {
+        "colour": "tan",
+        "brand": "Carrafel",
+        "category": "wallets",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P1062"
+    },
+    {
+      "step": 12,
+      "word": "a",
+      "filters": {
+        "colour": "tan",
+        "brand": "Carrafel",
+        "category": "wallets",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "gift",
+      "filters": {
+        "colour": "tan",
+        "brand": "Carrafel",
+        "category": "wallets",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

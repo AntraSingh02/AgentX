@@ -1,0 +1,147 @@
+{
+  "request_id": "dev-0016",
+  "words": [
+    "get",
+    "me",
+    "L",
+    "size",
+    "t-shirt",
+    "in",
+    "navy",
+    "blue,",
+    "less",
+    "than",
+    "500"
+  ],
+  "final_filters": {
+    "size": "L",
+    "category": "t-shirts",
+    "colour": "navy",
+    "max_price": 500
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0290",
+  "events": [
+    {
+      "step": 1,
+      "word": "get",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "L",
+      "filters": {
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "size",
+      "filters": {
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "t-shirt",
+      "filters": {
+        "size": "L",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "in",
+      "filters": {
+        "size": "L",
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "navy",
+      "filters": {
+        "size": "L",
+        "category": "t-shirts",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "blue,",
+      "filters": {
+        "size": "L",
+        "category": "t-shirts",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "less",
+      "filters": {
+        "size": "L",
+        "category": "t-shirts",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "than",
+      "filters": {
+        "size": "L",
+        "category": "t-shirts",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "500",
+      "filters": {
+        "size": "L",
+        "category": "t-shirts",
+        "colour": "navy",
+        "max_price": 500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

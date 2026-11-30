@@ -1,0 +1,83 @@
+{
+  "request_id": "dev-0201",
+  "words": [
+    "looking",
+    "for",
+    "blue",
+    "headset",
+    "Sonquil",
+    "brand"
+  ],
+  "final_filters": {
+    "colour": "blue",
+    "category": "headphones",
+    "brand": "Sonquil"
+  },
+  "searches": 2,
+  "commit_index": 6,
+  "committed_id": "P0982",
+  "final_id": "P0982",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "blue",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "headset",
+      "filters": {
+        "colour": "blue",
+        "category": "headphones"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Sonquil",
+      "filters": {
+        "colour": "blue",
+        "category": "headphones",
+        "brand": "Sonquil"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "brand",
+      "filters": {
+        "colour": "blue",
+        "category": "headphones",
+        "brand": "Sonquil"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0982"
+    }
+  ]
+}

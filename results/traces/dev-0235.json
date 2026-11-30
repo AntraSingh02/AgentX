@@ -1,0 +1,153 @@
+{
+  "request_id": "dev-0235",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "olive",
+    "shirt",
+    "less",
+    "than",
+    "three",
+    "thousand,",
+    "XL",
+    "please"
+  ],
+  "final_filters": {
+    "colour": "olive",
+    "category": "shirts",
+    "max_price": 3000,
+    "size": "XL"
+  },
+  "searches": 3,
+  "commit_index": 12,
+  "committed_id": "P0337",
+  "final_id": "P0337",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "olive",
+      "filters": {
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "shirt",
+      "filters": {
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "less",
+      "filters": {
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "than",
+      "filters": {
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "three",
+      "filters": {
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "thousand,",
+      "filters": {
+        "colour": "olive",
+        "category": "shirts",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "XL",
+      "filters": {
+        "colour": "olive",
+        "category": "shirts",
+        "max_price": 3000,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "please",
+      "filters": {
+        "colour": "olive",
+        "category": "shirts",
+        "max_price": 3000,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0337"
+    }
+  ]
+}

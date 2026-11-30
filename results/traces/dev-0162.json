@@ -1,0 +1,155 @@
+{
+  "request_id": "dev-0162",
+  "words": [
+    "looking",
+    "for",
+    "Tanaro",
+    "white",
+    "kurta",
+    "up",
+    "to",
+    "1.1k.",
+    "and",
+    "size",
+    "XS"
+  ],
+  "final_filters": {
+    "brand": "Tanaro",
+    "colour": "white",
+    "category": "kurtas",
+    "max_price": 1100,
+    "size": "XS"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0556",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Tanaro",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "white",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "kurta",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "white",
+        "category": "kurtas"
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "up",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "white",
+        "category": "kurtas"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "to",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "white",
+        "category": "kurtas"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "1.1k.",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "white",
+        "category": "kurtas",
+        "max_price": 1100
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "and",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "white",
+        "category": "kurtas",
+        "max_price": 1100
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "size",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "white",
+        "category": "kurtas",
+        "max_price": 1100
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "XS",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "white",
+        "category": "kurtas",
+        "max_price": 1100,
+        "size": "XS"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

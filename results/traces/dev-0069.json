@@ -1,0 +1,167 @@
+{
+  "request_id": "dev-0069",
+  "words": [
+    "show",
+    "me",
+    "Tanaro",
+    "shirt",
+    "less",
+    "than",
+    "900",
+    "in",
+    "navy",
+    "blue",
+    "small",
+    "please"
+  ],
+  "final_filters": {
+    "brand": "Tanaro",
+    "category": "shirts",
+    "max_price": 900,
+    "colour": "navy",
+    "size": "S"
+  },
+  "searches": 4,
+  "commit_index": 12,
+  "committed_id": "P0312",
+  "final_id": "P0312",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Tanaro",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "shirt",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "less",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "than",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "900",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "max_price": 900
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "in",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "max_price": 900
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "navy",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "max_price": 900,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "blue",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "max_price": 900,
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "small",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "max_price": 900,
+        "colour": "navy",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "please",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "max_price": 900,
+        "colour": "navy",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0312"
+    }
+  ]
+}

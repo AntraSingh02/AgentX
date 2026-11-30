@@ -1,0 +1,176 @@
+{
+  "request_id": "dev-0119",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "red",
+    "bag",
+    "pack",
+    "under",
+    "\u20b91000.",
+    "wait,",
+    "I",
+    "meant",
+    "in",
+    "black"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "category": "backpacks",
+    "max_price": 1000
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0919",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "red",
+      "filters": {
+        "colour": "red"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "bag",
+      "filters": {
+        "colour": "red"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "pack",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "under",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "\u20b91000.",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "wait,",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "I",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "meant",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "in",
+      "filters": {
+        "colour": "red",
+        "category": "backpacks",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "black",
+      "filters": {
+        "colour": "black",
+        "category": "backpacks",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

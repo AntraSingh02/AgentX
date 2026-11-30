@@ -1,0 +1,217 @@
+{
+  "request_id": "dev-0163",
+  "words": [
+    "dress",
+    "extra",
+    "large",
+    "less",
+    "than",
+    "fifteen",
+    "hundred,",
+    "by",
+    "Mehrin,",
+    "in",
+    "white",
+    "need",
+    "it",
+    "this",
+    "week"
+  ],
+  "final_filters": {
+    "category": "dresses",
+    "size": "XL",
+    "max_price": 1500,
+    "brand": "Mehrin",
+    "colour": "white"
+  },
+  "searches": 4,
+  "commit_index": 12,
+  "committed_id": "P0542",
+  "final_id": "P0542",
+  "events": [
+    {
+      "step": 1,
+      "word": "dress",
+      "filters": {
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "extra",
+      "filters": {
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "large",
+      "filters": {
+        "category": "dresses",
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "less",
+      "filters": {
+        "category": "dresses",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "than",
+      "filters": {
+        "category": "dresses",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "fifteen",
+      "filters": {
+        "category": "dresses",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "hundred,",
+      "filters": {
+        "category": "dresses",
+        "size": "XL",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "by",
+      "filters": {
+        "category": "dresses",
+        "size": "XL",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "Mehrin,",
+      "filters": {
+        "category": "dresses",
+        "size": "XL",
+        "max_price": 1500,
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "in",
+      "filters": {
+        "category": "dresses",
+        "size": "XL",
+        "max_price": 1500,
+        "brand": "Mehrin"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "white",
+      "filters": {
+        "category": "dresses",
+        "size": "XL",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "need",
+      "filters": {
+        "category": "dresses",
+        "size": "XL",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0542"
+    },
+    {
+      "step": 13,
+      "word": "it",
+      "filters": {
+        "category": "dresses",
+        "size": "XL",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "white"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "this",
+      "filters": {
+        "category": "dresses",
+        "size": "XL",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "week",
+      "filters": {
+        "category": "dresses",
+        "size": "XL",
+        "max_price": 1500,
+        "brand": "Mehrin",
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "request_id": "dev-0106",
+  "words": [
+    "mere",
+    "liye",
+    "navy",
+    "jacket",
+    "Northweft",
+    "ka,",
+    "M",
+    "size",
+    "dikhao",
+    "na"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "jackets",
+    "brand": "Northweft",
+    "size": "M"
+  },
+  "searches": 3,
+  "commit_index": 9,
+  "committed_id": "P0771",
+  "final_id": "P0771",
+  "events": [
+    {
+      "step": 1,
+      "word": "mere",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "liye",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "jacket",
+      "filters": {
+        "colour": "navy",
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Northweft",
+      "filters": {
+        "colour": "navy",
+        "category": "jackets",
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "ka,",
+      "filters": {
+        "colour": "navy",
+        "category": "jackets",
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "M",
+      "filters": {
+        "colour": "navy",
+        "category": "jackets",
+        "brand": "Northweft",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "category": "jackets",
+        "brand": "Northweft",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "dikhao",
+      "filters": {
+        "colour": "navy",
+        "category": "jackets",
+        "brand": "Northweft",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0771"
+    },
+    {
+      "step": 10,
+      "word": "na",
+      "filters": {
+        "colour": "navy",
+        "category": "jackets",
+        "brand": "Northweft",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "request_id": "dev-0265",
+  "words": [
+    "casual",
+    "sneakers",
+    "size",
+    "eleven,",
+    "in",
+    "navy",
+    "not",
+    "more",
+    "than",
+    "5k"
+  ],
+  "final_filters": {
+    "category": "sneakers",
+    "size": "11",
+    "colour": "navy",
+    "max_price": 5000
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0090",
+  "events": [
+    {
+      "step": 1,
+      "word": "casual",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "sneakers",
+      "filters": {
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "size",
+      "filters": {
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "eleven,",
+      "filters": {
+        "category": "sneakers",
+        "size": "11"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "in",
+      "filters": {
+        "category": "sneakers",
+        "size": "11"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "navy",
+      "filters": {
+        "category": "sneakers",
+        "size": "11",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "not",
+      "filters": {
+        "category": "sneakers",
+        "size": "11",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "more",
+      "filters": {
+        "category": "sneakers",
+        "size": "11",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "than",
+      "filters": {
+        "category": "sneakers",
+        "size": "11",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "5k",
+      "filters": {
+        "category": "sneakers",
+        "size": "11",
+        "colour": "navy",
+        "max_price": 5000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

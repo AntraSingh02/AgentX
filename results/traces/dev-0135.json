@@ -1,0 +1,151 @@
+{
+  "request_id": "dev-0135",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "olive",
+    "Urbanyx",
+    "size",
+    "L",
+    "jacket",
+    "within",
+    "3000",
+    "rupees"
+  ],
+  "final_filters": {
+    "colour": "olive",
+    "brand": "Urbanyx",
+    "size": "L",
+    "category": "jackets",
+    "max_price": 3000
+  },
+  "searches": 2,
+  "commit_index": 11,
+  "committed_id": "P0778",
+  "final_id": "P0778",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "olive",
+      "filters": {
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Urbanyx",
+      "filters": {
+        "colour": "olive",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "colour": "olive",
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "L",
+      "filters": {
+        "colour": "olive",
+        "brand": "Urbanyx",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "jacket",
+      "filters": {
+        "colour": "olive",
+        "brand": "Urbanyx",
+        "size": "L",
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "within",
+      "filters": {
+        "colour": "olive",
+        "brand": "Urbanyx",
+        "size": "L",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "3000",
+      "filters": {
+        "colour": "olive",
+        "brand": "Urbanyx",
+        "size": "L",
+        "category": "jackets",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "rupees",
+      "filters": {
+        "colour": "olive",
+        "brand": "Urbanyx",
+        "size": "L",
+        "category": "jackets",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0778"
+    }
+  ]
+}

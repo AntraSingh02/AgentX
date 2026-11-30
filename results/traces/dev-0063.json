@@ -1,0 +1,237 @@
+{
+  "request_id": "dev-0063",
+  "words": [
+    "get",
+    "me",
+    "large",
+    "beige",
+    "kurta",
+    "under",
+    "one",
+    "thousand",
+    "five",
+    "hundred.",
+    "wait,",
+    "I",
+    "meant",
+    "XXL",
+    "nothing",
+    "too",
+    "flashy"
+  ],
+  "final_filters": {
+    "size": "XXL",
+    "colour": "beige",
+    "category": "kurtas",
+    "max_price": 1500
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0549",
+  "events": [
+    {
+      "step": 1,
+      "word": "get",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "large",
+      "filters": {
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "beige",
+      "filters": {
+        "size": "L",
+        "colour": "beige"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "kurta",
+      "filters": {
+        "size": "L",
+        "colour": "beige",
+        "category": "kurtas"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "under",
+      "filters": {
+        "size": "L",
+        "colour": "beige",
+        "category": "kurtas"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "one",
+      "filters": {
+        "size": "L",
+        "colour": "beige",
+        "category": "kurtas"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "thousand",
+      "filters": {
+        "size": "L",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "five",
+      "filters": {
+        "size": "L",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "hundred.",
+      "filters": {
+        "size": "L",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "wait,",
+      "filters": {
+        "size": "L",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "I",
+      "filters": {
+        "size": "L",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "meant",
+      "filters": {
+        "size": "L",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "XXL",
+      "filters": {
+        "size": "XXL",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "nothing",
+      "filters": {
+        "size": "XXL",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "too",
+      "filters": {
+        "size": "XXL",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "flashy",
+      "filters": {
+        "size": "XXL",
+        "colour": "beige",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

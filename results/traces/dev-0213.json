@@ -1,0 +1,132 @@
+{
+  "request_id": "dev-0213",
+  "words": [
+    "Kesar",
+    "Loom",
+    "kurta",
+    "under",
+    "2,600,",
+    "in",
+    "maroon,",
+    "small",
+    "thanks"
+  ],
+  "final_filters": {
+    "brand": "Kesar Loom",
+    "category": "kurtas",
+    "max_price": 2600,
+    "colour": "maroon",
+    "size": "S"
+  },
+  "searches": 4,
+  "commit_index": 9,
+  "committed_id": "P0596",
+  "final_id": "P0596",
+  "events": [
+    {
+      "step": 1,
+      "word": "Kesar",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "Loom",
+      "filters": {
+        "brand": "Kesar Loom"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "kurta",
+      "filters": {
+        "brand": "Kesar Loom",
+        "category": "kurtas"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "under",
+      "filters": {
+        "brand": "Kesar Loom",
+        "category": "kurtas"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "2,600,",
+      "filters": {
+        "brand": "Kesar Loom",
+        "category": "kurtas",
+        "max_price": 2600
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "in",
+      "filters": {
+        "brand": "Kesar Loom",
+        "category": "kurtas",
+        "max_price": 2600
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "maroon,",
+      "filters": {
+        "brand": "Kesar Loom",
+        "category": "kurtas",
+        "max_price": 2600,
+        "colour": "maroon"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "small",
+      "filters": {
+        "brand": "Kesar Loom",
+        "category": "kurtas",
+        "max_price": 2600,
+        "colour": "maroon",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "thanks",
+      "filters": {
+        "brand": "Kesar Loom",
+        "category": "kurtas",
+        "max_price": 2600,
+        "colour": "maroon",
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0596"
+    }
+  ]
+}

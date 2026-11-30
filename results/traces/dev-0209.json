@@ -1,0 +1,147 @@
+{
+  "request_id": "dev-0209",
+  "words": [
+    "Urbanyx",
+    "waist",
+    "32",
+    "jeans",
+    "less",
+    "than",
+    "sixteen",
+    "hundred",
+    "in",
+    "blue"
+  ],
+  "final_filters": {
+    "brand": "Urbanyx",
+    "size": "32",
+    "category": "jeans",
+    "max_price": 1600,
+    "colour": "blue"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0402",
+  "events": [
+    {
+      "step": 1,
+      "word": "Urbanyx",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "waist",
+      "filters": {
+        "brand": "Urbanyx"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "32",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "32"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "jeans",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "32",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "less",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "32",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "than",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "32",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "sixteen",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "32",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "hundred",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "32",
+        "category": "jeans",
+        "max_price": 1600
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "in",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "32",
+        "category": "jeans",
+        "max_price": 1600
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "blue",
+      "filters": {
+        "brand": "Urbanyx",
+        "size": "32",
+        "category": "jeans",
+        "max_price": 1600,
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

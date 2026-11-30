@@ -1,0 +1,151 @@
+{
+  "request_id": "dev-0294",
+  "words": [
+    "looking",
+    "for",
+    "Pacevo",
+    "casual",
+    "shoes",
+    "in",
+    "green",
+    "size",
+    "nine",
+    "max",
+    "6.5k"
+  ],
+  "final_filters": {
+    "brand": "Pacevo",
+    "category": "sneakers",
+    "colour": "green",
+    "size": "9",
+    "max_price": 6500
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0119",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Pacevo",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "casual",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "shoes",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "in",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "green",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "sneakers",
+        "colour": "green"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "sneakers",
+        "colour": "green"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "nine",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "sneakers",
+        "colour": "green",
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "max",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "sneakers",
+        "colour": "green",
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "6.5k",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "sneakers",
+        "colour": "green",
+        "size": "9",
+        "max_price": 6500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

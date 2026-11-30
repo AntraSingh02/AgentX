@@ -1,0 +1,144 @@
+{
+  "request_id": "dev-0101",
+  "words": [
+    "blue",
+    "running",
+    "shoes",
+    "size",
+    "ten,",
+    "up",
+    "to",
+    "4000",
+    "thank",
+    "you"
+  ],
+  "final_filters": {
+    "colour": "blue",
+    "category": "running shoes",
+    "size": "10",
+    "max_price": 4000
+  },
+  "searches": 3,
+  "commit_index": 9,
+  "committed_id": "P0056",
+  "final_id": "P0056",
+  "events": [
+    {
+      "step": 1,
+      "word": "blue",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "running",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "shoes",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "size",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "ten,",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "up",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "to",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "4000",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "10",
+        "max_price": 4000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "thank",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "10",
+        "max_price": 4000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0056"
+    },
+    {
+      "step": 10,
+      "word": "you",
+      "filters": {
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "10",
+        "max_price": 4000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

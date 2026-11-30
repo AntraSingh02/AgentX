@@ -1,0 +1,180 @@
+{
+  "request_id": "dev-0126",
+  "words": [
+    "I",
+    "need",
+    "jacket",
+    "in",
+    "brown,",
+    "only",
+    "Zentrail,",
+    "size",
+    "XL",
+    "up",
+    "to",
+    "5,000",
+    "thanks"
+  ],
+  "final_filters": {
+    "category": "jackets",
+    "colour": "brown",
+    "brand": "Zentrail",
+    "size": "XL",
+    "max_price": 5000
+  },
+  "searches": 4,
+  "commit_index": 13,
+  "committed_id": "P0749",
+  "final_id": "P0749",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "jacket",
+      "filters": {
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "in",
+      "filters": {
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "brown,",
+      "filters": {
+        "category": "jackets",
+        "colour": "brown"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "only",
+      "filters": {
+        "category": "jackets",
+        "colour": "brown"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Zentrail,",
+      "filters": {
+        "category": "jackets",
+        "colour": "brown",
+        "brand": "Zentrail"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "category": "jackets",
+        "colour": "brown",
+        "brand": "Zentrail"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "XL",
+      "filters": {
+        "category": "jackets",
+        "colour": "brown",
+        "brand": "Zentrail",
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "up",
+      "filters": {
+        "category": "jackets",
+        "colour": "brown",
+        "brand": "Zentrail",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "to",
+      "filters": {
+        "category": "jackets",
+        "colour": "brown",
+        "brand": "Zentrail",
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "5,000",
+      "filters": {
+        "category": "jackets",
+        "colour": "brown",
+        "brand": "Zentrail",
+        "size": "XL",
+        "max_price": 5000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "thanks",
+      "filters": {
+        "category": "jackets",
+        "colour": "brown",
+        "brand": "Zentrail",
+        "size": "XL",
+        "max_price": 5000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0749"
+    }
+  ]
+}

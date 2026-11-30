@@ -1,0 +1,141 @@
+{
+  "request_id": "dev-0025",
+  "words": [
+    "I'd",
+    "like",
+    "gray",
+    "Pacevo",
+    "tshirt",
+    "M",
+    "size",
+    "for",
+    "my",
+    "brother"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "brand": "Pacevo",
+    "category": "t-shirts",
+    "size": "M"
+  },
+  "searches": 2,
+  "commit_index": 8,
+  "committed_id": "P0236",
+  "final_id": "P0236",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'd",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "like",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "gray",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Pacevo",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "tshirt",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "M",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "size",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "for",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0236"
+    },
+    {
+      "step": 9,
+      "word": "my",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "brother",
+      "filters": {
+        "colour": "grey",
+        "brand": "Pacevo",
+        "category": "t-shirts",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

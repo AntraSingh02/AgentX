@@ -1,0 +1,229 @@
+{
+  "request_id": "dev-0245",
+  "words": [
+    "ek",
+    "uh",
+    "Tanaro",
+    "casual",
+    "shirt",
+    "2XL",
+    "below",
+    "2000",
+    "in",
+    "navy",
+    "sorry,",
+    "matlab",
+    "only",
+    "Loomsy",
+    "chahiye",
+    "please"
+  ],
+  "final_filters": {
+    "brand": "Loomsy",
+    "category": "shirts",
+    "size": "XXL",
+    "max_price": 2000,
+    "colour": "navy"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0366",
+  "events": [
+    {
+      "step": 1,
+      "word": "ek",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "uh",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Tanaro",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "casual",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "shirt",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "2XL",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "below",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "2000",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "size": "XXL",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "in",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "size": "XXL",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "navy",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "size": "XXL",
+        "max_price": 2000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "sorry,",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "size": "XXL",
+        "max_price": 2000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "matlab",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "size": "XXL",
+        "max_price": 2000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "only",
+      "filters": {
+        "brand": "Tanaro",
+        "category": "shirts",
+        "size": "XXL",
+        "max_price": 2000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "Loomsy",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "XXL",
+        "max_price": 2000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "chahiye",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "XXL",
+        "max_price": 2000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "please",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "shirts",
+        "size": "XXL",
+        "max_price": 2000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

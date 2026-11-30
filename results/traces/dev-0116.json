@@ -1,0 +1,142 @@
+{
+  "request_id": "dev-0116",
+  "words": [
+    "show",
+    "me",
+    "Strydo",
+    "blue",
+    "runners",
+    "UK",
+    "8,",
+    "less",
+    "than",
+    "5,500"
+  ],
+  "final_filters": {
+    "brand": "Strydo",
+    "colour": "blue",
+    "category": "running shoes",
+    "size": "8",
+    "max_price": 5500
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0037",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Strydo",
+      "filters": {
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "blue",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "runners",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "blue",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "UK",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "blue",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "8,",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "less",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "than",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "8"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "5,500",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "blue",
+        "category": "running shoes",
+        "size": "8",
+        "max_price": 5500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

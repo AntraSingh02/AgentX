@@ -1,0 +1,214 @@
+{
+  "request_id": "dev-0195",
+  "words": [
+    "get",
+    "me",
+    "beige",
+    "jacket",
+    "L",
+    "size,",
+    "only",
+    "Zentrail,",
+    "within",
+    "thirty",
+    "seven",
+    "hundred",
+    "as",
+    "a",
+    "gift"
+  ],
+  "final_filters": {
+    "colour": "beige",
+    "category": "jackets",
+    "size": "L",
+    "brand": "Zentrail",
+    "max_price": 3700
+  },
+  "searches": 4,
+  "commit_index": 13,
+  "committed_id": "P0740",
+  "final_id": "P0740",
+  "events": [
+    {
+      "step": 1,
+      "word": "get",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "beige",
+      "filters": {
+        "colour": "beige"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "jacket",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "L",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size,",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "only",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "Zentrail,",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L",
+        "brand": "Zentrail"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "within",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L",
+        "brand": "Zentrail"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "thirty",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L",
+        "brand": "Zentrail"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "seven",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L",
+        "brand": "Zentrail"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "hundred",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L",
+        "brand": "Zentrail",
+        "max_price": 3700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "as",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L",
+        "brand": "Zentrail",
+        "max_price": 3700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0740"
+    },
+    {
+      "step": 14,
+      "word": "a",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L",
+        "brand": "Zentrail",
+        "max_price": 3700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "gift",
+      "filters": {
+        "colour": "beige",
+        "category": "jackets",
+        "size": "L",
+        "brand": "Zentrail",
+        "max_price": 3700
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

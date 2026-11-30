@@ -1,0 +1,142 @@
+{
+  "request_id": "dev-0142",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "navy",
+    "blue",
+    "cap",
+    "less",
+    "than",
+    "500",
+    "from",
+    "Pacevo"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "caps",
+    "max_price": 500,
+    "brand": "Pacevo"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0968",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "blue",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "cap",
+      "filters": {
+        "colour": "navy",
+        "category": "caps"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "less",
+      "filters": {
+        "colour": "navy",
+        "category": "caps"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "than",
+      "filters": {
+        "colour": "navy",
+        "category": "caps"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "500",
+      "filters": {
+        "colour": "navy",
+        "category": "caps",
+        "max_price": 500
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "from",
+      "filters": {
+        "colour": "navy",
+        "category": "caps",
+        "max_price": 500
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "Pacevo",
+      "filters": {
+        "colour": "navy",
+        "category": "caps",
+        "max_price": 500,
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "request_id": "dev-0014",
+  "words": [
+    "I",
+    "need",
+    "floaters",
+    "in",
+    "olive,",
+    "budget",
+    "one",
+    "thousand,",
+    "size",
+    "9",
+    "UK.",
+    "and",
+    "from",
+    "Strydo",
+    "please"
+  ],
+  "final_filters": {
+    "category": "sandals",
+    "colour": "olive",
+    "max_price": 1000,
+    "size": "9",
+    "brand": "Strydo"
+  },
+  "searches": 4,
+  "commit_index": 15,
+  "committed_id": "P0203",
+  "final_id": "P0203",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "floaters",
+      "filters": {
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "in",
+      "filters": {
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "olive,",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "budget",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "one",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "thousand,",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "size",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive",
+        "max_price": 1000
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "9",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive",
+        "max_price": 1000,
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "UK.",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive",
+        "max_price": 1000,
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "and",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive",
+        "max_price": 1000,
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "from",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive",
+        "max_price": 1000,
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "Strydo",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive",
+        "max_price": 1000,
+        "size": "9",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "please",
+      "filters": {
+        "category": "sandals",
+        "colour": "olive",
+        "max_price": 1000,
+        "size": "9",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0203"
+    }
+  ]
+}

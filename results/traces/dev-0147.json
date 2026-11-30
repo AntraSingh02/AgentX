@@ -1,0 +1,163 @@
+{
+  "request_id": "dev-0147",
+  "words": [
+    "do",
+    "you",
+    "have",
+    "Northweft",
+    "shirt",
+    "large,",
+    "up",
+    "to",
+    "eleven",
+    "hundred",
+    "in",
+    "black"
+  ],
+  "final_filters": {
+    "brand": "Northweft",
+    "category": "shirts",
+    "size": "L",
+    "max_price": 1100,
+    "colour": "black"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0324",
+  "events": [
+    {
+      "step": 1,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Northweft",
+      "filters": {
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "shirt",
+      "filters": {
+        "brand": "Northweft",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "large,",
+      "filters": {
+        "brand": "Northweft",
+        "category": "shirts",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "up",
+      "filters": {
+        "brand": "Northweft",
+        "category": "shirts",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "to",
+      "filters": {
+        "brand": "Northweft",
+        "category": "shirts",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "eleven",
+      "filters": {
+        "brand": "Northweft",
+        "category": "shirts",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "hundred",
+      "filters": {
+        "brand": "Northweft",
+        "category": "shirts",
+        "size": "L",
+        "max_price": 1100
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "in",
+      "filters": {
+        "brand": "Northweft",
+        "category": "shirts",
+        "size": "L",
+        "max_price": 1100
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "black",
+      "filters": {
+        "brand": "Northweft",
+        "category": "shirts",
+        "size": "L",
+        "max_price": 1100,
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

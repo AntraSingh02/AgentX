@@ -1,0 +1,209 @@
+{
+  "request_id": "dev-0146",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "Kudova",
+    "casual",
+    "sneakers",
+    "size",
+    "eleven",
+    "not",
+    "more",
+    "than",
+    "7000,",
+    "and",
+    "in",
+    "navy"
+  ],
+  "final_filters": {
+    "brand": "Kudova",
+    "category": "sneakers",
+    "size": "11",
+    "max_price": 7000,
+    "colour": "navy"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0094",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Kudova",
+      "filters": {
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "casual",
+      "filters": {
+        "brand": "Kudova"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "sneakers",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "size",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "eleven",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "size": "11"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "not",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "size": "11"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "more",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "size": "11"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "than",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "size": "11"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "7000,",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "size": "11",
+        "max_price": 7000
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "and",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "size": "11",
+        "max_price": 7000
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "in",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "size": "11",
+        "max_price": 7000
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "navy",
+      "filters": {
+        "brand": "Kudova",
+        "category": "sneakers",
+        "size": "11",
+        "max_price": 7000,
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

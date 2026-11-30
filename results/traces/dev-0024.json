@@ -1,0 +1,129 @@
+{
+  "request_id": "dev-0024",
+  "words": [
+    "mujhe",
+    "Loomsy",
+    "green",
+    "casual",
+    "shoes",
+    "size",
+    "eight",
+    "chahiye",
+    "please"
+  ],
+  "final_filters": {
+    "brand": "Loomsy",
+    "colour": "green",
+    "category": "sneakers",
+    "size": "8"
+  },
+  "searches": 2,
+  "commit_index": 8,
+  "committed_id": "P0109",
+  "final_id": "P0109",
+  "events": [
+    {
+      "step": 1,
+      "word": "mujhe",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "Loomsy",
+      "filters": {
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "green",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "green"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "casual",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "green"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "shoes",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "green",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "green",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "eight",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "green",
+        "category": "sneakers",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "chahiye",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "green",
+        "category": "sneakers",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0109"
+    },
+    {
+      "step": 9,
+      "word": "please",
+      "filters": {
+        "brand": "Loomsy",
+        "colour": "green",
+        "category": "sneakers",
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

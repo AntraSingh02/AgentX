@@ -1,0 +1,143 @@
+{
+  "request_id": "dev-0050",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "red,",
+    "oops,",
+    "navy",
+    "bag",
+    "pack",
+    "Carrafel",
+    "brand"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "backpacks",
+    "brand": "Carrafel"
+  },
+  "searches": 1,
+  "commit_index": 12,
+  "committed_id": "P0891",
+  "final_id": "P0891",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "red,",
+      "filters": {
+        "colour": "red"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "oops,",
+      "filters": {
+        "colour": "red"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "bag",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "pack",
+      "filters": {
+        "colour": "navy",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "Carrafel",
+      "filters": {
+        "colour": "navy",
+        "category": "backpacks",
+        "brand": "Carrafel"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "brand",
+      "filters": {
+        "colour": "navy",
+        "category": "backpacks",
+        "brand": "Carrafel"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0891"
+    }
+  ]
+}

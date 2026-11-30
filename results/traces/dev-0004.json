@@ -1,0 +1,210 @@
+{
+  "request_id": "dev-0004",
+  "words": [
+    "I",
+    "need",
+    "black",
+    "size",
+    "9",
+    "UK",
+    "floaters",
+    "by",
+    "Strydo",
+    "less",
+    "than",
+    "0.8k",
+    "for",
+    "the",
+    "gym"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "size": "9",
+    "category": "sandals",
+    "brand": "Strydo",
+    "max_price": 800
+  },
+  "searches": 3,
+  "commit_index": 13,
+  "committed_id": "P0206",
+  "final_id": "P0206",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "size",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "9",
+      "filters": {
+        "colour": "black",
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "UK",
+      "filters": {
+        "colour": "black",
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "floaters",
+      "filters": {
+        "colour": "black",
+        "size": "9",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "by",
+      "filters": {
+        "colour": "black",
+        "size": "9",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "Strydo",
+      "filters": {
+        "colour": "black",
+        "size": "9",
+        "category": "sandals",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "less",
+      "filters": {
+        "colour": "black",
+        "size": "9",
+        "category": "sandals",
+        "brand": "Strydo"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "than",
+      "filters": {
+        "colour": "black",
+        "size": "9",
+        "category": "sandals",
+        "brand": "Strydo"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "0.8k",
+      "filters": {
+        "colour": "black",
+        "size": "9",
+        "category": "sandals",
+        "brand": "Strydo",
+        "max_price": 800
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "for",
+      "filters": {
+        "colour": "black",
+        "size": "9",
+        "category": "sandals",
+        "brand": "Strydo",
+        "max_price": 800
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0206"
+    },
+    {
+      "step": 14,
+      "word": "the",
+      "filters": {
+        "colour": "black",
+        "size": "9",
+        "category": "sandals",
+        "brand": "Strydo",
+        "max_price": 800
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "gym",
+      "filters": {
+        "colour": "black",
+        "size": "9",
+        "category": "sandals",
+        "brand": "Strydo",
+        "max_price": 800
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

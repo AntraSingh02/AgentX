@@ -1,0 +1,130 @@
+{
+  "request_id": "dev-0099",
+  "words": [
+    "do",
+    "you",
+    "have",
+    "hoodie",
+    "in",
+    "grey",
+    "extra",
+    "small",
+    "under",
+    "1100"
+  ],
+  "final_filters": {
+    "category": "hoodies",
+    "colour": "grey",
+    "size": "XS",
+    "max_price": 1100
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0702",
+  "events": [
+    {
+      "step": 1,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "hoodie",
+      "filters": {
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "in",
+      "filters": {
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "grey",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "extra",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "small",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "XS"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "under",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "XS"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "1100",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "XS",
+        "max_price": 1100
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "request_id": "dev-0130",
+  "words": [
+    "bhaiya,",
+    "dikhao",
+    "Strydo",
+    "hoodie",
+    "in",
+    "navy,",
+    "nahi,",
+    "in",
+    "olive",
+    "green,",
+    "size",
+    "M",
+    "below",
+    "1.5k",
+    "dikhao",
+    "na"
+  ],
+  "final_filters": {
+    "brand": "Strydo",
+    "category": "hoodies",
+    "colour": "olive",
+    "size": "M",
+    "max_price": 1500
+  },
+  "searches": 3,
+  "commit_index": 15,
+  "committed_id": "P0690",
+  "final_id": "P0690",
+  "events": [
+    {
+      "step": 1,
+      "word": "bhaiya,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "dikhao",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Strydo",
+      "filters": {
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "hoodie",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "in",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "navy,",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "nahi,",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "in",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "olive",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "green,",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "size",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "olive"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "M",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "olive",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "below",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "olive",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "1.5k",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "olive",
+        "size": "M",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "dikhao",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "olive",
+        "size": "M",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0690"
+    },
+    {
+      "step": 16,
+      "word": "na",
+      "filters": {
+        "brand": "Strydo",
+        "category": "hoodies",
+        "colour": "olive",
+        "size": "M",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

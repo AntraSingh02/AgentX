@@ -1,0 +1,115 @@
+{
+  "request_id": "dev-0193",
+  "words": [
+    "ek",
+    "Carrafel",
+    "navy",
+    "blue",
+    "backpack",
+    "below",
+    "1500",
+    "chahiye"
+  ],
+  "final_filters": {
+    "brand": "Carrafel",
+    "colour": "navy",
+    "category": "backpacks",
+    "max_price": 1500
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0891",
+  "events": [
+    {
+      "step": 1,
+      "word": "ek",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "Carrafel",
+      "filters": {
+        "brand": "Carrafel"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "brand": "Carrafel",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "blue",
+      "filters": {
+        "brand": "Carrafel",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "backpack",
+      "filters": {
+        "brand": "Carrafel",
+        "colour": "navy",
+        "category": "backpacks"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "below",
+      "filters": {
+        "brand": "Carrafel",
+        "colour": "navy",
+        "category": "backpacks"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "1500",
+      "filters": {
+        "brand": "Carrafel",
+        "colour": "navy",
+        "category": "backpacks",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "chahiye",
+      "filters": {
+        "brand": "Carrafel",
+        "colour": "navy",
+        "category": "backpacks",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

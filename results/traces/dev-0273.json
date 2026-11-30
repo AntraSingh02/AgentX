@@ -1,0 +1,226 @@
+{
+  "request_id": "dev-0273",
+  "words": [
+    "pink",
+    "shirt",
+    "from",
+    "Northweft,",
+    "max",
+    "nine",
+    "hundred",
+    "small,",
+    "sorry,",
+    "I",
+    "meant",
+    "XL",
+    "for",
+    "my",
+    "dad"
+  ],
+  "final_filters": {
+    "colour": "pink",
+    "category": "shirts",
+    "brand": "Northweft",
+    "max_price": 900,
+    "size": "XL"
+  },
+  "searches": 5,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0329",
+  "events": [
+    {
+      "step": 1,
+      "word": "pink",
+      "filters": {
+        "colour": "pink"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "shirt",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "from",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Northweft,",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "max",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "nine",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "hundred",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft",
+        "max_price": 900
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "small,",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft",
+        "max_price": 900,
+        "size": "S"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "sorry,",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft",
+        "max_price": 900,
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "I",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft",
+        "max_price": 900,
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "meant",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft",
+        "max_price": 900,
+        "size": "S"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "XL",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft",
+        "max_price": 900,
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "for",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft",
+        "max_price": 900,
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "my",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft",
+        "max_price": 900,
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "dad",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Northweft",
+        "max_price": 900,
+        "size": "XL"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

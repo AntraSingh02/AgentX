@@ -1,0 +1,200 @@
+{
+  "request_id": "dev-0219",
+  "words": [
+    "looking",
+    "for",
+    "pink",
+    "dress",
+    "M",
+    "size",
+    "within",
+    "3.5k,",
+    "hmm,",
+    "only",
+    "Mehrin",
+    "for",
+    "my",
+    "brother"
+  ],
+  "final_filters": {
+    "colour": "pink",
+    "category": "dresses",
+    "size": "M",
+    "max_price": 3500,
+    "brand": "Mehrin"
+  },
+  "searches": 4,
+  "commit_index": 12,
+  "committed_id": "P0517",
+  "final_id": "P0517",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "pink",
+      "filters": {
+        "colour": "pink"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "dress",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "M",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "within",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "3.5k,",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "hmm,",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 3500
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "only",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 3500
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "Mehrin",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 3500,
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "for",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 3500,
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0517"
+    },
+    {
+      "step": 13,
+      "word": "my",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 3500,
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "brother",
+      "filters": {
+        "colour": "pink",
+        "category": "dresses",
+        "size": "M",
+        "max_price": 3500,
+        "brand": "Mehrin"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

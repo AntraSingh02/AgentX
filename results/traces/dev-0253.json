@@ -1,0 +1,163 @@
+{
+  "request_id": "dev-0253",
+  "words": [
+    "I",
+    "need",
+    "size",
+    "8",
+    "blue",
+    "Strydo",
+    "jogging",
+    "shoes",
+    "need",
+    "it",
+    "this",
+    "week"
+  ],
+  "final_filters": {
+    "size": "8",
+    "colour": "blue",
+    "brand": "Strydo",
+    "category": "running shoes"
+  },
+  "searches": 1,
+  "commit_index": 9,
+  "committed_id": "P0037",
+  "final_id": "P0037",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "size",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "8",
+      "filters": {
+        "size": "8"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "blue",
+      "filters": {
+        "size": "8",
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Strydo",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "jogging",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "shoes",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "need",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0037"
+    },
+    {
+      "step": 10,
+      "word": "it",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "this",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "week",
+      "filters": {
+        "size": "8",
+        "colour": "blue",
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

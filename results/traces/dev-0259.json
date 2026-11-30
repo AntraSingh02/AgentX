@@ -1,0 +1,204 @@
+{
+  "request_id": "dev-0259",
+  "words": [
+    "kya",
+    "aapke",
+    "paas",
+    "kaala",
+    "track",
+    "pants",
+    "double",
+    "XL,",
+    "budget",
+    "rs",
+    "1200",
+    "Strydo",
+    "ka",
+    "dikhao",
+    "na"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "category": "track pants",
+    "size": "XXL",
+    "max_price": 1200,
+    "brand": "Strydo"
+  },
+  "searches": 4,
+  "commit_index": 13,
+  "committed_id": "P0821",
+  "final_id": "P0821",
+  "events": [
+    {
+      "step": 1,
+      "word": "kya",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "aapke",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "paas",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "kaala",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "track",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "pants",
+      "filters": {
+        "colour": "black",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "double",
+      "filters": {
+        "colour": "black",
+        "category": "track pants"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "XL,",
+      "filters": {
+        "colour": "black",
+        "category": "track pants",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "budget",
+      "filters": {
+        "colour": "black",
+        "category": "track pants",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "rs",
+      "filters": {
+        "colour": "black",
+        "category": "track pants",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "1200",
+      "filters": {
+        "colour": "black",
+        "category": "track pants",
+        "size": "XXL",
+        "max_price": 1200
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "Strydo",
+      "filters": {
+        "colour": "black",
+        "category": "track pants",
+        "size": "XXL",
+        "max_price": 1200,
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "ka",
+      "filters": {
+        "colour": "black",
+        "category": "track pants",
+        "size": "XXL",
+        "max_price": 1200,
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0821"
+    },
+    {
+      "step": 14,
+      "word": "dikhao",
+      "filters": {
+        "colour": "black",
+        "category": "track pants",
+        "size": "XXL",
+        "max_price": 1200,
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "na",
+      "filters": {
+        "colour": "black",
+        "category": "track pants",
+        "size": "XXL",
+        "max_price": 1200,
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

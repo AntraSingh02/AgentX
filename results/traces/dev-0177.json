@@ -1,0 +1,143 @@
+{
+  "request_id": "dev-0177",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "brown",
+    "floaters",
+    "size",
+    "9",
+    "UK",
+    "nothing",
+    "too",
+    "flashy"
+  ],
+  "final_filters": {
+    "colour": "brown",
+    "category": "sandals",
+    "size": "9"
+  },
+  "searches": 2,
+  "commit_index": 9,
+  "committed_id": "P0217",
+  "final_id": "P0217",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "brown",
+      "filters": {
+        "colour": "brown"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "floaters",
+      "filters": {
+        "colour": "brown",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "colour": "brown",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "9",
+      "filters": {
+        "colour": "brown",
+        "category": "sandals",
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "UK",
+      "filters": {
+        "colour": "brown",
+        "category": "sandals",
+        "size": "9"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "nothing",
+      "filters": {
+        "colour": "brown",
+        "category": "sandals",
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0217"
+    },
+    {
+      "step": 10,
+      "word": "too",
+      "filters": {
+        "colour": "brown",
+        "category": "sandals",
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "flashy",
+      "filters": {
+        "colour": "brown",
+        "category": "sandals",
+        "size": "9"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

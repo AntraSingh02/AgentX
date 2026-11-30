@@ -1,0 +1,223 @@
+{
+  "request_id": "dev-0078",
+  "words": [
+    "hi,",
+    "I",
+    "want",
+    "pink",
+    "shirt",
+    "from",
+    "Tanaro,",
+    "max",
+    "900",
+    "rupees,",
+    "double",
+    "XL",
+    "need",
+    "it",
+    "this",
+    "week"
+  ],
+  "final_filters": {
+    "colour": "pink",
+    "category": "shirts",
+    "brand": "Tanaro",
+    "max_price": 900,
+    "size": "XXL"
+  },
+  "searches": 4,
+  "commit_index": 13,
+  "committed_id": "P0321",
+  "final_id": "P0321",
+  "events": [
+    {
+      "step": 1,
+      "word": "hi,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "want",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "pink",
+      "filters": {
+        "colour": "pink"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "shirt",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "from",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Tanaro,",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "max",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "900",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro",
+        "max_price": 900
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "rupees,",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro",
+        "max_price": 900
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "double",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro",
+        "max_price": 900
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "XL",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro",
+        "max_price": 900,
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "need",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro",
+        "max_price": 900,
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0321"
+    },
+    {
+      "step": 14,
+      "word": "it",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro",
+        "max_price": 900,
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "this",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro",
+        "max_price": 900,
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "week",
+      "filters": {
+        "colour": "pink",
+        "category": "shirts",
+        "brand": "Tanaro",
+        "max_price": 900,
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

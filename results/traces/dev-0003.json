@@ -1,0 +1,195 @@
+{
+  "request_id": "dev-0003",
+  "words": [
+    "show",
+    "me",
+    "maroon",
+    "size",
+    "M,",
+    "oops,",
+    "XS",
+    "Tanaro",
+    "kurta",
+    "max",
+    "1500",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "colour": "maroon",
+    "size": "XS",
+    "brand": "Tanaro",
+    "category": "kurtas",
+    "max_price": 1500
+  },
+  "searches": 1,
+  "commit_index": 12,
+  "committed_id": "P0553",
+  "final_id": "P0553",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "maroon",
+      "filters": {
+        "colour": "maroon"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "size",
+      "filters": {
+        "colour": "maroon"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "M,",
+      "filters": {
+        "colour": "maroon",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "oops,",
+      "filters": {
+        "colour": "maroon",
+        "size": "M"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "XS",
+      "filters": {
+        "colour": "maroon",
+        "size": "XS"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "Tanaro",
+      "filters": {
+        "colour": "maroon",
+        "size": "XS",
+        "brand": "Tanaro"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "kurta",
+      "filters": {
+        "colour": "maroon",
+        "size": "XS",
+        "brand": "Tanaro",
+        "category": "kurtas"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "max",
+      "filters": {
+        "colour": "maroon",
+        "size": "XS",
+        "brand": "Tanaro",
+        "category": "kurtas"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "1500",
+      "filters": {
+        "colour": "maroon",
+        "size": "XS",
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "for",
+      "filters": {
+        "colour": "maroon",
+        "size": "XS",
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0553"
+    },
+    {
+      "step": 13,
+      "word": "a",
+      "filters": {
+        "colour": "maroon",
+        "size": "XS",
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "wedding",
+      "filters": {
+        "colour": "maroon",
+        "size": "XS",
+        "brand": "Tanaro",
+        "category": "kurtas",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

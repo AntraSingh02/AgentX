@@ -1,0 +1,160 @@
+{
+  "request_id": "dev-0044",
+  "words": [
+    "show",
+    "me",
+    "XS",
+    "olive",
+    "green",
+    "shirt.",
+    "no,",
+    "change",
+    "that",
+    "to",
+    "extra",
+    "large"
+  ],
+  "final_filters": {
+    "size": "XL",
+    "colour": "olive",
+    "category": "shirts"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0337",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "XS",
+      "filters": {
+        "size": "XS"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "olive",
+      "filters": {
+        "size": "XS",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "green",
+      "filters": {
+        "size": "XS",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "shirt.",
+      "filters": {
+        "size": "XS",
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "no,",
+      "filters": {
+        "size": "XS",
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "change",
+      "filters": {
+        "size": "XS",
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "that",
+      "filters": {
+        "size": "XS",
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "to",
+      "filters": {
+        "size": "XS",
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "extra",
+      "filters": {
+        "size": "XS",
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "large",
+      "filters": {
+        "size": "XL",
+        "colour": "olive",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    }
+  ]
+}

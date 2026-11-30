@@ -1,0 +1,154 @@
+{
+  "request_id": "dev-0207",
+  "words": [
+    "I",
+    "need",
+    "Strydo",
+    "olive",
+    "slides",
+    "UK",
+    "10",
+    "if",
+    "you",
+    "have",
+    "it"
+  ],
+  "final_filters": {
+    "brand": "Strydo",
+    "colour": "olive",
+    "category": "sandals",
+    "size": "10"
+  },
+  "searches": 2,
+  "commit_index": 8,
+  "committed_id": "P0186",
+  "final_id": "P0186",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Strydo",
+      "filters": {
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "olive",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "slides",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "olive",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "UK",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "olive",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "10",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "olive",
+        "category": "sandals",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "if",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "olive",
+        "category": "sandals",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0186"
+    },
+    {
+      "step": 9,
+      "word": "you",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "olive",
+        "category": "sandals",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "have",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "olive",
+        "category": "sandals",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "it",
+      "filters": {
+        "brand": "Strydo",
+        "colour": "olive",
+        "category": "sandals",
+        "size": "10"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

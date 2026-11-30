@@ -1,0 +1,285 @@
+{
+  "request_id": "dev-0132",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "Northweft,",
+    "or",
+    "rather",
+    "Tanaro",
+    "black",
+    "pair",
+    "of",
+    "jeans",
+    "32",
+    "waist,",
+    "under",
+    "twenty",
+    "five",
+    "hundred",
+    "for",
+    "my",
+    "brother"
+  ],
+  "final_filters": {
+    "brand": "Tanaro",
+    "colour": "black",
+    "category": "jeans",
+    "size": "32",
+    "max_price": 2500
+  },
+  "searches": 2,
+  "commit_index": 20,
+  "committed_id": "P0413",
+  "final_id": "P0413",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Northweft,",
+      "filters": {
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "or",
+      "filters": {
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "rather",
+      "filters": {
+        "brand": "Northweft"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "Tanaro",
+      "filters": {
+        "brand": "Tanaro"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "black",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "pair",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "of",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "jeans",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "32",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "waist,",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans",
+        "size": "32"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "under",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans",
+        "size": "32"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "twenty",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans",
+        "size": "32"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "five",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans",
+        "size": "32"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 19,
+      "word": "hundred",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans",
+        "size": "32",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 20,
+      "word": "for",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans",
+        "size": "32",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0413"
+    },
+    {
+      "step": 21,
+      "word": "my",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans",
+        "size": "32",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 22,
+      "word": "brother",
+      "filters": {
+        "brand": "Tanaro",
+        "colour": "black",
+        "category": "jeans",
+        "size": "32",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

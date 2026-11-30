@@ -1,0 +1,189 @@
+{
+  "request_id": "dev-0249",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "Loomsy",
+    "dress",
+    "in",
+    "maroon,",
+    "up",
+    "to",
+    "Rs.",
+    "2000.",
+    "oh,",
+    "and",
+    "XS"
+  ],
+  "final_filters": {
+    "brand": "Loomsy",
+    "category": "dresses",
+    "colour": "maroon",
+    "max_price": 2000,
+    "size": "XS"
+  },
+  "searches": 4,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0511",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Loomsy",
+      "filters": {
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "dress",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "in",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "maroon,",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "colour": "maroon"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "up",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "colour": "maroon"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "to",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "colour": "maroon"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "Rs.",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "colour": "maroon"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "2000.",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "colour": "maroon",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "oh,",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "colour": "maroon",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "and",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "colour": "maroon",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "XS",
+      "filters": {
+        "brand": "Loomsy",
+        "category": "dresses",
+        "colour": "maroon",
+        "max_price": 2000,
+        "size": "XS"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "request_id": "dev-0091",
+  "words": [
+    "olive",
+    "slides",
+    "UK",
+    "6",
+    "for",
+    "office"
+  ],
+  "final_filters": {
+    "colour": "olive",
+    "category": "sandals",
+    "size": "6"
+  },
+  "searches": 2,
+  "commit_index": 5,
+  "committed_id": "P0171",
+  "final_id": "P0171",
+  "events": [
+    {
+      "step": 1,
+      "word": "olive",
+      "filters": {
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "slides",
+      "filters": {
+        "colour": "olive",
+        "category": "sandals"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "UK",
+      "filters": {
+        "colour": "olive",
+        "category": "sandals"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "6",
+      "filters": {
+        "colour": "olive",
+        "category": "sandals",
+        "size": "6"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "for",
+      "filters": {
+        "colour": "olive",
+        "category": "sandals",
+        "size": "6"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0171"
+    },
+    {
+      "step": 6,
+      "word": "office",
+      "filters": {
+        "colour": "olive",
+        "category": "sandals",
+        "size": "6"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

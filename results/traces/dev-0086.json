@@ -1,0 +1,147 @@
+{
+  "request_id": "dev-0086",
+  "words": [
+    "hoodie",
+    "in",
+    "gray,",
+    "L",
+    "size",
+    "Strydo",
+    "brand",
+    "for",
+    "my",
+    "dad"
+  ],
+  "final_filters": {
+    "category": "hoodies",
+    "colour": "grey",
+    "size": "L",
+    "brand": "Strydo"
+  },
+  "searches": 3,
+  "commit_index": 7,
+  "committed_id": "P0705",
+  "final_id": "P0705",
+  "events": [
+    {
+      "step": 1,
+      "word": "hoodie",
+      "filters": {
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "in",
+      "filters": {
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "gray,",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "L",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "size",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Strydo",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "L",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "brand",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "L",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0705"
+    },
+    {
+      "step": 8,
+      "word": "for",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "L",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "my",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "L",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "dad",
+      "filters": {
+        "category": "hoodies",
+        "colour": "grey",
+        "size": "L",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

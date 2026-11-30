@@ -1,0 +1,129 @@
+{
+  "request_id": "dev-0071",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "white",
+    "headset",
+    "Audora",
+    "brand",
+    "max",
+    "0.8k"
+  ],
+  "final_filters": {
+    "colour": "white",
+    "category": "headphones",
+    "brand": "Audora",
+    "max_price": 800
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P1002",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "white",
+      "filters": {
+        "colour": "white"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "headset",
+      "filters": {
+        "colour": "white",
+        "category": "headphones"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Audora",
+      "filters": {
+        "colour": "white",
+        "category": "headphones",
+        "brand": "Audora"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "brand",
+      "filters": {
+        "colour": "white",
+        "category": "headphones",
+        "brand": "Audora"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "max",
+      "filters": {
+        "colour": "white",
+        "category": "headphones",
+        "brand": "Audora"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "0.8k",
+      "filters": {
+        "colour": "white",
+        "category": "headphones",
+        "brand": "Audora",
+        "max_price": 800
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

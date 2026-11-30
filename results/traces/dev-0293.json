@@ -1,0 +1,147 @@
+{
+  "request_id": "dev-0293",
+  "words": [
+    "mujhe",
+    "black",
+    "Pacevo",
+    "UK",
+    "7",
+    "sneakers",
+    "within",
+    "six",
+    "thousand",
+    "milega?"
+  ],
+  "final_filters": {
+    "colour": "black",
+    "brand": "Pacevo",
+    "size": "7",
+    "category": "sneakers",
+    "max_price": 6000
+  },
+  "searches": 2,
+  "commit_index": 10,
+  "committed_id": "P0122",
+  "final_id": "P0122",
+  "events": [
+    {
+      "step": 1,
+      "word": "mujhe",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "black",
+      "filters": {
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Pacevo",
+      "filters": {
+        "colour": "black",
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "UK",
+      "filters": {
+        "colour": "black",
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "7",
+      "filters": {
+        "colour": "black",
+        "brand": "Pacevo",
+        "size": "7"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "sneakers",
+      "filters": {
+        "colour": "black",
+        "brand": "Pacevo",
+        "size": "7",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "within",
+      "filters": {
+        "colour": "black",
+        "brand": "Pacevo",
+        "size": "7",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "six",
+      "filters": {
+        "colour": "black",
+        "brand": "Pacevo",
+        "size": "7",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "thousand",
+      "filters": {
+        "colour": "black",
+        "brand": "Pacevo",
+        "size": "7",
+        "category": "sneakers",
+        "max_price": 6000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "milega?",
+      "filters": {
+        "colour": "black",
+        "brand": "Pacevo",
+        "size": "7",
+        "category": "sneakers",
+        "max_price": 6000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0122"
+    }
+  ]
+}

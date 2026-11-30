@@ -1,0 +1,193 @@
+{
+  "request_id": "dev-0097",
+  "words": [
+    "mere",
+    "liye",
+    "Pacevo",
+    "hooded",
+    "sweatshirt",
+    "size",
+    "L,",
+    "up",
+    "to",
+    "1500.",
+    "aur",
+    "in",
+    "black",
+    "chahiye"
+  ],
+  "final_filters": {
+    "brand": "Pacevo",
+    "category": "hoodies",
+    "size": "L",
+    "max_price": 1500,
+    "colour": "black"
+  },
+  "searches": 4,
+  "commit_index": 14,
+  "committed_id": "P0643",
+  "final_id": "P0643",
+  "events": [
+    {
+      "step": 1,
+      "word": "mere",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "liye",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Pacevo",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "hooded",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sweatshirt",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "L,",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "up",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "to",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies",
+        "size": "L"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "1500.",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies",
+        "size": "L",
+        "max_price": 1500
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "aur",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies",
+        "size": "L",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "in",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies",
+        "size": "L",
+        "max_price": 1500
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "black",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies",
+        "size": "L",
+        "max_price": 1500,
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "chahiye",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "hoodies",
+        "size": "L",
+        "max_price": 1500,
+        "colour": "black"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0643"
+    }
+  ]
+}

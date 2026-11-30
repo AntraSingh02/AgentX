@@ -1,0 +1,169 @@
+{
+  "request_id": "dev-0175",
+  "words": [
+    "mujhe",
+    "grey",
+    "Zentrail",
+    "joggers",
+    "satrah",
+    "sau",
+    "ke",
+    "andar",
+    "size",
+    "M",
+    "chahiye",
+    "please"
+  ],
+  "final_filters": {
+    "colour": "grey",
+    "brand": "Zentrail",
+    "category": "track pants",
+    "size": "M"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0847",
+  "events": [
+    {
+      "step": 1,
+      "word": "mujhe",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "grey",
+      "filters": {
+        "colour": "grey"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Zentrail",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "joggers",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "satrah",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "sau",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "ke",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "andar",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "size",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "M",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "chahiye",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "please",
+      "filters": {
+        "colour": "grey",
+        "brand": "Zentrail",
+        "category": "track pants",
+        "size": "M"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    }
+  ]
+}

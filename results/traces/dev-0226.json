@@ -1,0 +1,156 @@
+{
+  "request_id": "dev-0226",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "cap",
+    "from",
+    "Loomsy,",
+    "in",
+    "navy",
+    "blue,",
+    "budget",
+    "one",
+    "thousand"
+  ],
+  "final_filters": {
+    "category": "caps",
+    "brand": "Loomsy",
+    "colour": "navy",
+    "max_price": 1000
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0954",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "cap",
+      "filters": {
+        "category": "caps"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "from",
+      "filters": {
+        "category": "caps"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "Loomsy,",
+      "filters": {
+        "category": "caps",
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "in",
+      "filters": {
+        "category": "caps",
+        "brand": "Loomsy"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "navy",
+      "filters": {
+        "category": "caps",
+        "brand": "Loomsy",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "blue,",
+      "filters": {
+        "category": "caps",
+        "brand": "Loomsy",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "budget",
+      "filters": {
+        "category": "caps",
+        "brand": "Loomsy",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "one",
+      "filters": {
+        "category": "caps",
+        "brand": "Loomsy",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": 2,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "thousand",
+      "filters": {
+        "category": "caps",
+        "brand": "Loomsy",
+        "colour": "navy",
+        "max_price": 1000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

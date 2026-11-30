@@ -1,0 +1,198 @@
+{
+  "request_id": "dev-0217",
+  "words": [
+    "I",
+    "need",
+    "navy",
+    "blue",
+    "pair",
+    "of",
+    "jeans",
+    "waist",
+    "28",
+    "for",
+    "under",
+    "2500",
+    "rupees",
+    "for",
+    "office"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "jeans",
+    "size": "28",
+    "max_price": 2500
+  },
+  "searches": 3,
+  "commit_index": 10,
+  "committed_id": "P0463",
+  "final_id": "P0463",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "blue",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "pair",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "of",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "jeans",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "waist",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "28",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "28"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "for",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "28"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0463"
+    },
+    {
+      "step": 11,
+      "word": "under",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "28"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "2500",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "28",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "rupees",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "28",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "for",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "28",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "office",
+      "filters": {
+        "colour": "navy",
+        "category": "jeans",
+        "size": "28",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

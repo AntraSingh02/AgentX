@@ -1,0 +1,140 @@
+{
+  "request_id": "dev-0283",
+  "words": [
+    "get",
+    "me",
+    "navy",
+    "Loomsy",
+    "casual",
+    "shirt",
+    "max",
+    "3k,",
+    "double",
+    "XL"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "brand": "Loomsy",
+    "category": "shirts",
+    "max_price": 3000,
+    "size": "XXL"
+  },
+  "searches": 3,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0366",
+  "events": [
+    {
+      "step": 1,
+      "word": "get",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Loomsy",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "casual",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "shirt",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "max",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "3k,",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 3000
+      },
+      "pending_cue": false,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "double",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 3000
+      },
+      "pending_cue": true,
+      "n_candidates": 8,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "XL",
+      "filters": {
+        "colour": "navy",
+        "brand": "Loomsy",
+        "category": "shirts",
+        "max_price": 3000,
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

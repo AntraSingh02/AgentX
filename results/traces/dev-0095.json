@@ -1,0 +1,150 @@
+{
+  "request_id": "dev-0095",
+  "words": [
+    "looking",
+    "for",
+    "wrist",
+    "watch",
+    "in",
+    "silver.",
+    "and",
+    "um",
+    "less",
+    "than",
+    "two",
+    "thousand"
+  ],
+  "final_filters": {
+    "category": "watches",
+    "colour": "silver",
+    "max_price": 2000
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P1032",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "wrist",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "watch",
+      "filters": {
+        "category": "watches"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "in",
+      "filters": {
+        "category": "watches"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "silver.",
+      "filters": {
+        "category": "watches",
+        "colour": "silver"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "and",
+      "filters": {
+        "category": "watches",
+        "colour": "silver"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "um",
+      "filters": {
+        "category": "watches",
+        "colour": "silver"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "less",
+      "filters": {
+        "category": "watches",
+        "colour": "silver"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "than",
+      "filters": {
+        "category": "watches",
+        "colour": "silver"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "two",
+      "filters": {
+        "category": "watches",
+        "colour": "silver"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "thousand",
+      "filters": {
+        "category": "watches",
+        "colour": "silver",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

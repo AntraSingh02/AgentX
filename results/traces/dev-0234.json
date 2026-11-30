@@ -1,0 +1,184 @@
+{
+  "request_id": "dev-0234",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "2XL",
+    "olive",
+    "jacket",
+    "budget",
+    "twenty",
+    "five",
+    "hundred",
+    "for",
+    "a",
+    "wedding"
+  ],
+  "final_filters": {
+    "size": "XXL",
+    "colour": "olive",
+    "category": "jackets",
+    "max_price": 2500
+  },
+  "searches": 2,
+  "commit_index": 12,
+  "committed_id": "P0780",
+  "final_id": "P0780",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "2XL",
+      "filters": {
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "olive",
+      "filters": {
+        "size": "XXL",
+        "colour": "olive"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "jacket",
+      "filters": {
+        "size": "XXL",
+        "colour": "olive",
+        "category": "jackets"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "budget",
+      "filters": {
+        "size": "XXL",
+        "colour": "olive",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "twenty",
+      "filters": {
+        "size": "XXL",
+        "colour": "olive",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "five",
+      "filters": {
+        "size": "XXL",
+        "colour": "olive",
+        "category": "jackets"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "hundred",
+      "filters": {
+        "size": "XXL",
+        "colour": "olive",
+        "category": "jackets",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "for",
+      "filters": {
+        "size": "XXL",
+        "colour": "olive",
+        "category": "jackets",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0780"
+    },
+    {
+      "step": 13,
+      "word": "a",
+      "filters": {
+        "size": "XXL",
+        "colour": "olive",
+        "category": "jackets",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "wedding",
+      "filters": {
+        "size": "XXL",
+        "colour": "olive",
+        "category": "jackets",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

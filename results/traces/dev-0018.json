@@ -1,0 +1,125 @@
+{
+  "request_id": "dev-0018",
+  "words": [
+    "tee",
+    "XXL.",
+    "and",
+    "make",
+    "sure",
+    "it's",
+    "in",
+    "navy",
+    "thanks"
+  ],
+  "final_filters": {
+    "category": "t-shirts",
+    "size": "XXL",
+    "colour": "navy"
+  },
+  "searches": 2,
+  "commit_index": 9,
+  "committed_id": "P0280",
+  "final_id": "P0280",
+  "events": [
+    {
+      "step": 1,
+      "word": "tee",
+      "filters": {
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "XXL.",
+      "filters": {
+        "category": "t-shirts",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "and",
+      "filters": {
+        "category": "t-shirts",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "make",
+      "filters": {
+        "category": "t-shirts",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sure",
+      "filters": {
+        "category": "t-shirts",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "it's",
+      "filters": {
+        "category": "t-shirts",
+        "size": "XXL"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "in",
+      "filters": {
+        "category": "t-shirts",
+        "size": "XXL"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "navy",
+      "filters": {
+        "category": "t-shirts",
+        "size": "XXL",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "thanks",
+      "filters": {
+        "category": "t-shirts",
+        "size": "XXL",
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0280"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "request_id": "dev-0231",
+  "words": [
+    "I'd",
+    "like",
+    "blue",
+    "Wavlo,",
+    "or",
+    "rather",
+    "Sonquil",
+    "headset",
+    "within",
+    "7,000",
+    "as",
+    "a",
+    "gift"
+  ],
+  "final_filters": {
+    "colour": "blue",
+    "brand": "Sonquil",
+    "category": "headphones",
+    "max_price": 7000
+  },
+  "searches": 1,
+  "commit_index": 11,
+  "committed_id": "P0982",
+  "final_id": "P0982",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'd",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "like",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "blue",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "Wavlo,",
+      "filters": {
+        "colour": "blue",
+        "brand": "Wavlo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "or",
+      "filters": {
+        "colour": "blue",
+        "brand": "Wavlo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "rather",
+      "filters": {
+        "colour": "blue",
+        "brand": "Wavlo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "Sonquil",
+      "filters": {
+        "colour": "blue",
+        "brand": "Sonquil"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "headset",
+      "filters": {
+        "colour": "blue",
+        "brand": "Sonquil",
+        "category": "headphones"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "within",
+      "filters": {
+        "colour": "blue",
+        "brand": "Sonquil",
+        "category": "headphones"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "7,000",
+      "filters": {
+        "colour": "blue",
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "as",
+      "filters": {
+        "colour": "blue",
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0982"
+    },
+    {
+      "step": 12,
+      "word": "a",
+      "filters": {
+        "colour": "blue",
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "gift",
+      "filters": {
+        "colour": "blue",
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

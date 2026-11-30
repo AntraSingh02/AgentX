@@ -1,0 +1,207 @@
+{
+  "request_id": "dev-0104",
+  "words": [
+    "Strydo",
+    "running",
+    "shoes",
+    "in",
+    "navy,",
+    "size",
+    "7",
+    "UK,",
+    "below",
+    "9k",
+    "need",
+    "it",
+    "this",
+    "week"
+  ],
+  "final_filters": {
+    "brand": "Strydo",
+    "category": "running shoes",
+    "colour": "navy",
+    "size": "7",
+    "max_price": 9000
+  },
+  "searches": 3,
+  "commit_index": 11,
+  "committed_id": "P0005",
+  "final_id": "P0005",
+  "events": [
+    {
+      "step": 1,
+      "word": "Strydo",
+      "filters": {
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "running",
+      "filters": {
+        "brand": "Strydo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "shoes",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "in",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "navy,",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "size",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "7",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy",
+        "size": "7"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "UK,",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy",
+        "size": "7"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "below",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy",
+        "size": "7"
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "9k",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy",
+        "size": "7",
+        "max_price": 9000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "need",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy",
+        "size": "7",
+        "max_price": 9000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0005"
+    },
+    {
+      "step": 12,
+      "word": "it",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy",
+        "size": "7",
+        "max_price": 9000
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "this",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy",
+        "size": "7",
+        "max_price": 9000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "week",
+      "filters": {
+        "brand": "Strydo",
+        "category": "running shoes",
+        "colour": "navy",
+        "size": "7",
+        "max_price": 9000
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

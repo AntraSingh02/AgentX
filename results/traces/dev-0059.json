@@ -1,0 +1,92 @@
+{
+  "request_id": "dev-0059",
+  "words": [
+    "maroon",
+    "Strydo",
+    "hooded",
+    "sweatshirt",
+    "size",
+    "L"
+  ],
+  "final_filters": {
+    "colour": "maroon",
+    "brand": "Strydo",
+    "category": "hoodies",
+    "size": "L"
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P0700",
+  "events": [
+    {
+      "step": 1,
+      "word": "maroon",
+      "filters": {
+        "colour": "maroon"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "Strydo",
+      "filters": {
+        "colour": "maroon",
+        "brand": "Strydo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "hooded",
+      "filters": {
+        "colour": "maroon",
+        "brand": "Strydo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "sweatshirt",
+      "filters": {
+        "colour": "maroon",
+        "brand": "Strydo",
+        "category": "hoodies"
+      },
+      "pending_cue": false,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "size",
+      "filters": {
+        "colour": "maroon",
+        "brand": "Strydo",
+        "category": "hoodies"
+      },
+      "pending_cue": true,
+      "n_candidates": 5,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "L",
+      "filters": {
+        "colour": "maroon",
+        "brand": "Strydo",
+        "category": "hoodies",
+        "size": "L"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

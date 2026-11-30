@@ -1,0 +1,193 @@
+{
+  "request_id": "dev-0027",
+  "words": [
+    "I",
+    "need",
+    "Pacevo",
+    "running",
+    "sneakers",
+    "up",
+    "to",
+    "4k,",
+    "in",
+    "blue",
+    "size",
+    "ten",
+    "thank",
+    "you"
+  ],
+  "final_filters": {
+    "brand": "Pacevo",
+    "category": "running shoes",
+    "max_price": 4000,
+    "colour": "blue",
+    "size": "10"
+  },
+  "searches": 4,
+  "commit_index": 13,
+  "committed_id": "P0056",
+  "final_id": "P0056",
+  "events": [
+    {
+      "step": 1,
+      "word": "I",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "need",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Pacevo",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "running",
+      "filters": {
+        "brand": "Pacevo"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "sneakers",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "up",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "to",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "4k,",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "max_price": 4000
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "in",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "max_price": 4000
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "blue",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "max_price": 4000,
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "size",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "max_price": 4000,
+        "colour": "blue"
+      },
+      "pending_cue": true,
+      "n_candidates": 4,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "ten",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "max_price": 4000,
+        "colour": "blue",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "thank",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "max_price": 4000,
+        "colour": "blue",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0056"
+    },
+    {
+      "step": 14,
+      "word": "you",
+      "filters": {
+        "brand": "Pacevo",
+        "category": "running shoes",
+        "max_price": 4000,
+        "colour": "blue",
+        "size": "10"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "request_id": "dev-0247",
+  "words": [
+    "can",
+    "you",
+    "find",
+    "me",
+    "navy",
+    "sneakers",
+    "only",
+    "Kudova,",
+    "size",
+    "eleven",
+    "um",
+    "for",
+    "my",
+    "brother"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "sneakers",
+    "brand": "Kudova",
+    "size": "11"
+  },
+  "searches": 3,
+  "commit_index": 11,
+  "committed_id": "P0094",
+  "final_id": "P0094",
+  "events": [
+    {
+      "step": 1,
+      "word": "can",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "find",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "sneakers",
+      "filters": {
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "only",
+      "filters": {
+        "colour": "navy",
+        "category": "sneakers"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "Kudova,",
+      "filters": {
+        "colour": "navy",
+        "category": "sneakers",
+        "brand": "Kudova"
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "category": "sneakers",
+        "brand": "Kudova"
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "eleven",
+      "filters": {
+        "colour": "navy",
+        "category": "sneakers",
+        "brand": "Kudova",
+        "size": "11"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "um",
+      "filters": {
+        "colour": "navy",
+        "category": "sneakers",
+        "brand": "Kudova",
+        "size": "11"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0094"
+    },
+    {
+      "step": 12,
+      "word": "for",
+      "filters": {
+        "colour": "navy",
+        "category": "sneakers",
+        "brand": "Kudova",
+        "size": "11"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "my",
+      "filters": {
+        "colour": "navy",
+        "category": "sneakers",
+        "brand": "Kudova",
+        "size": "11"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "brother",
+      "filters": {
+        "colour": "navy",
+        "category": "sneakers",
+        "brand": "Kudova",
+        "size": "11"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

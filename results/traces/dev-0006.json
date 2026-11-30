@@ -1,0 +1,165 @@
+{
+  "request_id": "dev-0006",
+  "words": [
+    "show",
+    "me",
+    "Sonquil",
+    "headphones",
+    "under",
+    "7,500,",
+    "also,",
+    "in",
+    "blue",
+    "for",
+    "my",
+    "brother"
+  ],
+  "final_filters": {
+    "brand": "Sonquil",
+    "category": "headphones",
+    "max_price": 7500,
+    "colour": "blue"
+  },
+  "searches": 3,
+  "commit_index": 10,
+  "committed_id": "P0982",
+  "final_id": "P0982",
+  "events": [
+    {
+      "step": 1,
+      "word": "show",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "me",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "Sonquil",
+      "filters": {
+        "brand": "Sonquil"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "headphones",
+      "filters": {
+        "brand": "Sonquil",
+        "category": "headphones"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "under",
+      "filters": {
+        "brand": "Sonquil",
+        "category": "headphones"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "7,500,",
+      "filters": {
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7500
+      },
+      "pending_cue": false,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "also,",
+      "filters": {
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7500
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "in",
+      "filters": {
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7500
+      },
+      "pending_cue": true,
+      "n_candidates": 9,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "blue",
+      "filters": {
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7500,
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "for",
+      "filters": {
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7500,
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0982"
+    },
+    {
+      "step": 11,
+      "word": "my",
+      "filters": {
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7500,
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "brother",
+      "filters": {
+        "brand": "Sonquil",
+        "category": "headphones",
+        "max_price": 7500,
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

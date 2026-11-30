@@ -1,0 +1,131 @@
+{
+  "request_id": "dev-0173",
+  "words": [
+    "looking",
+    "for",
+    "brown",
+    "wrist",
+    "watch",
+    "up",
+    "to",
+    "2,500",
+    "for",
+    "office"
+  ],
+  "final_filters": {
+    "colour": "brown",
+    "category": "watches",
+    "max_price": 2500
+  },
+  "searches": 2,
+  "commit_index": null,
+  "committed_id": null,
+  "final_id": "P1013",
+  "events": [
+    {
+      "step": 1,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "brown",
+      "filters": {
+        "colour": "brown"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "wrist",
+      "filters": {
+        "colour": "brown"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "watch",
+      "filters": {
+        "colour": "brown",
+        "category": "watches"
+      },
+      "pending_cue": false,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "up",
+      "filters": {
+        "colour": "brown",
+        "category": "watches"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "to",
+      "filters": {
+        "colour": "brown",
+        "category": "watches"
+      },
+      "pending_cue": true,
+      "n_candidates": 6,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "2,500",
+      "filters": {
+        "colour": "brown",
+        "category": "watches",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "for",
+      "filters": {
+        "colour": "brown",
+        "category": "watches",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "office",
+      "filters": {
+        "colour": "brown",
+        "category": "watches",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

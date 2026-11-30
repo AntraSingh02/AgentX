@@ -1,0 +1,201 @@
+{
+  "request_id": "dev-0035",
+  "words": [
+    "I'm",
+    "looking",
+    "for",
+    "blue",
+    "Horavo",
+    "wrist",
+    "watch",
+    "max",
+    "twenty",
+    "three",
+    "hundred",
+    "need",
+    "it",
+    "this",
+    "week"
+  ],
+  "final_filters": {
+    "colour": "blue",
+    "brand": "Horavo",
+    "category": "watches",
+    "max_price": 2300
+  },
+  "searches": 2,
+  "commit_index": 12,
+  "committed_id": "P1037",
+  "final_id": "P1037",
+  "events": [
+    {
+      "step": 1,
+      "word": "I'm",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "looking",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "for",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "blue",
+      "filters": {
+        "colour": "blue"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "Horavo",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "wrist",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "watch",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo",
+        "category": "watches"
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "max",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo",
+        "category": "watches"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "twenty",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo",
+        "category": "watches"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "three",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo",
+        "category": "watches"
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "hundred",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo",
+        "category": "watches",
+        "max_price": 2300
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "need",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo",
+        "category": "watches",
+        "max_price": 2300
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P1037"
+    },
+    {
+      "step": 13,
+      "word": "it",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo",
+        "category": "watches",
+        "max_price": 2300
+      },
+      "pending_cue": true,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "this",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo",
+        "category": "watches",
+        "max_price": 2300
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "week",
+      "filters": {
+        "colour": "blue",
+        "brand": "Horavo",
+        "category": "watches",
+        "max_price": 2300
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    }
+  ]
+}

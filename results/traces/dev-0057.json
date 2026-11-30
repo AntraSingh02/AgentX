@@ -1,0 +1,234 @@
+{
+  "request_id": "dev-0057",
+  "words": [
+    "hey,",
+    "do",
+    "you",
+    "have",
+    "any",
+    "navy",
+    "blue",
+    "tee",
+    "by",
+    "Northweft",
+    "within",
+    "two",
+    "thousand",
+    "five",
+    "hundred,",
+    "size",
+    "XL",
+    "thanks"
+  ],
+  "final_filters": {
+    "colour": "navy",
+    "category": "t-shirts",
+    "brand": "Northweft",
+    "max_price": 2500,
+    "size": "XL"
+  },
+  "searches": 4,
+  "commit_index": 18,
+  "committed_id": "P0251",
+  "final_id": "P0251",
+  "events": [
+    {
+      "step": 1,
+      "word": "hey,",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 2,
+      "word": "do",
+      "filters": {},
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 3,
+      "word": "you",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 4,
+      "word": "have",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 5,
+      "word": "any",
+      "filters": {},
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 6,
+      "word": "navy",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 7,
+      "word": "blue",
+      "filters": {
+        "colour": "navy"
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 8,
+      "word": "tee",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts"
+      },
+      "pending_cue": false,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 9,
+      "word": "by",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts"
+      },
+      "pending_cue": true,
+      "n_candidates": 10,
+      "commit": null
+    },
+    {
+      "step": 10,
+      "word": "Northweft",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "brand": "Northweft"
+      },
+      "pending_cue": false,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 11,
+      "word": "within",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "brand": "Northweft"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 12,
+      "word": "two",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "brand": "Northweft"
+      },
+      "pending_cue": true,
+      "n_candidates": 7,
+      "commit": null
+    },
+    {
+      "step": 13,
+      "word": "thousand",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "brand": "Northweft",
+        "max_price": 2000
+      },
+      "pending_cue": false,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 14,
+      "word": "five",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "brand": "Northweft",
+        "max_price": 2000
+      },
+      "pending_cue": true,
+      "n_candidates": 3,
+      "commit": null
+    },
+    {
+      "step": 15,
+      "word": "hundred,",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "brand": "Northweft",
+        "max_price": 2500
+      },
+      "pending_cue": false,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 16,
+      "word": "size",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "brand": "Northweft",
+        "max_price": 2500
+      },
+      "pending_cue": true,
+      "n_candidates": null,
+      "commit": null
+    },
+    {
+      "step": 17,
+      "word": "XL",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "brand": "Northweft",
+        "max_price": 2500,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": null
+    },
+    {
+      "step": 18,
+      "word": "thanks",
+      "filters": {
+        "colour": "navy",
+        "category": "t-shirts",
+        "brand": "Northweft",
+        "max_price": 2500,
+        "size": "XL"
+      },
+      "pending_cue": false,
+      "n_candidates": 1,
+      "commit": "P0251"
+    }
+  ]
+}
